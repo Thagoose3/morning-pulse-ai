@@ -32,10 +32,13 @@ export const App: React.FC = () => {
   // while the written briefing from the morning JSON is kept intact.
   const briefing = useMemo<MorningBriefingData>(() => {
     const live = generateDynamicBriefing(tickers);
+    // Mood + sentiment come from the scheduled job (VIX, breadth, S&P trend) once it has loaded;
+    // before that, fall back to a quick estimate from the watchlist.
+    const fromJob = Boolean(baseBriefing.generatedAtISO);
     return {
       ...baseBriefing,
-      sentiment: live.sentiment,
-      fearGreedIndex: live.fearGreedIndex,
+      sentiment: fromJob ? baseBriefing.sentiment : live.sentiment,
+      fearGreedIndex: fromJob ? baseBriefing.fearGreedIndex : live.fearGreedIndex,
       topGainers: live.topGainers,
       topLosers: live.topLosers
     };
@@ -76,6 +79,16 @@ export const App: React.FC = () => {
     }, 60000);
     return () => clearInterval(interval);
   }, [handleRefresh]);
+
+  // Pick up a newly generated briefing (the job runs twice a day) without a reload
+  useEffect(() => {
+    const interval = setInterval(() => {
+      loadMorningBriefing(tickers).then((data) => {
+        if (data.generatedAtISO) setBaseBriefing(data);
+      });
+    }, 10 * 60 * 1000);
+    return () => clearInterval(interval);
+  }, [tickers]);
 
   const handleAddTicker = (newTicker: TickerItem) => {
     setTickers((prev) => [newTicker, ...prev]);

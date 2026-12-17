@@ -2,9 +2,13 @@ name: Automated Daily Sync & Deploy
 
 on:
   schedule:
-    # 23:30 UTC = 06:30 AM Asia/Bangkok
-    - cron: '30 23 * * *'
-  workflow_dispatch: # Allows manual trigger from GitHub UI
+    # GitHub queues scheduled runs and often starts them late, especially at :00 / :30.
+    # Odd minutes start closer to the requested time.
+    # 22:47 UTC = 05:47 Bangkok — morning briefing before the Thai market opens (daily)
+    - cron: '47 22 * * *'
+    # 12:13 UTC = 19:13 Bangkok — refresh before the US market opens (weekdays)
+    - cron: '13 12 * * 1-5'
+  workflow_dispatch: # Manual run from the Actions tab
   push:
     branches:
       - main
@@ -22,6 +26,7 @@ concurrency:
 jobs:
   update-briefing:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - name: Checkout Code
         uses: actions/checkout@v4
@@ -29,21 +34,23 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
           cache: 'npm'
 
       - name: Install Dependencies
         run: npm ci
 
-      - name: Generate Morning AI Briefing
+      - name: Generate briefing + quotes (prices & news)
+        # Fails the job (and keeps the last good site) if most prices can't be fetched
         run: node scripts/generate-briefing.js
 
-      - name: Commit & Push updated daily briefing
+      - name: Commit & Push updated data
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git add public/data/daily_briefing.json public/data/quotes.json
           git commit -m "chore(cron): update morning AI briefing and quotes [skip ci]" || echo "No changes to commit"
+          git pull --rebase --autostash origin main || true
           git push || echo "Push skipped"
 
       - name: Build Web Application
@@ -59,4 +66,14 @@ jobs:
 
       - name: Deploy to GitHub Pages
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      # The Pages API sometimes can't see a just-uploaded artifact yet; wait and try once more
+      - name: Wait before retrying deploy
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 45
+
+      - name: Retry deploy to GitHub Pages
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4

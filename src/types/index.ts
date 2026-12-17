@@ -25,6 +25,8 @@ export interface TickerItem {
   sparkline: number[];
   isCustom?: boolean;
   forecast?: StockForecast;
+  updatedAt?: string; // when this price was fetched (ISO)
+  live?: boolean; // true when the price came from a real-time source this session
 }
 
 export type SentimentType = 'Bullish' | 'Bearish' | 'Neutral' | 'Strong Bullish' | 'Extreme Fear';
@@ -64,6 +66,8 @@ export interface ExecutiveSummaryItem {
 
 export interface MorningBriefingData {
   generatedAt: string;
+  generatedAtISO?: string;
+  fearGreedBasis?: string;
   headline: string;
   readingTimeSeconds: number;
   sentiment: SentimentType;

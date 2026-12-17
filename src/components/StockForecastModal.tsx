@@ -93,7 +93,7 @@ export const StockForecastModal: React.FC<StockForecastModalProps> = ({
               </div>
               {forecast?.confidence && (
                 <div className="text-[11px] text-[#8c7764] mt-1 font-mono">
-                  ความเชื่อมั่น: <span className="text-[#2e7d4f] font-bold">{forecast.confidence}%</span>
+                  ความแรงสัญญาณ: <span className="text-[#2e7d4f] font-bold">{forecast.confidence}%</span>
                 </div>
               )}
             </div>
@@ -128,16 +128,22 @@ export const StockForecastModal: React.FC<StockForecastModalProps> = ({
           <div className="p-4 rounded-xl bg-[#ffffff] border border-[#e8dfd2] space-y-2">
             <div className="text-xs font-bold text-[#2a1d14] flex items-center gap-1.5">
               <Newspaper className="w-4 h-4 text-[#b07a2a]" />
-              <span>บทวิเคราะห์คาดการณ์ & ข่าวตลาดที่เกี่ยวข้อง:</span>
+              <span>สัญญาณเทคนิค & ข่าวล่าสุด:</span>
             </div>
             <p className="text-xs text-[#5b4636] leading-relaxed font-sans">
               {forecast?.reasoning || 'ราคามีการเคลื่อนไหวตามกรอบเทคนิคและปัจจัยพื้นฐานของอุตสาหกรรมในภาพรวม'}
             </p>
             {forecast?.keyNews && (
               <div className="pt-2 mt-2 border-t border-[#e8dfd2] text-[11px] text-[#8c7764]">
-                <span className="text-[#b07a2a] font-semibold">ข่าวหนุนล่าสุด:</span> {forecast.keyNews}
+                <span className="text-[#b07a2a] font-semibold">ข่าวล่าสุด:</span> {forecast.keyNews}
               </div>
             )}
+            <p className="pt-2 text-[10px] text-[#a39283] leading-relaxed">
+              สัญญาณคำนวณอัตโนมัติจากราคาย้อนหลัง 20 วัน (ค่าเฉลี่ยเคลื่อนที่, จุดต่ำ-สูงสุด) เพื่อใช้ติดตามตลาดเท่านั้น ไม่ใช่คำแนะนำการลงทุน
+              {ticker.updatedAt && (
+                <> · ราคา{ticker.live ? 'สด' : 'อัปเดต'} {new Date(ticker.updatedAt).toLocaleString('th-TH', { dateStyle: 'medium', timeStyle: 'short' })} น.</>
+              )}
+            </p>
           </div>
 
           {/* Read Full Details Source Link */}

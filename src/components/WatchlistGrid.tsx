@@ -10,6 +10,16 @@ interface WatchlistGridProps {
   onOpenAddModal: () => void;
 }
 
+/** "5 นาทีที่แล้ว" style label for an ISO time */
+const relativeTime = (iso: string) => {
+  const mins = Math.max(0, Math.round((Date.now() - Date.parse(iso)) / 60000));
+  if (mins < 1) return 'เมื่อสักครู่';
+  if (mins < 60) return `${mins} นาทีที่แล้ว`;
+  const hrs = Math.round(mins / 60);
+  if (hrs < 24) return `${hrs} ชม. ที่แล้ว`;
+  return `${Math.round(hrs / 24)} วันที่แล้ว`;
+};
+
 export const WatchlistGrid: React.FC<WatchlistGridProps> = ({
   tickers,
   onRemoveTicker,
@@ -18,6 +28,11 @@ export const WatchlistGrid: React.FC<WatchlistGridProps> = ({
   const [activeCategory, setActiveCategory] = useState<string>('all');
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [selectedTicker, setSelectedTicker] = useState<TickerItem | null>(null);
+  const stockUpdatedAt = tickers
+    .filter((t) => !t.live && t.updatedAt)
+    .map((t) => t.updatedAt as string)
+    .sort()
+    .pop();
 
   const GROUP_OF: Record<string, string> = {
     'us-tech': 'stocks',
@@ -168,17 +183,17 @@ export const WatchlistGrid: React.FC<WatchlistGridProps> = ({
             </div>
           </div>
 
-          {/* AI Forecast Banner on Card */}
+          {/* Computed signal on card */}
           <div className="pt-4 mt-4 border-t border-[#3d2e24]/[0.07]">
             <div className="flex items-center justify-between gap-1.5 mb-1.5">
               <span className={`inline-flex items-center gap-1 text-[11px] font-semibold px-2 py-0.5 rounded-md border ${badgeClass}`}>
                 <Sparkles className="w-3 h-3" />
-                <span>{forecast?.signalLabel || 'คาดการณ์ตามตลาด'}</span>
+                <span>{forecast?.signalLabel || 'รอข้อมูลสัญญาณ'}</span>
               </span>
               
               {forecast?.confidence && (
                 <span className="text-[11px] text-[#8c7764] font-mono">
-                  ความมั่นใจ {forecast.confidence}%
+                  แรง {forecast.confidence}%
                 </span>
               )}
             </div>
@@ -190,8 +205,15 @@ export const WatchlistGrid: React.FC<WatchlistGridProps> = ({
               </p>
             )}
 
-            <div className="mt-2 text-[10px] text-[#8c7764] group-hover:text-[#2e7d4f] font-medium flex items-center justify-end gap-0.5 transition-colors">
-              <span>คลิกเพื่อดูแนวรับ-แนวต้าน & ข่าว</span>
+            <div className="mt-2 text-[10px] text-[#8c7764] group-hover:text-[#2e7d4f] font-medium flex items-center justify-between gap-2 transition-colors">
+              <span className="font-normal text-[#a39283] group-hover:text-[#a39283]">
+                {ticker.live ? (
+                  <span className="inline-flex items-center gap-1 text-[#2e7d4f]"><span className="w-1.5 h-1.5 rounded-full bg-[#2e7d4f] animate-pulse" />ราคาสด</span>
+                ) : ticker.updatedAt ? (
+                  `อัปเดต ${relativeTime(ticker.updatedAt)}`
+                ) : null}
+              </span>
+              <span className="ml-auto">ดูแนวรับ-แนวต้าน & ข่าว</span>
               <ChevronRight className="w-3 h-3" />
             </div>
           </div>
@@ -251,12 +273,12 @@ export const WatchlistGrid: React.FC<WatchlistGridProps> = ({
       <Reveal>
         <SectionHeading
           index="04"
-          kicker="Watchlist & AI Forecast"
+          kicker="Watchlist & Signals"
           title="หุ้น & เหรียญที่คุณติดตาม"
           aside={
             <span className="inline-flex items-center gap-2 text-[12px] font-medium text-[#2e7d4f] bg-[#2e7d4f]/10 px-3 py-1 rounded-full border border-[#2e7d4f]/20">
               <span className="w-1.5 h-1.5 rounded-full bg-[#2e7d4f] shadow-[0_0_8px_rgba(46,125,79,0.55)] animate-pulse"></span>
-              Live • Yahoo Finance
+              คริปโตสด · หุ้นอัปเดต {stockUpdatedAt ? relativeTime(stockUpdatedAt) : '—'}
             </span>
           }
         />
@@ -265,7 +287,7 @@ export const WatchlistGrid: React.FC<WatchlistGridProps> = ({
       {/* Controls */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <p className="text-[13px] text-[#8c7764]">
-          แตะการ์ดเพื่อดูแนวรับ-แนวต้าน มุมมอง AI และข่าวล่าสุด
+          แตะการ์ดเพื่อดูแนวรับ-แนวต้าน สัญญาณเทคนิค และข่าวล่าสุด
         </p>
 
         <div className="flex items-center gap-2.5">

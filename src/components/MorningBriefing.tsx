@@ -201,14 +201,14 @@ export const MorningBriefing: React.FC<MorningBriefingProps> = ({ briefing }) =>
           <span className="flex items-center justify-center w-9 h-9 rounded-full border border-[#3d2e24]/10 group-hover:border-[#2e7d4f]/40 transition-colors">
             <ArrowDown className="w-4 h-4 group-hover:translate-y-0.5 transition-transform" />
           </span>
-          เลื่อนลงอ่าน 4 เรื่องสำคัญ
+          เลื่อนลงอ่าน {briefing.executiveSummary.length || 4} เรื่องสำคัญ
         </a>
       </article>
 
       {/* ── 4 things to know ── */}
       <section id="must-know" className="scroll-mt-24">
         <Reveal>
-          <SectionHeading index="01" kicker="Must Know" title="4 เรื่องที่ต้องรู้เช้านี้" />
+          <SectionHeading index="01" kicker="Must Know" title={`${briefing.executiveSummary.length || 4} เรื่องที่ต้องรู้วันนี้`} />
         </Reveal>
         <ol className="border-t border-[#3d2e24]/[0.08]">
           {briefing.executiveSummary.map((item, idx) => (

@@ -135,6 +135,9 @@ export const MarketPulse: React.FC<MarketPulseProps> = ({ briefing, tickers }) =
         <Reveal className="md:col-span-4" delay={0}>
         <Card>
           <CardTitle icon={<Gauge className="w-3.5 h-3.5" />} title="อารมณ์ตลาด" hint="Fear & Greed" />
+          {briefing.fearGreedBasis && (
+            <p className="-mt-2 mb-2 text-[10px] text-[#a39283] leading-snug">{briefing.fearGreedBasis}</p>
+          )}
           <MoodGauge value={briefing.fearGreedIndex} />
           <div className="mt-5">
             <div className="flex justify-between text-[11px] text-[#8c7764] mb-1.5">
