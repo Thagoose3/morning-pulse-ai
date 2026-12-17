@@ -1,17 +1,17 @@
 {
-  "generatedAt": "วันพฤหัสบดีที่ 17 ธันวาคม 2569 • 11:54 น.",
-  "generatedAtISO": "2026-12-17T04:54:50.123Z",
-  "headline": "ตลาดเช้านี้: S&P 500 ปรับขึ้น +1.17% | AMD +9.30% | Bitcoin $44,995 (+1.7%)",
+  "generatedAt": "วันพฤหัสบดีที่ 17 ธันวาคม 2569 • 11:57 น.",
+  "generatedAtISO": "2026-12-17T04:57:08.070Z",
+  "headline": "ตลาดเช้านี้: S&P 500 ปรับขึ้น +1.17% | AMD +9.30% | Bitcoin $44,938 (+1.6%)",
   "readingTimeSeconds": 45,
   "sentiment": "Neutral",
-  "fearGreedIndex": 43,
+  "fearGreedIndex": 44,
   "fearGreedBasis": "คำนวณจาก VIX 40% · สัดส่วนสินทรัพย์ที่ปรับขึ้น 30% · S&P 500 เทียบค่าเฉลี่ย 20 วัน 30%",
-  "marketStatusSummary": "Wall Street ปิดบวก S&P 500 +1.17% ที่ 6,974.08 จุด, Nasdaq +1.48% · ดัชนีความกลัว VIX อยู่ที่ 23.8 · SET +0.02% ที่ 1,441.71 จุด · Bitcoin 1 เดือน -30.7%",
+  "marketStatusSummary": "Wall Street ปิดบวก S&P 500 +1.17% ที่ 6,974.08 จุด, Nasdaq +1.48% · ดัชนีความกลัว VIX อยู่ที่ 23.8 · SET +0.02% ที่ 1,441.71 จุด · Bitcoin 1 เดือน -30.8%",
   "executiveSummary": [
     "หุ้นสหรัฐฯ: S&P 500 ปรับขึ้น +1.17% · ตัวนำ AMD +9.30% · ตัวถ่วง COIN -4.13%",
-    "คริปโต: Bitcoin ปรับขึ้น +1.72% ที่ $44,995 (7 วัน -4.1%, 1 เดือน -30.7%) · ETH $1,396 +1.21%",
+    "คริปโต: Bitcoin ปรับขึ้น +1.59% ที่ $44,938 (7 วัน -4.3%, 1 เดือน -30.8%) · ETH $1,395 +1.08%",
     "หุ้นไทย: SET ทรงตัว +0.02% ที่ 1,441.71 จุด · บวกเด่น DELTA +3.25% · ลบเด่น BDMS -0.97%",
-    "ทองคำ ปรับขึ้น +1.65% ที่ $3,699/oz · น้ำมันเบรนท์ $86.47 +0.34%"
+    "ทองคำ ปรับขึ้น +1.64% ที่ $3,699/oz · น้ำมันเบรนท์ $86.47 +0.34%"
   ],
   "detailedArticles": [
     {
@@ -25,8 +25,8 @@
     {
       "id": "art-2",
       "title": "ตลาดคริปโต",
-      "summary": "คริปโต: Bitcoin ปรับขึ้น +1.72% ที่ $44,995 (7 วัน -4.1%, 1 เดือน -30.7%) · ETH $1,396 +1.21%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $40,864 – สูงสุด $62,105 · 5 วัน -4.1% · 1 เดือน -30.7%\n\nข่าวล่าสุด:\n• Strategy ดอยหนัก ขาดทุนทิพย์ Bitcoin ทะลุ $2.6 หมื่นล้าน แซงหน้ามาร์เก็ตแคปหุ้น MSTR (Siam Blockchain)\n• รายงานชี้การโอนบิตคอยน์ทะลุ 3 หมื่นล้านดอลลาร์ ขณะที่สัดส่วนความเสี่ยงจากควอนตัมลดลง (WEEX)\n• วิตาลิก บูเตอริน เสนอเป้าหมายความปลอดภัย 160 บิตสำหรับอีเธอเรียม (WEEX)",
+      "summary": "คริปโต: Bitcoin ปรับขึ้น +1.59% ที่ $44,938 (7 วัน -4.3%, 1 เดือน -30.8%) · ETH $1,395 +1.08%",
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $40,864 – สูงสุด $62,105 · 5 วัน -4.3% · 1 เดือน -30.8%\n\nข่าวล่าสุด:\n• Strategy ดอยหนัก ขาดทุนทิพย์ Bitcoin ทะลุ $2.6 หมื่นล้าน แซงหน้ามาร์เก็ตแคปหุ้น MSTR (Siam Blockchain)\n• รายงานชี้การโอนบิตคอยน์ทะลุ 3 หมื่นล้านดอลลาร์ ขณะที่สัดส่วนความเสี่ยงจากควอนตัมลดลง (WEEX)\n• วิตาลิก บูเตอริน เสนอเป้าหมายความปลอดภัย 160 บิตสำหรับอีเธอเรียม (WEEX)",
       "sourceName": "Siam Blockchain",
       "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOak8yUjNNTFJhZGhPN01PSnNFVkpjZDJhVEdUZW1NQkdWbDN0b0d3M3VIYkxJNHd5eTQ3Y19ZSlFaNXBCM2JoWHJxMTMtNnNpcTE5Rzk4YzA4TWE4UFpBR3BCSldLMV9CN0ZFdUNNU3hjWjVzdzN0ekJNaURiQ1l0b0tSNm81dXdBS1BpcXNQcUlmcjNqM0cwT0U1OUZVQQ?oc=5"
     },
@@ -34,14 +34,14 @@
       "id": "art-3",
       "title": "ตลาดหุ้นไทย",
       "summary": "หุ้นไทย: SET ทรงตัว +0.02% ที่ 1,441.71 จุด · บวกเด่น DELTA +3.25% · ลบเด่น BDMS -0.97%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 1,440.61 จุด – สูงสุด 1,450.22 จุด · 5 วัน +0.0% · 1 เดือน +0.0%\n\nข่าวล่าสุด:\n• #ทันหุ้น #ปันผล #Thailand #ลงทุน #ตลาดหุ้น #SET #เจาะหุ้นผู้นำกำไรเติบโตปี 2570 โอกาสลงทุนเปิดกว้างขึ้นจากการเปลี่ยนผ่านของปัจจัยขับเคลื่อนกำไร\n.\nนายพิริยพล คงวาณิช นักกลยุทธ์ BLS Wealth Research บอกว่า แม้เราคาดกำไรหลัก SET ปี 2027 ลดลง 4% YoY แต่หากไม่รวมกลุ่มพลังงานและปิโตรเคมี คาดกำไรยังเติบโต 10% นำโดยกลุ่มอิเล็กฯ ขนส่ง โรงไฟฟ้า อาหาร/เครื่องดื่ม รวมถึงค้าปลีก แต่เราให้น้ำหนักกับความชัดเจนของปัจจัยขับเคลื่อนกำไร (Earnings Visibility) มากกว่าอัตราการเติบโตเพียงอย่างเดียว ผ่าน 3 ธีมสำคัญ\n.\n1. Anti-commodity — ต้นทุนขาลง รายได้ขาขึ้น: เราคาดราคาน้ำมัน Brent เฉลี่ยลดลงจาก US92สู่US82/bbl ในปี 2027 (ราว -10% YoY) ขณะที่ราคาดีเซลลดลงจาก 38 สู่ 36 บาท/ลิตร (ราว -5% YoY) หนุนธุรกิจที่มีต้นทุนเชื่อมโยงกับราคาพลังงาน แม้สายการบินมีความอ่อนไหวเชิงบวกสูงที่สุด แต่เราให้น้ำหนักกับคุณภาพการเติบโตของกำไร โดยเฉพาะกลุ่มเครื่องดื่มและอาหารสัตว์เลี้ยงที่มีแรงหนุนจากอุปสงค์และต้นทุนที่ผ่อนคลาย เปิดโอกาสให้ทั้งรายได้และอัตรากำไรเติบโตพร้อมกัน รวมถึงโรงไฟฟ้า SPP ที่ได้ประโยชน์จากค่าไฟฟ้าขาขึ้นสวนทางกับ (Facebook)\n• บลูมเบิร์กชี้ “หุ้นไทย” เสี่ยงต่างชาติขายสุทธิปีที่ 4 ติดต่อกัน หลังแรงฟื้นตัวเริ่มแผ่ว (LINE TODAY)\n• หุ้นไทยเช้าบวก 1.46 จุด รับแรงฟื้นหุ้นเทคสหรัฐฯ จับตา SET แกว่ง 1,430–1,460 จุด (Thansettakij)",
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 1,440.60 จุด – สูงสุด 1,450.22 จุด · 5 วัน +0.0% · 1 เดือน +0.0%\n\nข่าวล่าสุด:\n• #ทันหุ้น #ปันผล #Thailand #ลงทุน #ตลาดหุ้น #SET #เจาะหุ้นผู้นำกำไรเติบโตปี 2570 โอกาสลงทุนเปิดกว้างขึ้นจากการเปลี่ยนผ่านของปัจจัยขับเคลื่อนกำไร\n.\nนายพิริยพล คงวาณิช นักกลยุทธ์ BLS Wealth Research บอกว่า แม้เราคาดกำไรหลัก SET ปี 2027 ลดลง 4% YoY แต่หากไม่รวมกลุ่มพลังงานและปิโตรเคมี คาดกำไรยังเติบโต 10% นำโดยกลุ่มอิเล็กฯ ขนส่ง โรงไฟฟ้า อาหาร/เครื่องดื่ม รวมถึงค้าปลีก แต่เราให้น้ำหนักกับความชัดเจนของปัจจัยขับเคลื่อนกำไร (Earnings Visibility) มากกว่าอัตราการเติบโตเพียงอย่างเดียว ผ่าน 3 ธีมสำคัญ\n.\n1. Anti-commodity — ต้นทุนขาลง รายได้ขาขึ้น: เราคาดราคาน้ำมัน Brent เฉลี่ยลดลงจาก US92สู่US82/bbl ในปี 2027 (ราว -10% YoY) ขณะที่ราคาดีเซลลดลงจาก 38 สู่ 36 บาท/ลิตร (ราว -5% YoY) หนุนธุรกิจที่มีต้นทุนเชื่อมโยงกับราคาพลังงาน แม้สายการบินมีความอ่อนไหวเชิงบวกสูงที่สุด แต่เราให้น้ำหนักกับคุณภาพการเติบโตของกำไร โดยเฉพาะกลุ่มเครื่องดื่มและอาหารสัตว์เลี้ยงที่มีแรงหนุนจากอุปสงค์และต้นทุนที่ผ่อนคลาย เปิดโอกาสให้ทั้งรายได้และอัตรากำไรเติบโตพร้อมกัน รวมถึงโรงไฟฟ้า SPP ที่ได้ประโยชน์จากค่าไฟฟ้าขาขึ้นสวนทางกับ (Facebook)\n• บลูมเบิร์กชี้ “หุ้นไทย” เสี่ยงต่างชาติขายสุทธิปีที่ 4 ติดต่อกัน หลังแรงฟื้นตัวเริ่มแผ่ว (LINE TODAY)\n• หุ้นไทยเช้าบวก 1.46 จุด รับแรงฟื้นหุ้นเทคสหรัฐฯ จับตา SET แกว่ง 1,430–1,460 จุด (Thansettakij)",
       "sourceName": "Facebook",
       "sourceUrl": "https://news.google.com/rss/articles/CBMivAZBVV95cUxOeFFpVkRKYmp6RDlyQ1Y4WlBSSjJsZGV3TjB5RTJxX3dSWlhOamlVVks2TTF5QnhBMXZleWJ3bnh3eFZvVXNyWTVON1hRVnBhT2FmRGlQelBGc2Y2TnEyT2pnakFoQnNkQkotaUhWcEIxWVZ0WkUtd290ZmZqYXNkT3MwOUdZcDZ6N0otdnl1N0tHNHRyUzNJei1velUwenBGX2NDQS1laWFtLTlWa0MtWlFZcWdoU1E3T1hRSDh4TTVFcS15MTZlVXVoVHk0aE9ERnM0U2p4VUVuTDcwYkxVdDZ6bnZkSFBQSUZkZllvSXpWTjJFeHpKcE1oS3FHSGlCRHR1MWk0WWpUUFlaZUxhUGpUUkd5SnYxVmRDOUhyZkFyRG5iREdBSlcyRk5MemlXWTdPVkg5VnlGdnFwSFFZUlZZc0RMY0wtQVI5dWl1LW9ha2o2M2h0ZFYzTnBqVlp2MHNpSWV3MUpOaW41U3hQYzZKNXZmaEl2UTM5VF95eUhfSUtheUFycGRjamtkZm13V3Q4X1dzLVJBUE1hcTZFVVFrZkVWdUwtaWh4VFhpT3JrSGJoVVE2aGhDVW5hTkFZLUNaVTFPZ3ZPWmM2ZG1XMjdSSndHdWdLcG8tZUt5d1NMWEFObFJ2T0NHRTVZX2ZsQmk5RkV2UDVvb3JHNTVWNXJibUFZbl9oN2Q0X1QxSE5NV1pMQjQ4dDFFdHlINFczZWI2Um5ycUxSMzFzdmNKWDRpelV6QmNPRmNaMVp4Z1I4OXZSWDc2RDlGaEh5STRCWHFrZ1ZzenZ0b2hXZENqY2stUzQ5Ylp2VU12ZTZMU2g0M0d2eVQ5dnM0UEdoQUFzYXpHLXVzMldvUWU4RkFYUDZkd2l1dV9HVmZVYUVxdk1vaGR6UnY1V29MTndEdXcxUGR1c0JWNDRnQ2c3TFBBLUtaS2J4d0UwSDVIX3JVV1RwYnRZdkRxLVFoWEcwV095MFVLR2JXNng4b2dfWTV3V2d1YTZQdlR0VWlhOFlhVHlOazZuOVdmM2c0cHJJR3NTOVNCTjItc3dielowTkZNVG5kTGVHeFhTRGZuZk1SUjI1Rmx5T05nVnFra2k?oc=5"
     },
     {
       "id": "art-4",
       "title": "ทองคำ & น้ำมัน",
-      "summary": "ทองคำ ปรับขึ้น +1.65% ที่ $3,699/oz · น้ำมันเบรนท์ $86.47 +0.34%",
+      "summary": "ทองคำ ปรับขึ้น +1.64% ที่ $3,699/oz · น้ำมันเบรนท์ $86.47 +0.34%",
       "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $3,425 – สูงสุด $3,881 · 5 วัน -1.3% · 1 เดือน -4.0%\n\nข่าวล่าสุด:\n• ราคาน้ำมันเชื้อเพลิงวันนี้ (17 ธันวาคม): ราคาน้ำมันโลกปรับตัวสูงขึ้นประมาณ 3% (Vietnam.vn)\n• บริษัท ไดอิจิ เวียดนาม ได้รับรางวัล \"10 ผลิตภัณฑ์ทองคำอันทรงเกียรติและคุณภาพสูงที่สุดประจำปี 2026\" (Vietnam.vn)\n• ราคาน้ำมันเชื้อเพลิงวันนี้ 17 ธันวาคม: ราคาน้ำมันในตลาดโลกปรับตัวสูงขึ้นอย่างรวดเร็ว ขณะที่ราคาน้ำมันในประเทศปรับตัวลงในช่วงบ่ายวันนี้ (Vietnam.vn)",
       "sourceName": "Vietnam.vn",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVllud0dMNUxudjVUTWxXVFhKQU0xTzdOajN3aUN0cWdaem1qdlA0cGVMU3pfcUhnUXRmLXpPZEJ1RDAtSTdHUkVsNU45VW9kQVc5Zi1RRXdrOGdFYXFrTmVWVnMxZUpIZHBKck50bGE0Z2NqbGJMZGU3ZndsZUNfY2hVYjNIcEp4eThr?oc=5"
@@ -50,32 +50,32 @@
   "keyCatalysts": [
     {
       "id": "cat-1",
-      "title": "Strategy ดอยหนัก ขาดทุนทิพย์ Bitcoin ทะลุ $2.6 หมื่นล้าน แซงหน้ามาร์เก็ตแคปหุ้น MSTR",
+      "title": "ราคาน้ำมันเชื้อเพลิงวันนี้ (17 ธันวาคม): ราคาน้ำมันโลกปรับตัวสูงขึ้นประมาณ 3%",
       "impact": "High",
-      "sentiment": "negative",
-      "description": "Siam Blockchain · ตลาดที่เกี่ยวข้องเคลื่อนไหว +1.72% ใน 24 ชม.",
-      "category": "คริปโต",
+      "sentiment": "positive",
+      "description": "Vietnam.vn · ตลาดที่เกี่ยวข้องเคลื่อนไหว +1.64% ใน 24 ชม.",
+      "category": "ทองคำ & น้ำมัน",
       "fullDetail": {
-        "overview": "Strategy ดอยหนัก ขาดทุนทิพย์ Bitcoin ทะลุ $2.6 หมื่นล้าน แซงหน้ามาร์เก็ตแคปหุ้น MSTR\n\nที่มา: Siam Blockchain · 17 ธ.ค. 2569 10:08 น.",
-        "marketImpact": "คริปโต เคลื่อนไหว +1.72% ใน 24 ชม.",
+        "overview": "ราคาน้ำมันเชื้อเพลิงวันนี้ (17 ธันวาคม): ราคาน้ำมันโลกปรับตัวสูงขึ้นประมาณ 3%\n\nที่มา: Vietnam.vn · 17 ธ.ค. 2569 10:21 น.",
+        "marketImpact": "ทองคำ & น้ำมัน เคลื่อนไหว +1.64% ใน 24 ชม.",
         "outlook": "อ่านข่าวต้นฉบับเพื่อดูรายละเอียดก่อนตัดสินใจ",
-        "sourceName": "Siam Blockchain",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOak8yUjNNTFJhZGhPN01PSnNFVkpjZDJhVEdUZW1NQkdWbDN0b0d3M3VIYkxJNHd5eTQ3Y19ZSlFaNXBCM2JoWHJxMTMtNnNpcTE5Rzk4YzA4TWE4UFpBR3BCSldLMV9CN0ZFdUNNU3hjWjVzdzN0ekJNaURiQ1l0b0tSNm81dXdBS1BpcXNQcUlmcjNqM0cwT0U1OUZVQQ?oc=5"
+        "sourceName": "Vietnam.vn",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVllud0dMNUxudjVUTWxXVFhKQU0xTzdOajN3aUN0cWdaem1qdlA0cGVMU3pfcUhnUXRmLXpPZEJ1RDAtSTdHUkVsNU45VW9kQVc5Zi1RRXdrOGdFYXFrTmVWVnMxZUpIZHBKck50bGE0Z2NqbGJMZGU3ZndsZUNfY2hVYjNIcEp4eThr?oc=5"
       }
     },
     {
       "id": "cat-2",
-      "title": "ราคาน้ำมันเชื้อเพลิงวันนี้ (17 ธันวาคม): ราคาน้ำมันโลกปรับตัวสูงขึ้นประมาณ 3%",
+      "title": "Strategy ดอยหนัก ขาดทุนทิพย์ Bitcoin ทะลุ $2.6 หมื่นล้าน แซงหน้ามาร์เก็ตแคปหุ้น MSTR",
       "impact": "High",
-      "sentiment": "neutral",
-      "description": "Vietnam.vn · ตลาดที่เกี่ยวข้องเคลื่อนไหว +1.65% ใน 24 ชม.",
-      "category": "ทองคำ & น้ำมัน",
+      "sentiment": "negative",
+      "description": "Siam Blockchain · ตลาดที่เกี่ยวข้องเคลื่อนไหว +1.59% ใน 24 ชม.",
+      "category": "คริปโต",
       "fullDetail": {
-        "overview": "ราคาน้ำมันเชื้อเพลิงวันนี้ (17 ธันวาคม): ราคาน้ำมันโลกปรับตัวสูงขึ้นประมาณ 3%\n\nที่มา: Vietnam.vn · 17 ธ.ค. 2569 10:21 น.",
-        "marketImpact": "ทองคำ & น้ำมัน เคลื่อนไหว +1.65% ใน 24 ชม.",
+        "overview": "Strategy ดอยหนัก ขาดทุนทิพย์ Bitcoin ทะลุ $2.6 หมื่นล้าน แซงหน้ามาร์เก็ตแคปหุ้น MSTR\n\nที่มา: Siam Blockchain · 17 ธ.ค. 2569 10:08 น.",
+        "marketImpact": "คริปโต เคลื่อนไหว +1.59% ใน 24 ชม.",
         "outlook": "อ่านข่าวต้นฉบับเพื่อดูรายละเอียดก่อนตัดสินใจ",
-        "sourceName": "Vietnam.vn",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVllud0dMNUxudjVUTWxXVFhKQU0xTzdOajN3aUN0cWdaem1qdlA0cGVMU3pfcUhnUXRmLXpPZEJ1RDAtSTdHUkVsNU45VW9kQVc5Zi1RRXdrOGdFYXFrTmVWVnMxZUpIZHBKck50bGE0Z2NqbGJMZGU3ZndsZUNfY2hVYjNIcEp4eThr?oc=5"
+        "sourceName": "Siam Blockchain",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOak8yUjNNTFJhZGhPN01PSnNFVkpjZDJhVEdUZW1NQkdWbDN0b0d3M3VIYkxJNHd5eTQ3Y19ZSlFaNXBCM2JoWHJxMTMtNnNpcTE5Rzk4YzA4TWE4UFpBR3BCSldLMV9CN0ZFdUNNU3hjWjVzdzN0ekJNaURiQ1l0b0tSNm81dXdBS1BpcXNQcUlmcjNqM0cwT0U1OUZVQQ?oc=5"
       }
     },
     {
@@ -142,8 +142,8 @@
       "change": -0.97
     },
     {
-      "symbol": "ADVANC",
-      "change": -0.9
+      "symbol": "AOT",
+      "change": -0.93
     }
   ],
   "dataStats": {
