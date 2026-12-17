@@ -1,778 +1,2460 @@
 {
   "NVDA": {
     "symbol": "NVDA",
+    "name": "NVIDIA",
+    "group": "us",
     "price": 123.28,
     "change24h": 3.41,
     "changeAmount": 4.06,
     "high24h": 124.44,
     "low24h": 118.25,
+    "change5d": -7.18,
+    "change1m": -20.7,
+    "sma5": 123.84,
+    "sma20": 140.29,
+    "low20": 118.25,
+    "high20": 171.5,
     "sparkline": [
-      122.35,
-      121.04,
-      119.49,
-      119.97,
-      120.11,
-      121.81,
+      129.86,
+      132.82,
+      125.57,
+      127.53,
+      123.62,
+      119.22,
       123.28
     ],
-    "updatedAt": "2026-12-17T03:22:46.611Z"
+    "marketTime": "2026-12-16T21:00:00.000Z",
+    "updatedAt": "2026-12-17T04:54:42.900Z",
+    "news": [
+      {
+        "title": "NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility As New Generations Emerge",
+        "link": "https://stocktwits.com/news-articles/markets/equity/nvda-china-chip-sales-bessent-export-approvals/cNdc25URach?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T04:08:31.000Z"
+      },
+      {
+        "title": "Asia stocks rise on chipmaker gains; central bank decisions loom",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-rise-chipmaker-gains-035205001.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T03:52:05.000Z"
+      },
+      {
+        "title": "Nvidia's Best Quarter Ever Came With a List of Warnings. Here Are 3 Worth Reading.",
+        "link": "https://www.fool.com/investing/2026/12/16/nvidia-s-best-quarter-ever-came-with-a-list-of-warnings-here-are-3-worth-reading/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T03:50:01.000Z"
+      }
+    ],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 90,
+      "reasoning": "ราคา $123.28 อยู่ใต้ค่าเฉลี่ย 20 วัน ($140.29) 12.1% · 5 วัน -7.2% · 1 เดือน -20.7%",
+      "support": "$118.25",
+      "resistance": "$171.50",
+      "keyNews": "NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility As New Generations Emerge",
+      "sourceUrl": "https://stocktwits.com/news-articles/markets/equity/nvda-china-chip-sales-bessent-export-approvals/cNdc25URach?.tsrc=rss"
+    }
   },
   "TSLA": {
     "symbol": "TSLA",
+    "name": "Tesla",
+    "group": "us",
     "price": 363.56,
     "change24h": -0.72,
     "changeAmount": -2.62,
     "high24h": 371.61,
-    "low24h": 358.95,
+    "low24h": 358.93,
+    "change5d": 4.17,
+    "change1m": -4.35,
+    "sma5": 357.87,
+    "sma20": 381.18,
+    "low20": 343.6,
+    "high20": 430.5,
     "sparkline": [
-      366.02,
-      364.5,
-      361.99,
-      362.52,
-      362.51,
-      367.74,
+      364.7,
+      349.02,
+      347.87,
+      349.17,
+      362.57,
+      366.18,
       363.56
     ],
-    "updatedAt": "2026-12-17T03:22:46.668Z"
+    "marketTime": "2026-12-16T21:00:01.000Z",
+    "updatedAt": "2026-12-17T04:54:43.090Z",
+    "news": [
+      {
+        "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
+        "link": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures-rise-with.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T04:07:43.000Z"
+      },
+      {
+        "title": "Jim Cramer Is ‘Delighted’ for SpaceX Holders That the Tesla Deal Died",
+        "link": "https://247wallst.com/investing/2026/12/16/jim-cramer-is-delighted-for-spacex-holders-that-the-tesla-deal-died/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T01:51:40.000Z"
+      },
+      {
+        "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+        "link": "https://finance.yahoo.com/technology/ai/articles/tesla-kicks-off-regulatory-push-223049179.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-16T22:30:49.000Z"
+      }
+    ],
+    "forecast": {
+      "direction": "neutral",
+      "signalLabel": "แกว่งในกรอบ (Sideways)",
+      "confidence": 70,
+      "reasoning": "ราคา $363.56 อยู่ใต้ค่าเฉลี่ย 20 วัน ($381.18) 4.6% · 5 วัน +4.2% · 1 เดือน -4.3%",
+      "support": "$343.60",
+      "resistance": "$430.50",
+      "keyNews": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
+      "sourceUrl": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures-rise-with.html?.tsrc=rss"
+    }
   },
   "AAPL": {
     "symbol": "AAPL",
+    "name": "Apple",
+    "group": "us",
     "price": 326.57,
     "change24h": -0.34,
     "changeAmount": -1.11,
     "high24h": 328.48,
     "low24h": 323.2,
+    "change5d": -7.3,
+    "change1m": -7.2,
+    "sma5": 333.4,
+    "sma20": 346.66,
+    "low20": 323.2,
+    "high20": 359.5,
     "sparkline": [
-      325.09,
-      326.32,
-      324.92,
-      325.34,
-      326.5,
-      327.43,
+      354.05,
+      352.27,
+      341.43,
+      338.65,
+      332.67,
+      327.68,
       326.57
     ],
-    "updatedAt": "2026-12-17T03:22:46.724Z"
+    "marketTime": "2026-12-16T21:00:01.000Z",
+    "updatedAt": "2026-12-17T04:54:43.314Z",
+    "news": [
+      {
+        "title": "Apple Just Picked Micron to Make Memory Chips in Virginia. Here's What the Deal Is Actually Worth to Micron Stock.",
+        "link": "https://www.fool.com/investing/2026/12/16/apple-just-picked-micron-to-make-memory-chips-in-virginia-here-s-what-the-deal-is-actually-worth-to-micron-stock/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T03:03:02.000Z"
+      },
+      {
+        "title": "Tim Cook Promised to Put Apple’s Tariff Refunds Into American Manufacturing. Now, Apple Is Committing $8.5 Billion to Micron for Memory Made in Virginia",
+        "link": "https://247wallst.com/investing/2026/12/16/tim-cook-promised-to-put-apples-tariff-refunds-into-american-manufacturing-now-apple-is-committing-8-5-billion-to-micron-for-memory-made-in-virginia/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T02:35:24.000Z"
+      },
+      {
+        "title": "Micron Stock Jumps 8% on Apple Deal, but Will Earnings Extend Rally or Sink It?",
+        "link": "https://beincrypto.com/micron-earnings-rally-or-sink-stock/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T02:11:00.000Z"
+      }
+    ],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 79,
+      "reasoning": "ราคา $326.57 อยู่ใต้ค่าเฉลี่ย 20 วัน ($346.66) 5.8% · 5 วัน -7.3% · 1 เดือน -7.2%",
+      "support": "$323.20",
+      "resistance": "$359.50",
+      "keyNews": "Apple Just Picked Micron to Make Memory Chips in Virginia. Here's What the Deal Is Actually Worth to Micron Stock.",
+      "sourceUrl": "https://www.fool.com/investing/2026/12/16/apple-just-picked-micron-to-make-memory-chips-in-virginia-here-s-what-the-deal-is-actually-worth-to-micron-stock/?.tsrc=rss"
+    }
   },
   "MSFT": {
     "symbol": "MSFT",
+    "name": "Microsoft",
+    "group": "us",
     "price": 422.29,
     "change24h": 0,
     "changeAmount": 0.01,
     "high24h": 426.3,
     "low24h": 418.67,
+    "change5d": -7.77,
+    "change1m": -16.58,
+    "sma5": 430.85,
+    "sma20": 468.32,
+    "low20": 418.67,
+    "high20": 526.49,
     "sparkline": [
-      421.55,
-      420.87,
-      421.04,
-      424.04,
-      424.85,
-      424.96,
+      476.88,
+      457.89,
+      441.6,
+      439.91,
+      428.19,
+      422.28,
       422.29
     ],
-    "updatedAt": "2026-12-17T03:22:46.779Z"
+    "marketTime": "2026-12-16T21:00:00.000Z",
+    "updatedAt": "2026-12-17T04:54:43.516Z",
+    "news": [
+      {
+        "title": "Cybersecurity experts say don't panic about recent AI announcements",
+        "link": "https://finance.yahoo.com/technology/article/cybersecurity-experts-say-dont-panic-about-recent-ai-announcements-185251349.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-16T18:52:51.000Z"
+      },
+      {
+        "title": "Why AI Agents Making Money Is Scarier Than You Think",
+        "link": "https://myfirstmillion.videonest.co/videos/2682075/why-ai-agents-making-money-is-scarier-than-you-thi-99Ti3vPtgu?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T03:34:45.000Z"
+      },
+      {
+        "title": "Amazon, Microsoft Join Google, Meta In Trump’s AI Safety Pact: What It Means For Big Tech",
+        "link": "https://stocktwits.com/news-articles/markets/equity/amazon-microsoft-join-google-meta-in-trump-s-ai-safety-pact-what-it-means-for-big-tech/cNdcG9KRacB?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T02:22:03.000Z"
+      }
+    ],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 90,
+      "reasoning": "ราคา $422.29 อยู่ใต้ค่าเฉลี่ย 20 วัน ($468.32) 9.8% · 5 วัน -7.8% · 1 เดือน -16.6%",
+      "support": "$418.67",
+      "resistance": "$526.49",
+      "keyNews": "Cybersecurity experts say don't panic about recent AI announcements",
+      "sourceUrl": "https://finance.yahoo.com/technology/article/cybersecurity-experts-say-dont-panic-about-recent-ai-announcements-185251349.html?.tsrc=rss"
+    }
   },
   "PLTR": {
     "symbol": "PLTR",
+    "name": "Palantir",
+    "group": "us",
     "price": 182.96,
     "change24h": 2.81,
     "changeAmount": 5,
     "high24h": 184.04,
     "low24h": 177.23,
+    "change5d": -2.89,
+    "change1m": 16.86,
+    "sma5": 179.5,
+    "sma20": 172.53,
+    "low20": 142.28,
+    "high20": 192.22,
     "sparkline": [
-      180.23,
-      180.82,
-      179.28,
-      180.58,
-      180.24,
-      182.13,
+      184.42,
+      188.41,
+      180.87,
+      179.83,
+      175.89,
+      177.96,
       182.96
     ],
-    "updatedAt": "2026-12-17T03:22:46.835Z"
+    "marketTime": "2026-12-16T21:00:01.000Z",
+    "updatedAt": "2026-12-17T04:54:43.855Z",
+    "news": [
+      {
+        "title": "Michael Burry Calls PLTR A ‘Bubble Stock With A Cult Following’ — Eyes The ‘Other Side’ Of Cathie Wood’s NVDA Sale",
+        "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-pltr-bubble-stock-cult-following-other-side-cathie-wood-nvda-sale/cNdcT4ORacX?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T03:33:53.000Z"
+      },
+      {
+        "title": "Cathie Wood’s ARK Invest Loads Up On ABSI Stock For A Second Day, Offloads NVDA, AMZN, META, PLTR, SHOP",
+        "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-absi-stock-for-a-second-day-offloads-nvda-amzn-meta-pltr-shop/cNdcRjmRacO?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T03:08:27.000Z"
+      },
+      {
+        "title": "Why Palantir Technologies (PLTR) Is Back In The Spotlight",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/why-palantir-technologies-pltr-back-211327754.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-16T21:13:27.000Z"
+      }
+    ],
+    "forecast": {
+      "direction": "neutral",
+      "signalLabel": "แกว่งในกรอบ (Sideways)",
+      "confidence": 74,
+      "reasoning": "ราคา $182.96 อยู่เหนือค่าเฉลี่ย 20 วัน ($172.53) 6.0% · 5 วัน -2.9% · 1 เดือน +16.9%",
+      "support": "$142.28",
+      "resistance": "$192.22",
+      "keyNews": "Michael Burry Calls PLTR A ‘Bubble Stock With A Cult Following’ — Eyes The ‘Other Side’ Of Cathie Wood’s NVDA Sale",
+      "sourceUrl": "https://stocktwits.com/news-articles/markets/equity/michael-burry-pltr-bubble-stock-cult-following-other-side-cathie-wood-nvda-sale/cNdcT4ORacX?.tsrc=rss"
+    }
   },
   "AMD": {
     "symbol": "AMD",
+    "name": "AMD",
+    "group": "us",
     "price": 454.45,
     "change24h": 9.3,
     "changeAmount": 38.66,
     "high24h": 460.44,
     "low24h": 429.73,
+    "change5d": 3.79,
+    "change1m": -9.73,
+    "sma5": 421.29,
+    "sma20": 441.19,
+    "low20": 370.4,
+    "high20": 555.01,
     "sparkline": [
-      441.48,
-      442.44,
-      436.93,
-      438.18,
-      439.67,
-      452.77,
+      418.96,
+      437.85,
+      407.45,
+      420.28,
+      408.5,
+      415.79,
       454.45
     ],
-    "updatedAt": "2026-12-17T03:22:46.895Z"
+    "marketTime": "2026-12-16T21:00:01.000Z",
+    "updatedAt": "2026-12-17T04:54:44.042Z",
+    "news": [
+      {
+        "title": "Asia stocks rise on chipmaker gains; central bank decisions loom",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-rise-chipmaker-gains-035205001.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T03:52:05.000Z"
+      },
+      {
+        "title": "Trump Floats More Chip Exports to China: How to Play AMD Stock Here",
+        "link": "https://www.barchart.com/story/news/9316882/trump-floats-more-chip-exports-to-china-how-to-play-amd-stock-here?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-16T20:08:43.000Z"
+      },
+      {
+        "title": "Why Advanced Micro Devices Stock Is Up Today",
+        "link": "https://www.fool.com/investing/2026/12/16/why-advanced-micro-devices-stock-is-up-today/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-16T18:55:01.000Z"
+      }
+    ],
+    "forecast": {
+      "direction": "neutral",
+      "signalLabel": "แกว่งในกรอบ (Sideways)",
+      "confidence": 63,
+      "reasoning": "ราคา $454.45 อยู่เหนือค่าเฉลี่ย 20 วัน ($441.19) 3.0% · 5 วัน +3.8% · 1 เดือน -9.7%",
+      "support": "$370.40",
+      "resistance": "$555.01",
+      "keyNews": "Asia stocks rise on chipmaker gains; central bank decisions loom",
+      "sourceUrl": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-rise-chipmaker-gains-035205001.html?.tsrc=rss"
+    }
   },
   "META": {
     "symbol": "META",
+    "name": "Meta",
+    "group": "us",
     "price": 677.91,
     "change24h": 3.07,
     "changeAmount": 20.19,
-    "high24h": 681.27,
+    "high24h": 681.31,
     "low24h": 661.55,
+    "change5d": 4.11,
+    "change1m": 9.54,
+    "sma5": 666.29,
+    "sma20": 633.72,
+    "low20": 558.68,
+    "high20": 692.65,
     "sparkline": [
-      662.87,
-      674.62,
-      667.78,
-      666.17,
-      667.04,
-      675.06,
+      660.62,
+      651.17,
+      649.34,
+      687.34,
+      659.14,
+      657.72,
       677.91
     ],
-    "updatedAt": "2026-12-17T03:22:46.960Z"
+    "marketTime": "2026-12-16T21:00:01.000Z",
+    "updatedAt": "2026-12-17T04:54:44.232Z",
+    "news": [
+      {
+        "title": "Cathie Wood’s ARK Invest Loads Up On ABSI Stock For A Second Day, Offloads NVDA, AMZN, META, PLTR, SHOP",
+        "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-absi-stock-for-a-second-day-offloads-nvda-amzn-meta-pltr-shop/cNdcRjmRacO?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T03:08:27.000Z"
+      },
+      {
+        "title": "Amazon, Microsoft Join Google, Meta In Trump’s AI Safety Pact: What It Means For Big Tech",
+        "link": "https://stocktwits.com/news-articles/markets/equity/amazon-microsoft-join-google-meta-in-trump-s-ai-safety-pact-what-it-means-for-big-tech/cNdcG9KRacB?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T02:22:03.000Z"
+      },
+      {
+        "title": "Meta's data center in Richland Parish brings $4B in customer benefits, set to save Entergy Louisiana customers an average of $100 annually on their bills",
+        "link": "https://finance.yahoo.com/energy/articles/metas-data-center-richland-parish-005000384.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T00:50:00.000Z"
+      }
+    ],
+    "forecast": {
+      "direction": "bullish",
+      "signalLabel": "แนวโน้มขาขึ้น (Uptrend)",
+      "confidence": 79,
+      "reasoning": "ราคา $677.91 อยู่เหนือค่าเฉลี่ย 20 วัน ($633.72) 7.0% · 5 วัน +4.1% · 1 เดือน +9.5%",
+      "support": "$558.68",
+      "resistance": "$692.65",
+      "keyNews": "Cathie Wood’s ARK Invest Loads Up On ABSI Stock For A Second Day, Offloads NVDA, AMZN, META, PLTR, SHOP",
+      "sourceUrl": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-absi-stock-for-a-second-day-offloads-nvda-amzn-meta-pltr-shop/cNdcRjmRacO?.tsrc=rss"
+    }
   },
   "GOOGL": {
     "symbol": "GOOGL",
+    "name": "Alphabet",
+    "group": "us",
     "price": 266,
     "change24h": 1.31,
     "changeAmount": 3.43,
     "high24h": 266.75,
     "low24h": 259,
+    "change5d": -5.85,
+    "change1m": -5.07,
+    "sma5": 267.2,
+    "sma20": 279.22,
+    "low20": 259,
+    "high20": 301.68,
     "sparkline": [
-      261.98,
-      262.01,
-      262.32,
-      263.02,
-      263.63,
-      265.62,
+      284.55,
+      282.54,
+      271.98,
+      268.85,
+      266.59,
+      262.57,
       266
     ],
-    "updatedAt": "2026-12-17T03:22:47.015Z"
+    "marketTime": "2026-12-16T21:00:01.000Z",
+    "updatedAt": "2026-12-17T04:54:44.419Z",
+    "news": [
+      {
+        "title": "Why Warby Parker’s Lack of A-List Celebrities Is a Problem for Its AI Glasses",
+        "link": "https://finance.yahoo.com/m/a65bc8bd-7690-3e31-beac-0da493c8bb22/why-warby-parker%E2%80%99s-lack-of.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T03:58:00.000Z"
+      },
+      {
+        "title": "Google to Pay Record $1 Billion Over Gemini Rollout to Children: Zohran Mamdani Says ‘Big Tech Doesn’t Dictate How Our Kids Learn’",
+        "link": "https://finance.yahoo.com/technology/ai/articles/google-pay-record-1-billion-025025727.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T02:50:25.000Z"
+      },
+      {
+        "title": "Amazon, Microsoft Join Google, Meta In Trump’s AI Safety Pact: What It Means For Big Tech",
+        "link": "https://stocktwits.com/news-articles/markets/equity/amazon-microsoft-join-google-meta-in-trump-s-ai-safety-pact-what-it-means-for-big-tech/cNdcG9KRacB?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T02:22:03.000Z"
+      }
+    ],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 73,
+      "reasoning": "ราคา $266.00 อยู่ใต้ค่าเฉลี่ย 20 วัน ($279.22) 4.7% · 5 วัน -5.8% · 1 เดือน -5.1%",
+      "support": "$259.00",
+      "resistance": "$301.68",
+      "keyNews": "Why Warby Parker’s Lack of A-List Celebrities Is a Problem for Its AI Glasses",
+      "sourceUrl": "https://finance.yahoo.com/m/a65bc8bd-7690-3e31-beac-0da493c8bb22/why-warby-parker%E2%80%99s-lack-of.html?.tsrc=rss"
+    }
   },
   "AMZN": {
     "symbol": "AMZN",
+    "name": "Amazon",
+    "group": "us",
     "price": 250.29,
     "change24h": -0.23,
     "changeAmount": -0.58,
-    "high24h": 251.01,
+    "high24h": 250.88,
     "low24h": 245.56,
+    "change5d": -2.82,
+    "change1m": -2.95,
+    "sma5": 251.34,
+    "sma20": 255.21,
+    "low20": 235.96,
+    "high20": 274,
     "sparkline": [
-      247.24,
-      247.85,
-      246.9,
-      247.64,
-      248.99,
-      250.09,
+      259.43,
+      257.55,
+      249.89,
+      252.39,
+      253.28,
+      250.87,
       250.29
     ],
-    "updatedAt": "2026-12-17T03:22:47.072Z"
+    "marketTime": "2026-12-16T21:00:00.000Z",
+    "updatedAt": "2026-12-17T04:54:44.608Z",
+    "news": [
+      {
+        "title": "Cathie Wood’s ARK Invest Loads Up On ABSI Stock For A Second Day, Offloads NVDA, AMZN, META, PLTR, SHOP",
+        "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-absi-stock-for-a-second-day-offloads-nvda-amzn-meta-pltr-shop/cNdcRjmRacO?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T03:08:27.000Z"
+      },
+      {
+        "title": "MacKenzie Scott Just Gave Feeding America $1 Billion, About 1% of What Her Amazon Shares From the Jeff Bezos Divorce Would Be Worth Today. Here’s What a 66-Year-Old Who Bought Amazon That Day Saves by Giving the Way She Does",
+        "link": "https://247wallst.com/investing/2026/12/16/mackenzie-scott-just-gave-feeding-america-1-billion-about-1-of-what-her-amazon-shares-from-the-jeff-bezos-divorce-would-be-worth-today-heres-what-a-66-year-old-who-bought-amazon-that-day-saves-by/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T02:47:00.000Z"
+      },
+      {
+        "title": "Amazon, Microsoft Join Google, Meta In Trump’s AI Safety Pact: What It Means For Big Tech",
+        "link": "https://stocktwits.com/news-articles/markets/equity/amazon-microsoft-join-google-meta-in-trump-s-ai-safety-pact-what-it-means-for-big-tech/cNdcG9KRacB?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T02:22:03.000Z"
+      }
+    ],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 57,
+      "reasoning": "ราคา $250.29 อยู่ใต้ค่าเฉลี่ย 20 วัน ($255.21) 1.9% · 5 วัน -2.8% · 1 เดือน -3.0%",
+      "support": "$235.96",
+      "resistance": "$274.00",
+      "keyNews": "Cathie Wood’s ARK Invest Loads Up On ABSI Stock For A Second Day, Offloads NVDA, AMZN, META, PLTR, SHOP",
+      "sourceUrl": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-absi-stock-for-a-second-day-offloads-nvda-amzn-meta-pltr-shop/cNdcRjmRacO?.tsrc=rss"
+    }
   },
   "COIN": {
     "symbol": "COIN",
+    "name": "Coinbase",
+    "group": "us",
     "price": 86.57,
     "change24h": -4.13,
     "changeAmount": -3.73,
     "high24h": 89.28,
     "low24h": 84.7,
+    "change5d": -19.39,
+    "change1m": -24.73,
+    "sma5": 93.94,
+    "sma20": 101.39,
+    "low20": 84.7,
+    "high20": 115.7,
     "sparkline": [
-      88.24,
-      87.27,
-      85.53,
-      85.6,
-      85.21,
-      86.45,
+      98.67,
+      107.39,
+      100.59,
+      97.53,
+      94.69,
+      90.3,
       86.57
     ],
-    "updatedAt": "2026-12-17T03:22:47.161Z"
+    "marketTime": "2026-12-16T21:00:01.000Z",
+    "updatedAt": "2026-12-17T04:54:44.796Z",
+    "news": [
+      {
+        "title": "Coinbase takes on Wall Street with stock perpetuals",
+        "link": "https://finance.yahoo.com/video/coinbase-takes-wall-street-stock-040000340.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T04:00:00.000Z"
+      },
+      {
+        "title": "Coinbase gives Wall St. the crypto treatment, Bank of England puts stablecoins on a leash",
+        "link": "https://finance.yahoo.com/video/coinbase-gives-wall-st-the-crypto-treatment-bank-of-england-puts-stablecoins-on-a-leash-161843088.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-16T16:18:43.000Z"
+      },
+      {
+        "title": "HOOD vs COIN pair trade: valuation gap, setup, and timing risks",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/hood-vs-coin-pair-trade-210733226.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-16T21:07:33.000Z"
+      }
+    ],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 90,
+      "reasoning": "ราคา $86.57 อยู่ใต้ค่าเฉลี่ย 20 วัน ($101.39) 14.6% · 5 วัน -19.4% · 1 เดือน -24.7%",
+      "support": "$84.70",
+      "resistance": "$115.70",
+      "keyNews": "Coinbase takes on Wall Street with stock perpetuals",
+      "sourceUrl": "https://finance.yahoo.com/video/coinbase-takes-wall-street-stock-040000340.html?.tsrc=rss"
+    }
   },
   "ARM": {
     "symbol": "ARM",
+    "name": "Arm",
+    "group": "us",
     "price": 170.79,
     "change24h": 9.17,
     "changeAmount": 14.35,
     "high24h": 173.31,
     "low24h": 162.48,
+    "change5d": 5.99,
+    "change1m": -6.87,
+    "sma5": 157.64,
+    "sma20": 165.28,
+    "low20": 143.55,
+    "high20": 191.65,
     "sparkline": [
-      168.79,
-      167.06,
-      167.35,
-      164.54,
-      165.45,
-      170.4,
+      153.43,
+      161.14,
+      152.12,
+      156.95,
+      151.9,
+      156.44,
       170.79
     ],
-    "updatedAt": "2026-12-17T03:22:47.215Z"
+    "marketTime": "2026-12-16T21:00:01.000Z",
+    "updatedAt": "2026-12-17T04:54:44.981Z",
+    "news": [
+      {
+        "title": "Arm Holdings (ARM) Shares Moved, What Is Behind The Attention?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-arm-shares-moved-211221777.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-16T21:12:21.000Z"
+      },
+      {
+        "title": "Arm Stocks Jump 8.81% as Chip Export Readout Extends Semiconductor Rally",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/arm-stocks-jump-8-81-190132759.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-16T19:01:32.000Z"
+      },
+      {
+        "title": "Why Arm Holdings Stock Jumped Today",
+        "link": "https://www.fool.com/investing/2026/12/16/why-arm-holdings-stock-jumped-today/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-16T16:40:02.000Z"
+      }
+    ],
+    "forecast": {
+      "direction": "neutral",
+      "signalLabel": "แกว่งในกรอบ (Sideways)",
+      "confidence": 67,
+      "reasoning": "ราคา $170.79 อยู่เหนือค่าเฉลี่ย 20 วัน ($165.28) 3.3% · 5 วัน +6.0% · 1 เดือน -6.9%",
+      "support": "$143.55",
+      "resistance": "$191.65",
+      "keyNews": "Arm Holdings (ARM) Shares Moved, What Is Behind The Attention?",
+      "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-arm-shares-moved-211221777.html?.tsrc=rss"
+    }
   },
   "INTC": {
     "symbol": "INTC",
+    "name": "Intel",
+    "group": "us",
     "price": 53.65,
     "change24h": 4.54,
     "changeAmount": 2.33,
     "high24h": 54.51,
     "low24h": 51.58,
+    "change5d": -6.78,
+    "change1m": -2.76,
+    "sma5": 52.95,
+    "sma20": 56.26,
+    "low20": 49.16,
+    "high20": 63.92,
     "sparkline": [
-      54.35,
-      52.99,
-      52.08,
-      52.3,
-      52.17,
-      53.37,
+      55.35,
+      57.55,
+      53.28,
+      54.65,
+      51.86,
+      51.32,
       53.65
     ],
-    "updatedAt": "2026-12-17T03:22:47.274Z"
+    "marketTime": "2026-12-16T21:00:01.000Z",
+    "updatedAt": "2026-12-17T04:54:45.184Z",
+    "news": [
+      {
+        "title": "Intel Stocks Climb 3.52% With Chip Rally Though Export Readout Changes Little for It",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-climb-3-52-165741596.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-16T16:57:41.000Z"
+      },
+      {
+        "title": "Bechtel to Complete Intel's Arizona Chipmaking Facility",
+        "link": "https://finance.yahoo.com/technology/articles/bechtel-complete-intels-arizona-chipmaking-150000491.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-16T15:00:00.000Z"
+      },
+      {
+        "title": "Intel Corporation (INTC) Positioned to Meet Demand for Non-Taiwanese Advanced Chip Capacity",
+        "link": "https://finance.yahoo.com/technology/articles/intel-corporation-intc-positioned-meet-145940618.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-16T14:59:40.000Z"
+      }
+    ],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 74,
+      "reasoning": "ราคา $53.65 อยู่ใต้ค่าเฉลี่ย 20 วัน ($56.26) 4.6% · 5 วัน -6.8% · 1 เดือน -2.8%",
+      "support": "$49.16",
+      "resistance": "$63.92",
+      "keyNews": "Intel Stocks Climb 3.52% With Chip Rally Though Export Readout Changes Little for It",
+      "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-climb-3-52-165741596.html?.tsrc=rss"
+    }
   },
   "NFLX": {
     "symbol": "NFLX",
+    "name": "Netflix",
+    "group": "us",
     "price": 59.6,
     "change24h": 1.76,
     "changeAmount": 1.03,
     "high24h": 59.85,
     "low24h": 58.53,
+    "change5d": -0.57,
+    "change1m": -0.13,
+    "sma5": 59.89,
+    "sma20": 59.54,
+    "low20": 56.56,
+    "high20": 62.71,
     "sparkline": [
-      58.67,
-      59.01,
-      59.02,
-      59.06,
-      59.4,
-      59.74,
+      59.46,
+      59.94,
+      59.99,
+      61.89,
+      59.41,
+      58.57,
       59.6
     ],
-    "updatedAt": "2026-12-17T03:22:47.329Z"
+    "marketTime": "2026-12-16T21:00:01.000Z",
+    "updatedAt": "2026-12-17T04:54:45.371Z",
+    "news": [
+      {
+        "title": "Netflix has a subscriber problem that Amazon Prime avoids",
+        "link": "https://www.thestreet.com/technology/netflix-has-a-subscriber-problem-that-amazon-prime-avoids?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T00:37:00.000Z"
+      },
+      {
+        "title": "The “Existential” Threat to Netflix and Disney Is Clawing Viewers Back From GTA VI, per Julia Alexander",
+        "link": "https://www.tikr.com/blog/the-existential-threat-to-netflix-and-disney-is-clawing-viewers-back-from-gta-vi-per-julia-alexander?ref=yahoofinance&tlnk=yf-261216-rqhvpjr7&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-16T16:32:52.000Z"
+      },
+      {
+        "title": "GTN vs. NFLX: Which Stock Is the Better Value Option?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/gtn-vs-nflx-stock-better-154002259.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-16T15:40:02.000Z"
+      }
+    ],
+    "forecast": {
+      "direction": "neutral",
+      "signalLabel": "แกว่งในกรอบ (Sideways)",
+      "confidence": 46,
+      "reasoning": "ราคา $59.60 อยู่เหนือค่าเฉลี่ย 20 วัน ($59.54) 0.1% · 5 วัน -0.6% · 1 เดือน -0.1%",
+      "support": "$56.56",
+      "resistance": "$62.71",
+      "keyNews": "Netflix has a subscriber problem that Amazon Prime avoids",
+      "sourceUrl": "https://www.thestreet.com/technology/netflix-has-a-subscriber-problem-that-amazon-prime-avoids?.tsrc=rss"
+    }
   },
   "TSM": {
     "symbol": "TSM",
+    "name": "TSMC",
+    "group": "us",
     "price": 333.4,
     "change24h": 5.04,
     "changeAmount": 15.99,
     "high24h": 335.94,
     "low24h": 326.09,
+    "change5d": -2.35,
+    "change1m": -7.31,
+    "sma5": 325.85,
+    "sma20": 346.99,
+    "low20": 317.3,
+    "high20": 386.9,
     "sparkline": [
-      331.23,
-      331.2,
-      328.37,
-      329.08,
-      329.13,
-      331.63,
+      337.64,
+      341.43,
+      324.26,
+      330.97,
+      323.2,
+      317.41,
       333.4
     ],
-    "updatedAt": "2026-12-17T03:22:47.387Z"
+    "marketTime": "2026-12-16T21:00:02.000Z",
+    "updatedAt": "2026-12-17T04:54:45.569Z",
+    "news": [
+      {
+        "title": "Here's Where I Think Taiwan Semiconductor Stock Will Be in 3 Years",
+        "link": "https://www.fool.com/investing/2026/12/16/here-s-where-i-think-taiwan-semiconductor-stock-will-be-in-3-years/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T00:52:02.000Z"
+      },
+      {
+        "title": "Taiwan Semiconductor Is 35% Below Its High. Cathie Wood Just Bought $11 Million More",
+        "link": "https://www.tikr.com/blog/cathie-wood-just-bought-11-million-of-taiwan-semiconductor?ref=yahoofinance&tlnk=yf-261216-3m2f5mp3&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-16T23:51:04.000Z"
+      },
+      {
+        "title": "SpaceX And Broadcom Are Reportedly Building AI Chip That Could Arrive As Early As 2028 In Fresh Blow To Nvidia",
+        "link": "https://stocktwits.com/news-articles/markets/equity/space-x-and-broadcom-are-reportedly-building-ai-chip-that-could-arrive-as-early-as-2028-in-fresh-blow-to-nvidia/cNdGouhRacc?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-16T23:24:43.000Z"
+      }
+    ],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 64,
+      "reasoning": "ราคา $333.40 อยู่ใต้ค่าเฉลี่ย 20 วัน ($346.99) 3.9% · 5 วัน -2.4% · 1 เดือน -7.3%",
+      "support": "$317.30",
+      "resistance": "$386.90",
+      "keyNews": "Here's Where I Think Taiwan Semiconductor Stock Will Be in 3 Years",
+      "sourceUrl": "https://www.fool.com/investing/2026/12/16/here-s-where-i-think-taiwan-semiconductor-stock-will-be-in-3-years/?.tsrc=rss"
+    }
   },
   "BTC-USD": {
     "symbol": "BTC-USD",
-    "price": 44761.09,
-    "change24h": 1.77,
-    "changeAmount": 779.35,
+    "name": "Bitcoin",
+    "group": "crypto",
+    "price": 44995.1,
+    "change24h": 1.72,
+    "changeAmount": 760.71,
     "high24h": 45192.58,
     "low24h": 43844.64,
+    "change5d": -4.12,
+    "change1m": -30.66,
+    "sma5": 46022.79,
+    "sma20": 50688.06,
+    "low20": 40863.93,
+    "high20": 62104.9,
     "sparkline": [
-      44013.36,
-      44147.65,
-      44319.47,
-      44635.24,
-      44936.37,
-      44824.81,
-      44761.09
+      46876.63,
+      46930.45,
+      47602.06,
+      47585.77,
+      45696.64,
+      44234.39,
+      44995.1
     ],
-    "updatedAt": "2026-12-17T03:22:47.445Z"
+    "marketTime": "2026-12-17T04:54:39.000Z",
+    "updatedAt": "2026-12-17T04:54:45.760Z",
+    "news": [
+      {
+        "title": "Bitcoin flat below $45k with c.bank meetings in focus",
+        "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-flat-below-45k-c-041626656.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T04:16:26.000Z"
+      },
+      {
+        "title": "Coinbase takes on Wall Street with stock perpetuals",
+        "link": "https://finance.yahoo.com/video/coinbase-takes-wall-street-stock-040000340.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T04:00:00.000Z"
+      },
+      {
+        "title": "Benjamin Cowen's No-CEO Case for Bitcoin Faces a 1.1 Million BTC Test",
+        "link": "https://beincrypto.com/benjamin-cowen-bitcoin-quantum-test/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T03:03:08.000Z"
+      }
+    ],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 90,
+      "reasoning": "ราคา $44,995 อยู่ใต้ค่าเฉลี่ย 20 วัน ($50,688) 11.2% · 5 วัน -4.1% · 1 เดือน -30.7%",
+      "support": "$40,864",
+      "resistance": "$62,105",
+      "keyNews": "Bitcoin flat below $45k with c.bank meetings in focus",
+      "sourceUrl": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-flat-below-45k-c-041626656.html?.tsrc=rss"
+    }
   },
   "BTC": {
     "symbol": "BTC-USD",
-    "price": 44761.09,
-    "change24h": 1.77,
-    "changeAmount": 779.35,
+    "name": "Bitcoin",
+    "group": "crypto",
+    "price": 44995.1,
+    "change24h": 1.72,
+    "changeAmount": 760.71,
     "high24h": 45192.58,
     "low24h": 43844.64,
+    "change5d": -4.12,
+    "change1m": -30.66,
+    "sma5": 46022.79,
+    "sma20": 50688.06,
+    "low20": 40863.93,
+    "high20": 62104.9,
     "sparkline": [
-      44013.36,
-      44147.65,
-      44319.47,
-      44635.24,
-      44936.37,
-      44824.81,
-      44761.09
+      46876.63,
+      46930.45,
+      47602.06,
+      47585.77,
+      45696.64,
+      44234.39,
+      44995.1
     ],
-    "updatedAt": "2026-12-17T03:22:47.445Z"
+    "marketTime": "2026-12-17T04:54:39.000Z",
+    "updatedAt": "2026-12-17T04:54:45.760Z",
+    "news": [
+      {
+        "title": "Bitcoin flat below $45k with c.bank meetings in focus",
+        "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-flat-below-45k-c-041626656.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T04:16:26.000Z"
+      },
+      {
+        "title": "Coinbase takes on Wall Street with stock perpetuals",
+        "link": "https://finance.yahoo.com/video/coinbase-takes-wall-street-stock-040000340.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T04:00:00.000Z"
+      },
+      {
+        "title": "Benjamin Cowen's No-CEO Case for Bitcoin Faces a 1.1 Million BTC Test",
+        "link": "https://beincrypto.com/benjamin-cowen-bitcoin-quantum-test/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T03:03:08.000Z"
+      }
+    ],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 90,
+      "reasoning": "ราคา $44,995 อยู่ใต้ค่าเฉลี่ย 20 วัน ($50,688) 11.2% · 5 วัน -4.1% · 1 เดือน -30.7%",
+      "support": "$40,864",
+      "resistance": "$62,105",
+      "keyNews": "Bitcoin flat below $45k with c.bank meetings in focus",
+      "sourceUrl": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-flat-below-45k-c-041626656.html?.tsrc=rss"
+    }
   },
   "ETH-USD": {
     "symbol": "ETH-USD",
-    "price": 1390.74,
-    "change24h": 2.36,
-    "changeAmount": 32.05,
-    "high24h": 1394.81,
+    "name": "Ethereum",
+    "group": "crypto",
+    "price": 1396.3,
+    "change24h": 1.21,
+    "changeAmount": 16.71,
+    "high24h": 1397.28,
     "low24h": 1354.89,
+    "change5d": -3.61,
+    "change1m": -23.4,
+    "sma5": 1417.31,
+    "sma20": 1503.89,
+    "low20": 1245.52,
+    "high20": 1750.48,
     "sparkline": [
-      1359.74,
-      1362.41,
-      1368.81,
-      1381.21,
-      1389.66,
-      1391.1,
-      1390.74
+      1448.06,
+      1448.63,
+      1457.71,
+      1469.53,
+      1383.44,
+      1379.59,
+      1396.3
     ],
-    "updatedAt": "2026-12-17T03:22:47.454Z"
+    "marketTime": "2026-12-17T04:54:42.000Z",
+    "updatedAt": "2026-12-17T04:54:45.948Z",
+    "news": [
+      {
+        "title": "‘Talk Is Cheap’: Kevin O’Leary Doubts Ethereum Will Become the ‘Standard’ as ‘Shark Tank’ Star Breaks Down His Blockchain Investment Thesis",
+        "link": "https://finance.yahoo.com/markets/crypto/articles/talk-cheap-kevin-o-leary-023005145.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T02:30:05.000Z"
+      },
+      {
+        "title": "A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed?",
+        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/16/a-bitcoin-wallet-from-2011-just-moved-1000-btc-how-much-has-its-value-changed/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T01:29:53.000Z"
+      },
+      {
+        "title": "Can You Stake XRP (Ripple)?",
+        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/16/can-you-stake-xrp-ripple/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T00:57:05.000Z"
+      }
+    ],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 79,
+      "reasoning": "ราคา $1,396 อยู่ใต้ค่าเฉลี่ย 20 วัน ($1,504) 7.2% · 5 วัน -3.6% · 1 เดือน -23.4%",
+      "support": "$1,246",
+      "resistance": "$1,750",
+      "keyNews": "‘Talk Is Cheap’: Kevin O’Leary Doubts Ethereum Will Become the ‘Standard’ as ‘Shark Tank’ Star Breaks Down His Blockchain Investment Thesis",
+      "sourceUrl": "https://finance.yahoo.com/markets/crypto/articles/talk-cheap-kevin-o-leary-023005145.html?.tsrc=rss"
+    }
   },
   "ETH": {
     "symbol": "ETH-USD",
-    "price": 1390.74,
-    "change24h": 2.36,
-    "changeAmount": 32.05,
-    "high24h": 1394.81,
+    "name": "Ethereum",
+    "group": "crypto",
+    "price": 1396.3,
+    "change24h": 1.21,
+    "changeAmount": 16.71,
+    "high24h": 1397.28,
     "low24h": 1354.89,
+    "change5d": -3.61,
+    "change1m": -23.4,
+    "sma5": 1417.31,
+    "sma20": 1503.89,
+    "low20": 1245.52,
+    "high20": 1750.48,
     "sparkline": [
-      1359.74,
-      1362.41,
-      1368.81,
-      1381.21,
-      1389.66,
-      1391.1,
-      1390.74
+      1448.06,
+      1448.63,
+      1457.71,
+      1469.53,
+      1383.44,
+      1379.59,
+      1396.3
     ],
-    "updatedAt": "2026-12-17T03:22:47.454Z"
+    "marketTime": "2026-12-17T04:54:42.000Z",
+    "updatedAt": "2026-12-17T04:54:45.948Z",
+    "news": [
+      {
+        "title": "‘Talk Is Cheap’: Kevin O’Leary Doubts Ethereum Will Become the ‘Standard’ as ‘Shark Tank’ Star Breaks Down His Blockchain Investment Thesis",
+        "link": "https://finance.yahoo.com/markets/crypto/articles/talk-cheap-kevin-o-leary-023005145.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T02:30:05.000Z"
+      },
+      {
+        "title": "A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed?",
+        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/16/a-bitcoin-wallet-from-2011-just-moved-1000-btc-how-much-has-its-value-changed/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T01:29:53.000Z"
+      },
+      {
+        "title": "Can You Stake XRP (Ripple)?",
+        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/16/can-you-stake-xrp-ripple/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T00:57:05.000Z"
+      }
+    ],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 79,
+      "reasoning": "ราคา $1,396 อยู่ใต้ค่าเฉลี่ย 20 วัน ($1,504) 7.2% · 5 วัน -3.6% · 1 เดือน -23.4%",
+      "support": "$1,246",
+      "resistance": "$1,750",
+      "keyNews": "‘Talk Is Cheap’: Kevin O’Leary Doubts Ethereum Will Become the ‘Standard’ as ‘Shark Tank’ Star Breaks Down His Blockchain Investment Thesis",
+      "sourceUrl": "https://finance.yahoo.com/markets/crypto/articles/talk-cheap-kevin-o-leary-023005145.html?.tsrc=rss"
+    }
   },
   "SOL-USD": {
     "symbol": "SOL-USD",
-    "price": 55.15,
-    "change24h": 1.84,
-    "changeAmount": 1,
-    "high24h": 55.35,
+    "name": "Solana",
+    "group": "crypto",
+    "price": 55.5,
+    "change24h": 1.15,
+    "changeAmount": 0.63,
+    "high24h": 55.54,
     "low24h": 54.04,
+    "change5d": -3.1,
+    "change1m": -26.1,
+    "sma5": 56.15,
+    "sma20": 62.5,
+    "low20": 53.33,
+    "high20": 73.93,
     "sparkline": [
-      54.15,
-      54.2,
-      54.41,
-      54.6,
-      55.04,
-      55.21,
-      55.15
+      57.88,
+      57.27,
+      57.09,
+      57.47,
+      55.79,
+      54.87,
+      55.5
     ],
-    "updatedAt": "2026-12-17T03:22:47.512Z"
+    "marketTime": "2026-12-17T04:54:40.000Z",
+    "updatedAt": "2026-12-17T04:54:46.140Z",
+    "news": [
+      {
+        "title": "‘Talk Is Cheap’: Kevin O’Leary Doubts Ethereum Will Become the ‘Standard’ as ‘Shark Tank’ Star Breaks Down His Blockchain Investment Thesis",
+        "link": "https://finance.yahoo.com/markets/crypto/articles/talk-cheap-kevin-o-leary-023005145.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T02:30:05.000Z"
+      },
+      {
+        "title": "A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed?",
+        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/16/a-bitcoin-wallet-from-2011-just-moved-1000-btc-how-much-has-its-value-changed/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T01:29:53.000Z"
+      },
+      {
+        "title": "Can You Stake XRP (Ripple)?",
+        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/16/can-you-stake-xrp-ripple/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T00:57:05.000Z"
+      }
+    ],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 90,
+      "reasoning": "ราคา $55.50 อยู่ใต้ค่าเฉลี่ย 20 วัน ($62.50) 11.2% · 5 วัน -3.1% · 1 เดือน -26.1%",
+      "support": "$53.33",
+      "resistance": "$73.93",
+      "keyNews": "‘Talk Is Cheap’: Kevin O’Leary Doubts Ethereum Will Become the ‘Standard’ as ‘Shark Tank’ Star Breaks Down His Blockchain Investment Thesis",
+      "sourceUrl": "https://finance.yahoo.com/markets/crypto/articles/talk-cheap-kevin-o-leary-023005145.html?.tsrc=rss"
+    }
   },
   "SOL": {
     "symbol": "SOL-USD",
-    "price": 55.15,
-    "change24h": 1.84,
-    "changeAmount": 1,
-    "high24h": 55.35,
+    "name": "Solana",
+    "group": "crypto",
+    "price": 55.5,
+    "change24h": 1.15,
+    "changeAmount": 0.63,
+    "high24h": 55.54,
     "low24h": 54.04,
+    "change5d": -3.1,
+    "change1m": -26.1,
+    "sma5": 56.15,
+    "sma20": 62.5,
+    "low20": 53.33,
+    "high20": 73.93,
     "sparkline": [
-      54.15,
-      54.2,
-      54.41,
-      54.6,
-      55.04,
-      55.21,
-      55.15
+      57.88,
+      57.27,
+      57.09,
+      57.47,
+      55.79,
+      54.87,
+      55.5
     ],
-    "updatedAt": "2026-12-17T03:22:47.512Z"
+    "marketTime": "2026-12-17T04:54:40.000Z",
+    "updatedAt": "2026-12-17T04:54:46.140Z",
+    "news": [
+      {
+        "title": "‘Talk Is Cheap’: Kevin O’Leary Doubts Ethereum Will Become the ‘Standard’ as ‘Shark Tank’ Star Breaks Down His Blockchain Investment Thesis",
+        "link": "https://finance.yahoo.com/markets/crypto/articles/talk-cheap-kevin-o-leary-023005145.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T02:30:05.000Z"
+      },
+      {
+        "title": "A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed?",
+        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/16/a-bitcoin-wallet-from-2011-just-moved-1000-btc-how-much-has-its-value-changed/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T01:29:53.000Z"
+      },
+      {
+        "title": "Can You Stake XRP (Ripple)?",
+        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/16/can-you-stake-xrp-ripple/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T00:57:05.000Z"
+      }
+    ],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 90,
+      "reasoning": "ราคา $55.50 อยู่ใต้ค่าเฉลี่ย 20 วัน ($62.50) 11.2% · 5 วัน -3.1% · 1 เดือน -26.1%",
+      "support": "$53.33",
+      "resistance": "$73.93",
+      "keyNews": "‘Talk Is Cheap’: Kevin O’Leary Doubts Ethereum Will Become the ‘Standard’ as ‘Shark Tank’ Star Breaks Down His Blockchain Investment Thesis",
+      "sourceUrl": "https://finance.yahoo.com/markets/crypto/articles/talk-cheap-kevin-o-leary-023005145.html?.tsrc=rss"
+    }
   },
   "GC=F": {
     "symbol": "GC=F",
-    "price": 3697.7,
-    "change24h": 1.62,
-    "changeAmount": 58.9,
-    "high24h": 3703.3,
+    "name": "ทองคำ",
+    "group": "commodity",
+    "price": 3699,
+    "change24h": 1.65,
+    "changeAmount": 60.2,
+    "high24h": 3703.9,
     "low24h": 3671,
+    "change5d": -1.25,
+    "change1m": -4,
+    "sma5": 3701.84,
+    "sma20": 3687.78,
+    "low20": 3425.2,
+    "high20": 3881.2,
     "sparkline": [
-      3706.5,
-      3696.6,
-      3669.8,
-      3660.9,
-      3643,
-      3665.6,
-      3697.7
+      3801.8,
+      3745.8,
+      3743.7,
+      3689.6,
+      3738.1,
+      3638.8,
+      3699
     ],
-    "updatedAt": "2026-12-17T03:22:47.581Z"
+    "marketTime": "2026-12-17T04:44:34.000Z",
+    "updatedAt": "2026-12-17T04:54:46.324Z",
+    "news": [
+      {
+        "title": "A 44-Year-Old Put $50,000 Into Gold in January 2000, When It Cost $281.50 an Ounce. Now 71, She Has More Than $600,000 and Beat the S&P 500",
+        "link": "https://247wallst.com/personal-finance/2026/12/16/a-44-year-old-put-50000-into-gold-in-january-2000-when-it-cost-281-50-an-ounce-now-71-she-has-more-than-600000-and-beat-the-sp-500/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T04:19:00.000Z"
+      },
+      {
+        "title": "India's SEBI mandates full insurance for gold ETF vaults",
+        "link": "http://www.intellinews.com/indias-sebi-mandates-full-insurance-for-gold-etf-vaults/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T03:51:18.000Z"
+      },
+      {
+        "title": "NewPeak Metals expands Argentine gold-silver portfolio in dilution-free deal",
+        "link": "https://www.proactiveinvestors.com/companies/news/1103721/newpeak-metals-expands-argentine-gold-silver-portfolio-in-dilution-free-deal-1103721.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T03:44:00.000Z"
+      }
+    ],
+    "forecast": {
+      "direction": "neutral",
+      "signalLabel": "แกว่งในกรอบ (Sideways)",
+      "confidence": 48,
+      "reasoning": "ราคา $3,699 อยู่เหนือค่าเฉลี่ย 20 วัน ($3,688) 0.3% · 5 วัน -1.3% · 1 เดือน -4.0%",
+      "support": "$3,425",
+      "resistance": "$3,881",
+      "keyNews": "A 44-Year-Old Put $50,000 Into Gold in January 2000, When It Cost $281.50 an Ounce. Now 71, She Has More Than $600,000 and Beat the S&P 500",
+      "sourceUrl": "https://247wallst.com/personal-finance/2026/12/16/a-44-year-old-put-50000-into-gold-in-january-2000-when-it-cost-281-50-an-ounce-now-71-she-has-more-than-600000-and-beat-the-sp-500/?.tsrc=rss"
+    }
   },
   "GC": {
     "symbol": "GC=F",
-    "price": 3697.7,
-    "change24h": 1.62,
-    "changeAmount": 58.9,
-    "high24h": 3703.3,
+    "name": "ทองคำ",
+    "group": "commodity",
+    "price": 3699,
+    "change24h": 1.65,
+    "changeAmount": 60.2,
+    "high24h": 3703.9,
     "low24h": 3671,
+    "change5d": -1.25,
+    "change1m": -4,
+    "sma5": 3701.84,
+    "sma20": 3687.78,
+    "low20": 3425.2,
+    "high20": 3881.2,
     "sparkline": [
-      3706.5,
-      3696.6,
-      3669.8,
-      3660.9,
-      3643,
-      3665.6,
-      3697.7
+      3801.8,
+      3745.8,
+      3743.7,
+      3689.6,
+      3738.1,
+      3638.8,
+      3699
     ],
-    "updatedAt": "2026-12-17T03:22:47.581Z"
+    "marketTime": "2026-12-17T04:44:34.000Z",
+    "updatedAt": "2026-12-17T04:54:46.324Z",
+    "news": [
+      {
+        "title": "A 44-Year-Old Put $50,000 Into Gold in January 2000, When It Cost $281.50 an Ounce. Now 71, She Has More Than $600,000 and Beat the S&P 500",
+        "link": "https://247wallst.com/personal-finance/2026/12/16/a-44-year-old-put-50000-into-gold-in-january-2000-when-it-cost-281-50-an-ounce-now-71-she-has-more-than-600000-and-beat-the-sp-500/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T04:19:00.000Z"
+      },
+      {
+        "title": "India's SEBI mandates full insurance for gold ETF vaults",
+        "link": "http://www.intellinews.com/indias-sebi-mandates-full-insurance-for-gold-etf-vaults/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T03:51:18.000Z"
+      },
+      {
+        "title": "NewPeak Metals expands Argentine gold-silver portfolio in dilution-free deal",
+        "link": "https://www.proactiveinvestors.com/companies/news/1103721/newpeak-metals-expands-argentine-gold-silver-portfolio-in-dilution-free-deal-1103721.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-17T03:44:00.000Z"
+      }
+    ],
+    "forecast": {
+      "direction": "neutral",
+      "signalLabel": "แกว่งในกรอบ (Sideways)",
+      "confidence": 48,
+      "reasoning": "ราคา $3,699 อยู่เหนือค่าเฉลี่ย 20 วัน ($3,688) 0.3% · 5 วัน -1.3% · 1 เดือน -4.0%",
+      "support": "$3,425",
+      "resistance": "$3,881",
+      "keyNews": "A 44-Year-Old Put $50,000 Into Gold in January 2000, When It Cost $281.50 an Ounce. Now 71, She Has More Than $600,000 and Beat the S&P 500",
+      "sourceUrl": "https://247wallst.com/personal-finance/2026/12/16/a-44-year-old-put-50000-into-gold-in-january-2000-when-it-cost-281-50-an-ounce-now-71-she-has-more-than-600000-and-beat-the-sp-500/?.tsrc=rss"
+    }
   },
   "BZ=F": {
     "symbol": "BZ=F",
-    "price": 86.17,
-    "change24h": 1.86,
-    "changeAmount": 1.57,
-    "high24h": 86.18,
+    "name": "น้ำมันดิบเบรนท์",
+    "group": "commodity",
+    "price": 86.47,
+    "change24h": 0.34,
+    "changeAmount": 0.29,
+    "high24h": 86.47,
     "low24h": 84.79,
+    "change5d": -4.11,
+    "change1m": -6.46,
+    "sma5": 85.07,
+    "sma20": 90.58,
+    "low20": 82.6,
+    "high20": 98,
     "sparkline": [
-      82.31,
-      82.36,
-      82.81,
-      83.95,
-      83.82,
-      84.75,
-      86.17
+      89.7,
+      90.18,
+      84.77,
+      84.78,
+      83.17,
+      86.18,
+      86.47
     ],
-    "updatedAt": "2026-12-17T03:22:47.591Z"
+    "marketTime": "2026-12-17T04:44:30.000Z",
+    "updatedAt": "2026-12-17T04:54:46.509Z",
+    "news": [],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 69,
+      "reasoning": "ราคา $86.47 อยู่ใต้ค่าเฉลี่ย 20 วัน ($90.58) 4.5% · 5 วัน -4.1% · 1 เดือน -6.5%",
+      "support": "$82.60",
+      "resistance": "$98.00",
+      "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
+      "sourceUrl": "https://finance.yahoo.com/quote/BZ%3DF"
+    }
   },
   "BZ": {
     "symbol": "BZ=F",
-    "price": 86.17,
-    "change24h": 1.86,
-    "changeAmount": 1.57,
-    "high24h": 86.18,
+    "name": "น้ำมันดิบเบรนท์",
+    "group": "commodity",
+    "price": 86.47,
+    "change24h": 0.34,
+    "changeAmount": 0.29,
+    "high24h": 86.47,
     "low24h": 84.79,
+    "change5d": -4.11,
+    "change1m": -6.46,
+    "sma5": 85.07,
+    "sma20": 90.58,
+    "low20": 82.6,
+    "high20": 98,
     "sparkline": [
-      82.31,
-      82.36,
-      82.81,
-      83.95,
-      83.82,
-      84.75,
-      86.17
+      89.7,
+      90.18,
+      84.77,
+      84.78,
+      83.17,
+      86.18,
+      86.47
     ],
-    "updatedAt": "2026-12-17T03:22:47.591Z"
-  },
-  "DELTA.BK": {
-    "symbol": "DELTA.BK",
-    "price": 169,
-    "change24h": -2.03,
-    "changeAmount": -3.5,
-    "high24h": 170.5,
-    "low24h": 168,
-    "sparkline": [
-      165.62,
-      167.31,
-      169
-    ],
-    "updatedAt": "2026-12-17T03:22:47.649Z"
-  },
-  "DELTA": {
-    "symbol": "DELTA.BK",
-    "price": 169,
-    "change24h": -2.03,
-    "changeAmount": -3.5,
-    "high24h": 170.5,
-    "low24h": 168,
-    "sparkline": [
-      165.62,
-      167.31,
-      169
-    ],
-    "updatedAt": "2026-12-17T03:22:47.649Z"
-  },
-  "PTT.BK": {
-    "symbol": "PTT.BK",
-    "price": 37.5,
-    "change24h": -1.06,
-    "changeAmount": -0.4,
-    "high24h": 37.8,
-    "low24h": 37.5,
-    "sparkline": [
-      36.75,
-      37.125,
-      37.5
-    ],
-    "updatedAt": "2026-12-17T03:22:47.716Z"
-  },
-  "PTT": {
-    "symbol": "PTT.BK",
-    "price": 37.5,
-    "change24h": -1.06,
-    "changeAmount": -0.4,
-    "high24h": 37.8,
-    "low24h": 37.5,
-    "sparkline": [
-      36.75,
-      37.125,
-      37.5
-    ],
-    "updatedAt": "2026-12-17T03:22:47.716Z"
-  },
-  "CPALL.BK": {
-    "symbol": "CPALL.BK",
-    "price": 51,
-    "change24h": -0.49,
-    "changeAmount": -0.25,
-    "high24h": 51.5,
-    "low24h": 50.5,
-    "sparkline": [
-      49.98,
-      50.49,
-      51
-    ],
-    "updatedAt": "2026-12-17T03:22:47.767Z"
-  },
-  "CPALL": {
-    "symbol": "CPALL.BK",
-    "price": 51,
-    "change24h": -0.49,
-    "changeAmount": -0.25,
-    "high24h": 51.5,
-    "low24h": 50.5,
-    "sparkline": [
-      49.98,
-      50.49,
-      51
-    ],
-    "updatedAt": "2026-12-17T03:22:47.767Z"
-  },
-  "ADVANC.BK": {
-    "symbol": "ADVANC.BK",
-    "price": 335,
-    "change24h": 0,
-    "changeAmount": 0,
-    "high24h": 338,
-    "low24h": 333,
-    "sparkline": [
-      328.3,
-      331.65,
-      335
-    ],
-    "updatedAt": "2026-12-17T03:22:47.815Z"
-  },
-  "ADVANC": {
-    "symbol": "ADVANC.BK",
-    "price": 335,
-    "change24h": 0,
-    "changeAmount": 0,
-    "high24h": 338,
-    "low24h": 333,
-    "sparkline": [
-      328.3,
-      331.65,
-      335
-    ],
-    "updatedAt": "2026-12-17T03:22:47.815Z"
-  },
-  "KBANK.BK": {
-    "symbol": "KBANK.BK",
-    "price": 243,
-    "change24h": -2.02,
-    "changeAmount": -5,
-    "high24h": 247,
-    "low24h": 242,
-    "sparkline": [
-      238.14,
-      240.57,
-      243
-    ],
-    "updatedAt": "2026-12-17T03:22:47.868Z"
-  },
-  "KBANK": {
-    "symbol": "KBANK.BK",
-    "price": 243,
-    "change24h": -2.02,
-    "changeAmount": -5,
-    "high24h": 247,
-    "low24h": 242,
-    "sparkline": [
-      238.14,
-      240.57,
-      243
-    ],
-    "updatedAt": "2026-12-17T03:22:47.868Z"
-  },
-  "SCB.BK": {
-    "symbol": "SCB.BK",
-    "price": 151,
-    "change24h": -1.63,
-    "changeAmount": -2.5,
-    "high24h": 153,
-    "low24h": 151,
-    "sparkline": [
-      147.98,
-      149.49,
-      151
-    ],
-    "updatedAt": "2026-12-17T03:22:47.925Z"
-  },
-  "SCB": {
-    "symbol": "SCB.BK",
-    "price": 151,
-    "change24h": -1.63,
-    "changeAmount": -2.5,
-    "high24h": 153,
-    "low24h": 151,
-    "sparkline": [
-      147.98,
-      149.49,
-      151
-    ],
-    "updatedAt": "2026-12-17T03:22:47.925Z"
-  },
-  "AOT.BK": {
-    "symbol": "AOT.BK",
-    "price": 54,
-    "change24h": 0.47,
-    "changeAmount": 0.25,
-    "high24h": 54.5,
-    "low24h": 53.5,
-    "sparkline": [
-      52.92,
-      53.46,
-      54
-    ],
-    "updatedAt": "2026-12-17T03:22:47.973Z"
-  },
-  "AOT": {
-    "symbol": "AOT.BK",
-    "price": 54,
-    "change24h": 0.47,
-    "changeAmount": 0.25,
-    "high24h": 54.5,
-    "low24h": 53.5,
-    "sparkline": [
-      52.92,
-      53.46,
-      54
-    ],
-    "updatedAt": "2026-12-17T03:22:47.973Z"
-  },
-  "BDMS.BK": {
-    "symbol": "BDMS.BK",
-    "price": 20.7,
-    "change24h": -0.48,
-    "changeAmount": -0.1,
-    "high24h": 20.85,
-    "low24h": 20.65,
-    "sparkline": [
-      20.285999999999998,
-      20.493,
-      20.7
-    ],
-    "updatedAt": "2026-12-17T03:22:48.027Z"
-  },
-  "BDMS": {
-    "symbol": "BDMS.BK",
-    "price": 20.7,
-    "change24h": -0.48,
-    "changeAmount": -0.1,
-    "high24h": 20.85,
-    "low24h": 20.65,
-    "sparkline": [
-      20.285999999999998,
-      20.493,
-      20.7
-    ],
-    "updatedAt": "2026-12-17T03:22:48.027Z"
-  },
-  "GULF.BK": {
-    "symbol": "GULF.BK",
-    "price": 59,
-    "change24h": -0.42,
-    "changeAmount": -0.25,
-    "high24h": 59.75,
-    "low24h": 58.5,
-    "sparkline": [
-      57.82,
-      58.41,
-      59
-    ],
-    "updatedAt": "2026-12-17T03:22:48.079Z"
-  },
-  "GULF": {
-    "symbol": "GULF.BK",
-    "price": 59,
-    "change24h": -0.42,
-    "changeAmount": -0.25,
-    "high24h": 59.75,
-    "low24h": 58.5,
-    "sparkline": [
-      57.82,
-      58.41,
-      59
-    ],
-    "updatedAt": "2026-12-17T03:22:48.079Z"
-  },
-  "BBL.BK": {
-    "symbol": "BBL.BK",
-    "price": 178.5,
-    "change24h": -1.11,
-    "changeAmount": -2,
-    "high24h": 180,
-    "low24h": 177.5,
-    "sparkline": [
-      174.93,
-      176.715,
-      178.5
-    ],
-    "updatedAt": "2026-12-17T03:22:48.132Z"
-  },
-  "BBL": {
-    "symbol": "BBL.BK",
-    "price": 178.5,
-    "change24h": -1.11,
-    "changeAmount": -2,
-    "high24h": 180,
-    "low24h": 177.5,
-    "sparkline": [
-      174.93,
-      176.715,
-      178.5
-    ],
-    "updatedAt": "2026-12-17T03:22:48.132Z"
-  },
-  "OR.BK": {
-    "symbol": "OR.BK",
-    "price": 12.4,
-    "change24h": -0.4,
-    "changeAmount": -0.05,
-    "high24h": 12.45,
-    "low24h": 12.35,
-    "sparkline": [
-      12.152,
-      12.276,
-      12.4
-    ],
-    "updatedAt": "2026-12-17T03:22:48.182Z"
-  },
-  "OR": {
-    "symbol": "OR.BK",
-    "price": 12.4,
-    "change24h": -0.4,
-    "changeAmount": -0.05,
-    "high24h": 12.45,
-    "low24h": 12.35,
-    "sparkline": [
-      12.152,
-      12.276,
-      12.4
-    ],
-    "updatedAt": "2026-12-17T03:22:48.182Z"
+    "marketTime": "2026-12-17T04:44:30.000Z",
+    "updatedAt": "2026-12-17T04:54:46.509Z",
+    "news": [],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 69,
+      "reasoning": "ราคา $86.47 อยู่ใต้ค่าเฉลี่ย 20 วัน ($90.58) 4.5% · 5 วัน -4.1% · 1 เดือน -6.5%",
+      "support": "$82.60",
+      "resistance": "$98.00",
+      "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
+      "sourceUrl": "https://finance.yahoo.com/quote/BZ%3DF"
+    }
   },
   "^SET.BK": {
     "symbol": "^SET.BK",
-    "price": 1446.86,
-    "change24h": 0.37,
-    "changeAmount": 5.37,
+    "name": "SET Index",
+    "group": "thai-index",
+    "price": 1441.71,
+    "change24h": 0.02,
+    "changeAmount": 0.22,
     "high24h": 1450.22,
-    "low24h": 1446.57,
+    "low24h": 1440.61,
+    "change5d": 0,
+    "change1m": 0,
+    "sma5": 1441.71,
+    "sma20": 1441.71,
+    "low20": 1440.61,
+    "high20": 1450.22,
     "sparkline": [
-      1448.61,
-      1448.8,
-      1447.58,
-      1447.98,
-      1448.88,
-      1448.6,
-      1446.86
+      1441.71
     ],
-    "updatedAt": "2026-12-17T03:22:48.265Z"
+    "marketTime": "2026-12-17T04:39:35.000Z",
+    "updatedAt": "2026-12-17T04:54:46.698Z",
+    "news": [],
+    "forecast": {
+      "direction": "neutral",
+      "signalLabel": "แกว่งในกรอบ (Sideways)",
+      "confidence": 45,
+      "reasoning": "ราคา 1,441.71 จุด อยู่เหนือค่าเฉลี่ย 20 วัน (1,441.71 จุด) 0.0% · 5 วัน +0.0% · 1 เดือน +0.0%",
+      "support": "1,440.61 จุด",
+      "resistance": "1,450.22 จุด",
+      "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
+      "sourceUrl": "https://finance.yahoo.com/quote/%5ESET.BK"
+    }
   },
   "SET": {
     "symbol": "^SET.BK",
-    "price": 1446.86,
-    "change24h": 0.37,
-    "changeAmount": 5.37,
+    "name": "SET Index",
+    "group": "thai-index",
+    "price": 1441.71,
+    "change24h": 0.02,
+    "changeAmount": 0.22,
     "high24h": 1450.22,
-    "low24h": 1446.57,
+    "low24h": 1440.61,
+    "change5d": 0,
+    "change1m": 0,
+    "sma5": 1441.71,
+    "sma20": 1441.71,
+    "low20": 1440.61,
+    "high20": 1450.22,
     "sparkline": [
-      1448.61,
-      1448.8,
-      1447.58,
-      1447.98,
-      1448.88,
-      1448.6,
-      1446.86
+      1441.71
     ],
-    "updatedAt": "2026-12-17T03:22:48.265Z"
+    "marketTime": "2026-12-17T04:39:35.000Z",
+    "updatedAt": "2026-12-17T04:54:46.698Z",
+    "news": [],
+    "forecast": {
+      "direction": "neutral",
+      "signalLabel": "แกว่งในกรอบ (Sideways)",
+      "confidence": 45,
+      "reasoning": "ราคา 1,441.71 จุด อยู่เหนือค่าเฉลี่ย 20 วัน (1,441.71 จุด) 0.0% · 5 วัน +0.0% · 1 เดือน +0.0%",
+      "support": "1,440.61 จุด",
+      "resistance": "1,450.22 จุด",
+      "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
+      "sourceUrl": "https://finance.yahoo.com/quote/%5ESET.BK"
+    }
+  },
+  "DELTA.BK": {
+    "symbol": "DELTA.BK",
+    "name": "DELTA",
+    "group": "thai",
+    "price": 174.5,
+    "change24h": 3.25,
+    "changeAmount": 5.5,
+    "high24h": 177,
+    "low24h": 174,
+    "change5d": -2.51,
+    "change1m": -1.69,
+    "sma5": 172.1,
+    "sma20": 176.6,
+    "low20": 167,
+    "high20": 192.5,
+    "sparkline": [
+      183,
+      179,
+      175.5,
+      169,
+      172.5,
+      169,
+      174.5
+    ],
+    "marketTime": "2026-12-17T04:24:20.000Z",
+    "updatedAt": "2026-12-17T04:54:46.900Z",
+    "news": [],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 54,
+      "reasoning": "ราคา 174.50 บาท อยู่ใต้ค่าเฉลี่ย 20 วัน (176.60 บาท) 1.2% · 5 วัน -2.5% · 1 เดือน -1.7%",
+      "support": "167.00 บาท",
+      "resistance": "192.50 บาท",
+      "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
+      "sourceUrl": "https://finance.yahoo.com/quote/DELTA.BK"
+    }
+  },
+  "DELTA": {
+    "symbol": "DELTA.BK",
+    "name": "DELTA",
+    "group": "thai",
+    "price": 174.5,
+    "change24h": 3.25,
+    "changeAmount": 5.5,
+    "high24h": 177,
+    "low24h": 174,
+    "change5d": -2.51,
+    "change1m": -1.69,
+    "sma5": 172.1,
+    "sma20": 176.6,
+    "low20": 167,
+    "high20": 192.5,
+    "sparkline": [
+      183,
+      179,
+      175.5,
+      169,
+      172.5,
+      169,
+      174.5
+    ],
+    "marketTime": "2026-12-17T04:24:20.000Z",
+    "updatedAt": "2026-12-17T04:54:46.900Z",
+    "news": [],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 54,
+      "reasoning": "ราคา 174.50 บาท อยู่ใต้ค่าเฉลี่ย 20 วัน (176.60 บาท) 1.2% · 5 วัน -2.5% · 1 เดือน -1.7%",
+      "support": "167.00 บาท",
+      "resistance": "192.50 บาท",
+      "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
+      "sourceUrl": "https://finance.yahoo.com/quote/DELTA.BK"
+    }
+  },
+  "PTT.BK": {
+    "symbol": "PTT.BK",
+    "name": "PTT",
+    "group": "thai",
+    "price": 37.7,
+    "change24h": 0.53,
+    "changeAmount": 0.2,
+    "high24h": 37.8,
+    "low24h": 37.5,
+    "change5d": -1.82,
+    "change1m": 1.34,
+    "sma5": 37.86,
+    "sma20": 37.7,
+    "low20": 37,
+    "high20": 38.5,
+    "sparkline": [
+      38.2,
+      38.4,
+      38.4,
+      37.8,
+      37.9,
+      37.5,
+      37.7
+    ],
+    "marketTime": "2026-12-17T04:24:43.000Z",
+    "updatedAt": "2026-12-17T04:54:47.116Z",
+    "news": [],
+    "forecast": {
+      "direction": "neutral",
+      "signalLabel": "แกว่งในกรอบ (Sideways)",
+      "confidence": 48,
+      "reasoning": "ราคา 37.70 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (37.70 บาท) 0.0% · 5 วัน -1.8% · 1 เดือน +1.3%",
+      "support": "37.00 บาท",
+      "resistance": "38.50 บาท",
+      "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
+      "sourceUrl": "https://finance.yahoo.com/quote/PTT.BK"
+    }
+  },
+  "PTT": {
+    "symbol": "PTT.BK",
+    "name": "PTT",
+    "group": "thai",
+    "price": 37.7,
+    "change24h": 0.53,
+    "changeAmount": 0.2,
+    "high24h": 37.8,
+    "low24h": 37.5,
+    "change5d": -1.82,
+    "change1m": 1.34,
+    "sma5": 37.86,
+    "sma20": 37.7,
+    "low20": 37,
+    "high20": 38.5,
+    "sparkline": [
+      38.2,
+      38.4,
+      38.4,
+      37.8,
+      37.9,
+      37.5,
+      37.7
+    ],
+    "marketTime": "2026-12-17T04:24:43.000Z",
+    "updatedAt": "2026-12-17T04:54:47.116Z",
+    "news": [],
+    "forecast": {
+      "direction": "neutral",
+      "signalLabel": "แกว่งในกรอบ (Sideways)",
+      "confidence": 48,
+      "reasoning": "ราคา 37.70 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (37.70 บาท) 0.0% · 5 วัน -1.8% · 1 เดือน +1.3%",
+      "support": "37.00 บาท",
+      "resistance": "38.50 บาท",
+      "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
+      "sourceUrl": "https://finance.yahoo.com/quote/PTT.BK"
+    }
+  },
+  "CPALL.BK": {
+    "symbol": "CPALL.BK",
+    "name": "CPALL",
+    "group": "thai",
+    "price": 51.25,
+    "change24h": 0.49,
+    "changeAmount": 0.25,
+    "high24h": 51.5,
+    "low24h": 51,
+    "change5d": 0,
+    "change1m": 2.5,
+    "sma5": 51.05,
+    "sma20": 50.55,
+    "low20": 48.8,
+    "high20": 51.5,
+    "sparkline": [
+      51,
+      51.25,
+      50.75,
+      51,
+      51.25,
+      51,
+      51.25
+    ],
+    "marketTime": "2026-12-17T04:21:31.000Z",
+    "updatedAt": "2026-12-17T04:54:47.314Z",
+    "news": [],
+    "forecast": {
+      "direction": "neutral",
+      "signalLabel": "แกว่งในกรอบ (Sideways)",
+      "confidence": 51,
+      "reasoning": "ราคา 51.25 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (50.55 บาท) 1.4% · 5 วัน +0.0% · 1 เดือน +2.5%",
+      "support": "48.80 บาท",
+      "resistance": "51.50 บาท",
+      "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
+      "sourceUrl": "https://finance.yahoo.com/quote/CPALL.BK"
+    }
+  },
+  "CPALL": {
+    "symbol": "CPALL.BK",
+    "name": "CPALL",
+    "group": "thai",
+    "price": 51.25,
+    "change24h": 0.49,
+    "changeAmount": 0.25,
+    "high24h": 51.5,
+    "low24h": 51,
+    "change5d": 0,
+    "change1m": 2.5,
+    "sma5": 51.05,
+    "sma20": 50.55,
+    "low20": 48.8,
+    "high20": 51.5,
+    "sparkline": [
+      51,
+      51.25,
+      50.75,
+      51,
+      51.25,
+      51,
+      51.25
+    ],
+    "marketTime": "2026-12-17T04:21:31.000Z",
+    "updatedAt": "2026-12-17T04:54:47.314Z",
+    "news": [],
+    "forecast": {
+      "direction": "neutral",
+      "signalLabel": "แกว่งในกรอบ (Sideways)",
+      "confidence": 51,
+      "reasoning": "ราคา 51.25 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (50.55 บาท) 1.4% · 5 วัน +0.0% · 1 เดือน +2.5%",
+      "support": "48.80 บาท",
+      "resistance": "51.50 บาท",
+      "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
+      "sourceUrl": "https://finance.yahoo.com/quote/CPALL.BK"
+    }
+  },
+  "ADVANC.BK": {
+    "symbol": "ADVANC.BK",
+    "name": "ADVANC",
+    "group": "thai",
+    "price": 332,
+    "change24h": -0.9,
+    "changeAmount": -3,
+    "high24h": 335,
+    "low24h": 331,
+    "change5d": -0.3,
+    "change1m": -2.06,
+    "sma5": 332,
+    "sma20": 333.3,
+    "low20": 324,
+    "high20": 348,
+    "sparkline": [
+      331,
+      333,
+      330,
+      328,
+      335,
+      335,
+      332
+    ],
+    "marketTime": "2026-12-17T04:24:39.000Z",
+    "updatedAt": "2026-12-17T04:54:47.517Z",
+    "news": [],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 47,
+      "reasoning": "ราคา 332.00 บาท อยู่ใต้ค่าเฉลี่ย 20 วัน (333.30 บาท) 0.4% · 5 วัน -0.3% · 1 เดือน -2.1%",
+      "support": "324.00 บาท",
+      "resistance": "348.00 บาท",
+      "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
+      "sourceUrl": "https://finance.yahoo.com/quote/ADVANC.BK"
+    }
+  },
+  "ADVANC": {
+    "symbol": "ADVANC.BK",
+    "name": "ADVANC",
+    "group": "thai",
+    "price": 332,
+    "change24h": -0.9,
+    "changeAmount": -3,
+    "high24h": 335,
+    "low24h": 331,
+    "change5d": -0.3,
+    "change1m": -2.06,
+    "sma5": 332,
+    "sma20": 333.3,
+    "low20": 324,
+    "high20": 348,
+    "sparkline": [
+      331,
+      333,
+      330,
+      328,
+      335,
+      335,
+      332
+    ],
+    "marketTime": "2026-12-17T04:24:39.000Z",
+    "updatedAt": "2026-12-17T04:54:47.517Z",
+    "news": [],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 47,
+      "reasoning": "ราคา 332.00 บาท อยู่ใต้ค่าเฉลี่ย 20 วัน (333.30 บาท) 0.4% · 5 วัน -0.3% · 1 เดือน -2.1%",
+      "support": "324.00 บาท",
+      "resistance": "348.00 บาท",
+      "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
+      "sourceUrl": "https://finance.yahoo.com/quote/ADVANC.BK"
+    }
+  },
+  "KBANK.BK": {
+    "symbol": "KBANK.BK",
+    "name": "KBANK",
+    "group": "thai",
+    "price": 243,
+    "change24h": 0,
+    "changeAmount": 0,
+    "high24h": 244,
+    "low24h": 241,
+    "change5d": -4.33,
+    "change1m": -4.71,
+    "sma5": 246.8,
+    "sma20": 249.6,
+    "low20": 239,
+    "high20": 258,
+    "sparkline": [
+      252,
+      254,
+      252,
+      248,
+      248,
+      243,
+      243
+    ],
+    "marketTime": "2026-12-17T04:23:58.000Z",
+    "updatedAt": "2026-12-17T04:54:47.720Z",
+    "news": [],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 62,
+      "reasoning": "ราคา 243.00 บาท อยู่ใต้ค่าเฉลี่ย 20 วัน (249.60 บาท) 2.6% · 5 วัน -4.3% · 1 เดือน -4.7%",
+      "support": "239.00 บาท",
+      "resistance": "258.00 บาท",
+      "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
+      "sourceUrl": "https://finance.yahoo.com/quote/KBANK.BK"
+    }
+  },
+  "KBANK": {
+    "symbol": "KBANK.BK",
+    "name": "KBANK",
+    "group": "thai",
+    "price": 243,
+    "change24h": 0,
+    "changeAmount": 0,
+    "high24h": 244,
+    "low24h": 241,
+    "change5d": -4.33,
+    "change1m": -4.71,
+    "sma5": 246.8,
+    "sma20": 249.6,
+    "low20": 239,
+    "high20": 258,
+    "sparkline": [
+      252,
+      254,
+      252,
+      248,
+      248,
+      243,
+      243
+    ],
+    "marketTime": "2026-12-17T04:23:58.000Z",
+    "updatedAt": "2026-12-17T04:54:47.720Z",
+    "news": [],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 62,
+      "reasoning": "ราคา 243.00 บาท อยู่ใต้ค่าเฉลี่ย 20 วัน (249.60 บาท) 2.6% · 5 วัน -4.3% · 1 เดือน -4.7%",
+      "support": "239.00 บาท",
+      "resistance": "258.00 บาท",
+      "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
+      "sourceUrl": "https://finance.yahoo.com/quote/KBANK.BK"
+    }
+  },
+  "SCB.BK": {
+    "symbol": "SCB.BK",
+    "name": "SCB",
+    "group": "thai",
+    "price": 151.5,
+    "change24h": 0.33,
+    "changeAmount": 0.5,
+    "high24h": 152,
+    "low24h": 150.5,
+    "change5d": -2.26,
+    "change1m": -1.62,
+    "sma5": 152.8,
+    "sma20": 153.57,
+    "low20": 149.5,
+    "high20": 156,
+    "sparkline": [
+      154.5,
+      155,
+      154.5,
+      153.5,
+      153.5,
+      151,
+      151.5
+    ],
+    "marketTime": "2026-12-17T04:24:38.000Z",
+    "updatedAt": "2026-12-17T04:54:47.911Z",
+    "news": [],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 54,
+      "reasoning": "ราคา 151.50 บาท อยู่ใต้ค่าเฉลี่ย 20 วัน (153.57 บาท) 1.3% · 5 วัน -2.3% · 1 เดือน -1.6%",
+      "support": "149.50 บาท",
+      "resistance": "156.00 บาท",
+      "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
+      "sourceUrl": "https://finance.yahoo.com/quote/SCB.BK"
+    }
+  },
+  "SCB": {
+    "symbol": "SCB.BK",
+    "name": "SCB",
+    "group": "thai",
+    "price": 151.5,
+    "change24h": 0.33,
+    "changeAmount": 0.5,
+    "high24h": 152,
+    "low24h": 150.5,
+    "change5d": -2.26,
+    "change1m": -1.62,
+    "sma5": 152.8,
+    "sma20": 153.57,
+    "low20": 149.5,
+    "high20": 156,
+    "sparkline": [
+      154.5,
+      155,
+      154.5,
+      153.5,
+      153.5,
+      151,
+      151.5
+    ],
+    "marketTime": "2026-12-17T04:24:38.000Z",
+    "updatedAt": "2026-12-17T04:54:47.911Z",
+    "news": [],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 54,
+      "reasoning": "ราคา 151.50 บาท อยู่ใต้ค่าเฉลี่ย 20 วัน (153.57 บาท) 1.3% · 5 วัน -2.3% · 1 เดือน -1.6%",
+      "support": "149.50 บาท",
+      "resistance": "156.00 บาท",
+      "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
+      "sourceUrl": "https://finance.yahoo.com/quote/SCB.BK"
+    }
+  },
+  "AOT.BK": {
+    "symbol": "AOT.BK",
+    "name": "AOT",
+    "group": "thai",
+    "price": 53.75,
+    "change24h": -0.46,
+    "changeAmount": -0.25,
+    "high24h": 54.25,
+    "low24h": 53.5,
+    "change5d": -0.92,
+    "change1m": -12.96,
+    "sma5": 53.35,
+    "sma20": 56.5,
+    "low20": 51.75,
+    "high20": 62.25,
+    "sparkline": [
+      55.5,
+      54.25,
+      53,
+      52.25,
+      53.75,
+      54,
+      53.75
+    ],
+    "marketTime": "2026-12-17T04:24:37.000Z",
+    "updatedAt": "2026-12-17T04:54:48.110Z",
+    "news": [],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 66,
+      "reasoning": "ราคา 53.75 บาท อยู่ใต้ค่าเฉลี่ย 20 วัน (56.50 บาท) 4.9% · 5 วัน -0.9% · 1 เดือน -13.0%",
+      "support": "51.75 บาท",
+      "resistance": "62.25 บาท",
+      "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
+      "sourceUrl": "https://finance.yahoo.com/quote/AOT.BK"
+    }
+  },
+  "AOT": {
+    "symbol": "AOT.BK",
+    "name": "AOT",
+    "group": "thai",
+    "price": 53.75,
+    "change24h": -0.46,
+    "changeAmount": -0.25,
+    "high24h": 54.25,
+    "low24h": 53.5,
+    "change5d": -0.92,
+    "change1m": -12.96,
+    "sma5": 53.35,
+    "sma20": 56.5,
+    "low20": 51.75,
+    "high20": 62.25,
+    "sparkline": [
+      55.5,
+      54.25,
+      53,
+      52.25,
+      53.75,
+      54,
+      53.75
+    ],
+    "marketTime": "2026-12-17T04:24:37.000Z",
+    "updatedAt": "2026-12-17T04:54:48.110Z",
+    "news": [],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 66,
+      "reasoning": "ราคา 53.75 บาท อยู่ใต้ค่าเฉลี่ย 20 วัน (56.50 บาท) 4.9% · 5 วัน -0.9% · 1 เดือน -13.0%",
+      "support": "51.75 บาท",
+      "resistance": "62.25 บาท",
+      "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
+      "sourceUrl": "https://finance.yahoo.com/quote/AOT.BK"
+    }
+  },
+  "BDMS.BK": {
+    "symbol": "BDMS.BK",
+    "name": "BDMS",
+    "group": "thai",
+    "price": 20.5,
+    "change24h": -0.97,
+    "changeAmount": -0.2,
+    "high24h": 20.75,
+    "low24h": 20.4,
+    "change5d": -3.3,
+    "change1m": -2.15,
+    "sma5": 20.75,
+    "sma20": 20.72,
+    "low20": 19.95,
+    "high20": 21.2,
+    "sparkline": [
+      20.75,
+      21.2,
+      20.85,
+      20.9,
+      20.8,
+      20.7,
+      20.5
+    ],
+    "marketTime": "2026-12-17T04:24:39.000Z",
+    "updatedAt": "2026-12-17T04:54:48.321Z",
+    "news": [],
+    "forecast": {
+      "direction": "neutral",
+      "signalLabel": "แกว่งในกรอบ (Sideways)",
+      "confidence": 54,
+      "reasoning": "ราคา 20.50 บาท อยู่ใต้ค่าเฉลี่ย 20 วัน (20.72 บาท) 1.1% · 5 วัน -3.3% · 1 เดือน -2.1%",
+      "support": "19.95 บาท",
+      "resistance": "21.20 บาท",
+      "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
+      "sourceUrl": "https://finance.yahoo.com/quote/BDMS.BK"
+    }
+  },
+  "BDMS": {
+    "symbol": "BDMS.BK",
+    "name": "BDMS",
+    "group": "thai",
+    "price": 20.5,
+    "change24h": -0.97,
+    "changeAmount": -0.2,
+    "high24h": 20.75,
+    "low24h": 20.4,
+    "change5d": -3.3,
+    "change1m": -2.15,
+    "sma5": 20.75,
+    "sma20": 20.72,
+    "low20": 19.95,
+    "high20": 21.2,
+    "sparkline": [
+      20.75,
+      21.2,
+      20.85,
+      20.9,
+      20.8,
+      20.7,
+      20.5
+    ],
+    "marketTime": "2026-12-17T04:24:39.000Z",
+    "updatedAt": "2026-12-17T04:54:48.321Z",
+    "news": [],
+    "forecast": {
+      "direction": "neutral",
+      "signalLabel": "แกว่งในกรอบ (Sideways)",
+      "confidence": 54,
+      "reasoning": "ราคา 20.50 บาท อยู่ใต้ค่าเฉลี่ย 20 วัน (20.72 บาท) 1.1% · 5 วัน -3.3% · 1 เดือน -2.1%",
+      "support": "19.95 บาท",
+      "resistance": "21.20 บาท",
+      "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
+      "sourceUrl": "https://finance.yahoo.com/quote/BDMS.BK"
+    }
+  },
+  "GULF.BK": {
+    "symbol": "GULF.BK",
+    "name": "GULF",
+    "group": "thai",
+    "price": 58.5,
+    "change24h": -0.85,
+    "changeAmount": -0.5,
+    "high24h": 59.25,
+    "low24h": 58.5,
+    "change5d": -2.9,
+    "change1m": -4.1,
+    "sma5": 59.05,
+    "sma20": 59.56,
+    "low20": 56.25,
+    "high20": 62,
+    "sparkline": [
+      60.25,
+      60.25,
+      59.5,
+      59,
+      59.25,
+      59,
+      58.5
+    ],
+    "marketTime": "2026-12-17T04:24:41.000Z",
+    "updatedAt": "2026-12-17T04:54:48.510Z",
+    "news": [],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 56,
+      "reasoning": "ราคา 58.50 บาท อยู่ใต้ค่าเฉลี่ย 20 วัน (59.56 บาท) 1.8% · 5 วัน -2.9% · 1 เดือน -4.1%",
+      "support": "56.25 บาท",
+      "resistance": "62.00 บาท",
+      "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
+      "sourceUrl": "https://finance.yahoo.com/quote/GULF.BK"
+    }
+  },
+  "GULF": {
+    "symbol": "GULF.BK",
+    "name": "GULF",
+    "group": "thai",
+    "price": 58.5,
+    "change24h": -0.85,
+    "changeAmount": -0.5,
+    "high24h": 59.25,
+    "low24h": 58.5,
+    "change5d": -2.9,
+    "change1m": -4.1,
+    "sma5": 59.05,
+    "sma20": 59.56,
+    "low20": 56.25,
+    "high20": 62,
+    "sparkline": [
+      60.25,
+      60.25,
+      59.5,
+      59,
+      59.25,
+      59,
+      58.5
+    ],
+    "marketTime": "2026-12-17T04:24:41.000Z",
+    "updatedAt": "2026-12-17T04:54:48.510Z",
+    "news": [],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 56,
+      "reasoning": "ราคา 58.50 บาท อยู่ใต้ค่าเฉลี่ย 20 วัน (59.56 บาท) 1.8% · 5 วัน -2.9% · 1 เดือน -4.1%",
+      "support": "56.25 บาท",
+      "resistance": "62.00 บาท",
+      "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
+      "sourceUrl": "https://finance.yahoo.com/quote/GULF.BK"
+    }
+  },
+  "BBL.BK": {
+    "symbol": "BBL.BK",
+    "name": "BBL",
+    "group": "thai",
+    "price": 178.5,
+    "change24h": 0,
+    "changeAmount": 0,
+    "high24h": 179,
+    "low24h": 177,
+    "change5d": -1.92,
+    "change1m": -2.72,
+    "sma5": 179.3,
+    "sma20": 180.5,
+    "low20": 176,
+    "high20": 185,
+    "sparkline": [
+      180.5,
+      182,
+      180,
+      179,
+      180.5,
+      178.5,
+      178.5
+    ],
+    "marketTime": "2026-12-17T04:23:36.000Z",
+    "updatedAt": "2026-12-17T04:54:48.723Z",
+    "news": [],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 52,
+      "reasoning": "ราคา 178.50 บาท อยู่ใต้ค่าเฉลี่ย 20 วัน (180.50 บาท) 1.1% · 5 วัน -1.9% · 1 เดือน -2.7%",
+      "support": "176.00 บาท",
+      "resistance": "185.00 บาท",
+      "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
+      "sourceUrl": "https://finance.yahoo.com/quote/BBL.BK"
+    }
+  },
+  "BBL": {
+    "symbol": "BBL.BK",
+    "name": "BBL",
+    "group": "thai",
+    "price": 178.5,
+    "change24h": 0,
+    "changeAmount": 0,
+    "high24h": 179,
+    "low24h": 177,
+    "change5d": -1.92,
+    "change1m": -2.72,
+    "sma5": 179.3,
+    "sma20": 180.5,
+    "low20": 176,
+    "high20": 185,
+    "sparkline": [
+      180.5,
+      182,
+      180,
+      179,
+      180.5,
+      178.5,
+      178.5
+    ],
+    "marketTime": "2026-12-17T04:23:36.000Z",
+    "updatedAt": "2026-12-17T04:54:48.723Z",
+    "news": [],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 52,
+      "reasoning": "ราคา 178.50 บาท อยู่ใต้ค่าเฉลี่ย 20 วัน (180.50 บาท) 1.1% · 5 วัน -1.9% · 1 เดือน -2.7%",
+      "support": "176.00 บาท",
+      "resistance": "185.00 บาท",
+      "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
+      "sourceUrl": "https://finance.yahoo.com/quote/BBL.BK"
+    }
+  },
+  "OR.BK": {
+    "symbol": "OR.BK",
+    "name": "OR",
+    "group": "thai",
+    "price": 12.3,
+    "change24h": -0.81,
+    "changeAmount": -0.1,
+    "high24h": 12.4,
+    "low24h": 12.3,
+    "change5d": -1.2,
+    "change1m": -1.2,
+    "sma5": 12.4,
+    "sma20": 12.38,
+    "low20": 12.15,
+    "high20": 12.65,
+    "sparkline": [
+      12.45,
+      12.45,
+      12.4,
+      12.45,
+      12.45,
+      12.4,
+      12.3
+    ],
+    "marketTime": "2026-12-17T04:24:12.000Z",
+    "updatedAt": "2026-12-17T04:54:48.913Z",
+    "news": [],
+    "forecast": {
+      "direction": "neutral",
+      "signalLabel": "แกว่งในกรอบ (Sideways)",
+      "confidence": 49,
+      "reasoning": "ราคา 12.30 บาท อยู่ใต้ค่าเฉลี่ย 20 วัน (12.38 บาท) 0.6% · 5 วัน -1.2% · 1 เดือน -1.2%",
+      "support": "12.15 บาท",
+      "resistance": "12.65 บาท",
+      "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
+      "sourceUrl": "https://finance.yahoo.com/quote/OR.BK"
+    }
+  },
+  "OR": {
+    "symbol": "OR.BK",
+    "name": "OR",
+    "group": "thai",
+    "price": 12.3,
+    "change24h": -0.81,
+    "changeAmount": -0.1,
+    "high24h": 12.4,
+    "low24h": 12.3,
+    "change5d": -1.2,
+    "change1m": -1.2,
+    "sma5": 12.4,
+    "sma20": 12.38,
+    "low20": 12.15,
+    "high20": 12.65,
+    "sparkline": [
+      12.45,
+      12.45,
+      12.4,
+      12.45,
+      12.45,
+      12.4,
+      12.3
+    ],
+    "marketTime": "2026-12-17T04:24:12.000Z",
+    "updatedAt": "2026-12-17T04:54:48.913Z",
+    "news": [],
+    "forecast": {
+      "direction": "neutral",
+      "signalLabel": "แกว่งในกรอบ (Sideways)",
+      "confidence": 49,
+      "reasoning": "ราคา 12.30 บาท อยู่ใต้ค่าเฉลี่ย 20 วัน (12.38 บาท) 0.6% · 5 วัน -1.2% · 1 เดือน -1.2%",
+      "support": "12.15 บาท",
+      "resistance": "12.65 บาท",
+      "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
+      "sourceUrl": "https://finance.yahoo.com/quote/OR.BK"
+    }
+  },
+  "^GSPC": {
+    "symbol": "^GSPC",
+    "name": "S&P 500",
+    "group": "index",
+    "price": 6974.08,
+    "change24h": 1.17,
+    "changeAmount": 80.62,
+    "high24h": 6993.77,
+    "low24h": 6885.91,
+    "change5d": -3.91,
+    "change1m": -4.99,
+    "sma5": 6992.97,
+    "sma20": 7194.21,
+    "low20": 6882.66,
+    "high20": 7427.36,
+    "sparkline": [
+      7257.08,
+      7258.07,
+      7046.57,
+      7066.17,
+      6984.58,
+      6893.46,
+      6974.08
+    ],
+    "marketTime": "2026-12-16T21:00:00.000Z",
+    "updatedAt": "2026-12-17T04:54:49.097Z",
+    "news": [],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 63,
+      "reasoning": "ราคา 6,974.08 จุด อยู่ใต้ค่าเฉลี่ย 20 วัน (7,194.21 จุด) 3.1% · 5 วัน -3.9% · 1 เดือน -5.0%",
+      "support": "6,882.66 จุด",
+      "resistance": "7,427.36 จุด",
+      "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
+      "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC"
+    }
+  },
+  "GSPC": {
+    "symbol": "^GSPC",
+    "name": "S&P 500",
+    "group": "index",
+    "price": 6974.08,
+    "change24h": 1.17,
+    "changeAmount": 80.62,
+    "high24h": 6993.77,
+    "low24h": 6885.91,
+    "change5d": -3.91,
+    "change1m": -4.99,
+    "sma5": 6992.97,
+    "sma20": 7194.21,
+    "low20": 6882.66,
+    "high20": 7427.36,
+    "sparkline": [
+      7257.08,
+      7258.07,
+      7046.57,
+      7066.17,
+      6984.58,
+      6893.46,
+      6974.08
+    ],
+    "marketTime": "2026-12-16T21:00:00.000Z",
+    "updatedAt": "2026-12-17T04:54:49.097Z",
+    "news": [],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 63,
+      "reasoning": "ราคา 6,974.08 จุด อยู่ใต้ค่าเฉลี่ย 20 วัน (7,194.21 จุด) 3.1% · 5 วัน -3.9% · 1 เดือน -5.0%",
+      "support": "6,882.66 จุด",
+      "resistance": "7,427.36 จุด",
+      "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
+      "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC"
+    }
+  },
+  "^IXIC": {
+    "symbol": "^IXIC",
+    "name": "Nasdaq",
+    "group": "index",
+    "price": 23448.5,
+    "change24h": 1.48,
+    "changeAmount": 342.07,
+    "high24h": 23543.52,
+    "low24h": 23045.12,
+    "change5d": -2.56,
+    "change1m": -3.62,
+    "sma5": 23357.2,
+    "sma20": 23904.74,
+    "low20": 22513.01,
+    "high20": 24939.62,
+    "sparkline": [
+      24026.11,
+      24063.38,
+      23334.34,
+      23587.96,
+      23308.75,
+      23106.43,
+      23448.5
+    ],
+    "marketTime": "2026-12-16T22:15:59.000Z",
+    "updatedAt": "2026-12-17T04:54:49.285Z",
+    "news": [],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 56,
+      "reasoning": "ราคา 23,448.50 จุด อยู่ใต้ค่าเฉลี่ย 20 วัน (23,904.74 จุด) 1.9% · 5 วัน -2.6% · 1 เดือน -3.6%",
+      "support": "22,513.01 จุด",
+      "resistance": "24,939.62 จุด",
+      "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
+      "sourceUrl": "https://finance.yahoo.com/quote/%5EIXIC"
+    }
+  },
+  "IXIC": {
+    "symbol": "^IXIC",
+    "name": "Nasdaq",
+    "group": "index",
+    "price": 23448.5,
+    "change24h": 1.48,
+    "changeAmount": 342.07,
+    "high24h": 23543.52,
+    "low24h": 23045.12,
+    "change5d": -2.56,
+    "change1m": -3.62,
+    "sma5": 23357.2,
+    "sma20": 23904.74,
+    "low20": 22513.01,
+    "high20": 24939.62,
+    "sparkline": [
+      24026.11,
+      24063.38,
+      23334.34,
+      23587.96,
+      23308.75,
+      23106.43,
+      23448.5
+    ],
+    "marketTime": "2026-12-16T22:15:59.000Z",
+    "updatedAt": "2026-12-17T04:54:49.285Z",
+    "news": [],
+    "forecast": {
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 56,
+      "reasoning": "ราคา 23,448.50 จุด อยู่ใต้ค่าเฉลี่ย 20 วัน (23,904.74 จุด) 1.9% · 5 วัน -2.6% · 1 เดือน -3.6%",
+      "support": "22,513.01 จุด",
+      "resistance": "24,939.62 จุด",
+      "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
+      "sourceUrl": "https://finance.yahoo.com/quote/%5EIXIC"
+    }
+  },
+  "^VIX": {
+    "symbol": "^VIX",
+    "name": "VIX",
+    "group": "index",
+    "price": 23.77,
+    "change24h": -6.42,
+    "changeAmount": -1.63,
+    "high24h": 25.36,
+    "low24h": 23.23,
+    "change5d": 14.66,
+    "change1m": 3.75,
+    "sma5": 24.65,
+    "sma20": 24.25,
+    "low20": 15.39,
+    "high20": 40.03,
+    "sparkline": [
+      21.83,
+      20.73,
+      26.23,
+      23.25,
+      24.61,
+      25.4,
+      23.77
+    ],
+    "marketTime": "2026-12-16T21:15:01.000Z",
+    "updatedAt": "2026-12-17T04:54:49.475Z",
+    "news": [],
+    "forecast": {
+      "direction": "neutral",
+      "signalLabel": "แกว่งในกรอบ (Sideways)",
+      "confidence": 75,
+      "reasoning": "ราคา 23.77 จุด อยู่ใต้ค่าเฉลี่ย 20 วัน (24.25 จุด) 2.0% · 5 วัน +14.7% · 1 เดือน +3.8%",
+      "support": "15.39 จุด",
+      "resistance": "40.03 จุด",
+      "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
+      "sourceUrl": "https://finance.yahoo.com/quote/%5EVIX"
+    }
+  },
+  "VIX": {
+    "symbol": "^VIX",
+    "name": "VIX",
+    "group": "index",
+    "price": 23.77,
+    "change24h": -6.42,
+    "changeAmount": -1.63,
+    "high24h": 25.36,
+    "low24h": 23.23,
+    "change5d": 14.66,
+    "change1m": 3.75,
+    "sma5": 24.65,
+    "sma20": 24.25,
+    "low20": 15.39,
+    "high20": 40.03,
+    "sparkline": [
+      21.83,
+      20.73,
+      26.23,
+      23.25,
+      24.61,
+      25.4,
+      23.77
+    ],
+    "marketTime": "2026-12-16T21:15:01.000Z",
+    "updatedAt": "2026-12-17T04:54:49.475Z",
+    "news": [],
+    "forecast": {
+      "direction": "neutral",
+      "signalLabel": "แกว่งในกรอบ (Sideways)",
+      "confidence": 75,
+      "reasoning": "ราคา 23.77 จุด อยู่ใต้ค่าเฉลี่ย 20 วัน (24.25 จุด) 2.0% · 5 วัน +14.7% · 1 เดือน +3.8%",
+      "support": "15.39 จุด",
+      "resistance": "40.03 จุด",
+      "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
+      "sourceUrl": "https://finance.yahoo.com/quote/%5EVIX"
+    }
   }
 }
