@@ -260,8 +260,8 @@ async function fetchThaiNews(topic) {
   }
 }
 
-const NEG = /(ร่วง|ดิ่ง|ทรุด|ลบ|ลดลง|ปรับลง|ขาดทุน|กังวล|เทขาย|ต่ำสุด|วิกฤต|ถล่ม|ซึม|fall|drop|plunge|slump|sink|tumble|loss|fear|sell-?off|down)/i;
-const POS = /(พุ่ง|ทะยาน|บวก|เพิ่มขึ้น|ปรับขึ้น|ฟื้น|สูงสุด|กำไร|แรงซื้อ|รีบาวด์|rise|rall|surge|jump|gain|soar|record|up\b|beat)/i;
+const NEG = /(ร่วง|ดิ่ง|ทรุด|ลบ|ลดลง|ปรับลง|ต่ำลง|ปรับตัวลง|ขาดทุน|ดอย|กังวล|เทขาย|ต่ำสุด|วิกฤต|ถล่ม|ซึม|fall|drop|plunge|slump|sink|tumble|loss|fear|sell-?off|down)/i;
+const POS = /(พุ่ง|ทะยาน|บวก|เพิ่มขึ้น|ปรับขึ้น|สูงขึ้น|ปรับตัวขึ้น|ฟื้น|สูงสุด|กำไร|แรงซื้อ|รีบาวด์|rise|rall|surge|jump|gain|soar|record|up\b|beat)/i;
 const toneOf = (text) => (NEG.test(text) && !POS.test(text) ? 'negative' : POS.test(text) && !NEG.test(text) ? 'positive' : 'neutral');
 
 // ── Phrasing helpers ───────────────────────────────────────────────────────
