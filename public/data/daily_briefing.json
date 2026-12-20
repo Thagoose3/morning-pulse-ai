@@ -1,96 +1,96 @@
 {
-  "generatedAt": "วันเสาร์ที่ 19 ธันวาคม 2569 • 08:42 น.",
-  "generatedAtISO": "2026-12-19T01:42:25.446Z",
-  "headline": "ตลาดเช้านี้: S&P 500 ปรับขึ้น +1.46% | NVDA +14.55% | Bitcoin $47,188 (+5.4%)",
+  "generatedAt": "วันอาทิตย์ที่ 20 ธันวาคม 2569 • 08:26 น.",
+  "generatedAtISO": "2026-12-20T01:26:20.633Z",
+  "headline": "ตลาดเช้านี้: S&P 500 ปรับขึ้น +1.46% | PLTR +4.86% | Bitcoin $46,941 (+2.7%)",
   "readingTimeSeconds": 45,
   "sentiment": "Strong Bullish",
-  "fearGreedIndex": 70,
+  "fearGreedIndex": 69,
   "fearGreedBasis": "คำนวณจาก VIX 40% · สัดส่วนสินทรัพย์ที่ปรับขึ้น 30% · S&P 500 เทียบค่าเฉลี่ย 20 วัน 30%",
-  "marketStatusSummary": "Wall Street ปิดบวก S&P 500 +1.46% ที่ 7,301.33 จุด, Nasdaq +1.92% · ดัชนีความกลัว VIX อยู่ที่ 17.4 · SET +0.10% ที่ 1,441.21 จุด · Bitcoin 1 เดือน -23.8%",
+  "marketStatusSummary": "Wall Street ปิดบวก S&P 500 +1.46% ที่ 7,301.33 จุด, Nasdaq +1.92% · ดัชนีความกลัว VIX อยู่ที่ 17.4 · SET +0.10% ที่ 1,441.21 จุด · Bitcoin 1 เดือน -20.2%",
   "executiveSummary": [
-    "หุ้นสหรัฐฯ: S&P 500 ปรับขึ้น +1.46% · ตัวนำ NVDA +14.55% · ตัวถ่วง NFLX +3.24%",
-    "คริปโต: Bitcoin พุ่งแรง +5.40% ที่ $47,188 (7 วัน -0.8%, 1 เดือน -23.8%) · ETH $1,568 +9.28%",
+    "หุ้นสหรัฐฯ: S&P 500 ปรับขึ้น +1.46% · ตัวนำ PLTR +4.86% · ตัวถ่วง TSM -0.56%",
+    "คริปโต: Bitcoin ปรับขึ้น +2.71% ที่ $46,941 (7 วัน +2.7%, 1 เดือน -20.2%) · ETH $1,562 +3.15%",
     "หุ้นไทย: SET ทรงตัว +0.10% ที่ 1,441.21 จุด · บวกเด่น GULF +1.71% · ลบเด่น DELTA -1.98%",
-    "ทองคำ ปรับลง -1.59% ที่ $3,675/oz · น้ำมันเบรนท์ $88.23 -1.59%"
+    "ทองคำ ปรับลง -1.52% ที่ $3,678/oz · น้ำมันเบรนท์ $87.80 -2.07%"
   ],
   "detailedArticles": [
     {
       "id": "art-1",
       "title": "ตลาดหุ้นสหรัฐฯ",
-      "summary": "หุ้นสหรัฐฯ: S&P 500 ปรับขึ้น +1.46% · ตัวนำ NVDA +14.55% · ตัวถ่วง NFLX +3.24%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 6,882.66 จุด – สูงสุด 7,427.36 จุด · 5 วัน +3.3% · 1 เดือน +1.8%\n\nข่าวล่าสุด:\n• วอลล์สตรีทตามหาคนหาย! หลัง \"ซานต้า\" ไม่มา \"แรลลี่\" ติดต่อกัน 3 ปี?! (สำนักข่าวอินโฟเควสท์)\n• ดาวโจนส์ฟิวเจอร์แทบไม่ขยับ/S&P 500/Nasdaq ร่วง ส่งสัญญาณวอลล์สตรีทพักฐานคืนนี้ (สำนักข่าวอินโฟเควสท์)\n• แบงก์ใหญ่วอลล์สตรีทเตือนหุ้นไทย สหรัฐคุมส่งออกชิป เสี่ยงฉุดปีทองของไทย (bangkokbiznews)",
-      "sourceName": "สำนักข่าวอินโฟเควสท์",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2QlFjR3hJM0lTZ0VxOVUwVWJmcXFfWmNvb0UzOUZJN0d5ejU0dk01SUZHSks4R2tQbVI5em12Q0RlT1NQQ3U5STc4QnIxd0di?oc=5"
+      "summary": "หุ้นสหรัฐฯ: S&P 500 ปรับขึ้น +1.46% · ตัวนำ PLTR +4.86% · ตัวถ่วง TSM -0.56%",
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 6,882.66 จุด – สูงสุด 7,427.36 จุด · 5 วัน +3.3% · 1 เดือน +1.8%\n\nข่าวล่าสุด:\n• กรุงเทพธุรกิจ. . หุ้นไทยหมดรอบ? วอลล์สตรีทเตือน 'สหรัฐ' คุมชิป ฉุด DELTA วูบ 2 ล้านล้าน | Highlights กรุงเทพธุรกิจ INSIGHT\n.\nวอลล์สตรีทหั่นเป้าเตือนหุ้นไทย หลังสหรัฐฯ คุมเข้มส่งออกชิป AI ฉุด DELTA มูลค่าตลาดวูบ 7.3 หมื่นล้านดอลลาร์ และกด SET Index ถอยลง 13% จากจุดสูงสุด เตือนเฟดจ่อขึ้นดอกเบี้ยอาจเร่งเงินทุนไหลออก\n.\nAnnouncer | พิภู พุ่มแก้วกล้า และ ไอลดา พิศสุวรรณ\n.\n#หุ้นไทย #SETIndex #DELTA #เดลต้า #สหรัฐคุมชิป #DataCenter #วอลล์สตรีท #ท่องเที่ยวไทย #ฟันด์โฟลว์ #กรุงเทพธุรกิจINSIGHT (Facebook)\n• LEO ชวนวิ่งการกุศล “LEO Run For Child 2027” ระดมทุนซ่อมโรงเรียน ส่งต่อโอกาสให้น้อง | ข่าวหุ้นธุรกิจ (LINE TODAY)\n• บริษัทปัญญาประดิษฐ์ Anthropic มีมูลค่าตลาดทะลุ 2 ล้านล้านดอลลาร์สหรัฐเป็นครั้งแรก (Vietnam.vn)",
+      "sourceName": "Facebook",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingZBVV95cUxNTU1VUGRaRTFGdy1DdkFKaFVHcFQ1NlBLVHJyOXdKUEN5RUNZVl90akdqeWhlOUdkT21helVVT0hFQmlVTDRUVlFlTlRMUG0wYXdFZFNHSWVHbUNXdUVqOGVLaDNFbVVTYmVtam1JQkU2dGdFMjZHQXk3YjVCYXlBeTZrN01jVFh2WTYzR0llSnhjSmpJemRab2V4XzJPQTZRV1YyVFBIWEUyQXJOd29BbDVka1Z0ZkZzWk9jbUtqbmMxWml2NWtkZWNrc0FhbkhkLVBhWmU1a2c4VzJqQVFQRFB2UlBWblhibGtBWTQ2WGk1bThGMUNzNzI0M0xhRS1Xb2JkTDl6WkZvMWZ6cW0tLXBpTkFWS0NpVW1ZUFlLTmpCYnpoczM3YXRDVXhBcWtkRUdWYnZSNG1iMHJKX01aaWxqQ1R4akVMZXZNZlRVY012eWpSbXd6N19lUU1JODJ2bzFXMG1lajFFaFdQYXJkY3VhUUxsT2J6ZnRqdEJ4clROaGpsTGFLVzZqVFNsRTVrSF8wMjdwU1Q1amE0RjgwdVVtb0djZDhwa3g5Y2h0eDROT0NPRDNaSWVxb3BzdDVmUEdVOGVtUHEtMWJsOTBoUmNVWkJERFJHelRUYzBQX0gybjJsWGI3TDNEakpSVm01UnBQN3U3czJuZkNKQ0JUbmJOU1hNM0ZtRzZmcU5aN0EzRkdDdkM1S3RESHBmVFRZM3ZYQkM4Y0ZzT1dPX1JfWVFISkhVRE9GUWRWVlB2OU5hSXZsQWdOSUdEbW8za2NIenlnTmp6cjNTV2lidndTbTdSVzJFTEtkamJIUnJ4Vml5czNYTlFtZnJDVDg4MDFqdDFCajJmQy1Fdi1PR3FmeVBGeERoQkVodExKdmloT1M3QU93RC03YmRMbVlVSDRickdqZVVPdHlXTUl3MGVGenl6Ni0wU0dWeFhsNm9kMnY3NnVXMFF1Q0tHQjRycVB2T0dsd25ZaTZtUDNwNGFTajAtWEhNX1pqdklabzlYNVh3aUVKcUVvbGcxRk9LTFlGNllPclJXdDlVaHRCZnc?oc=5"
     },
     {
       "id": "art-2",
       "title": "ตลาดคริปโต",
-      "summary": "คริปโต: Bitcoin พุ่งแรง +5.40% ที่ $47,188 (7 วัน -0.8%, 1 เดือน -23.8%) · ETH $1,568 +9.28%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $40,864 – สูงสุด $61,417 · 5 วัน -0.8% · 1 เดือน -23.8%\n\nข่าวล่าสุด:\n• อารมณ์ยัง Fear บิตคอยน์ ‘ยังซึม’ สัปดาห์นี้เกาะติด PPI และเม็ดเงิน ETF มาจริงหรือหลอก? (efinanceThai)\n• ราคาบิตคอยน์วันนี้ (19 ธ.ค.) ขยับขึ้น 2.32% อยู่ที่ 45,784 เหรียญสหรัฐ (ประชาชาติธุรกิจ)\n• บิตคอยน์: เงินสำหรับจับจ่ายหรือสินทรัพย์เพื่อการลงทุน (IDNFinancials)",
-      "sourceName": "efinanceThai",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZzA3cHZHcFpJZmVCOFJCZ2tOeThuYk93N2hNN0oyUGlPdUEzN3FtcE1NaTA2am1MaHBzbW1WR2F4MDBKZEFob0Vvbk5kMjBNSWhXdTJ5bnhCa0l0YWwwektZZkxqQUlvd1VSMDQybkk3Mjh2WEoyN0xfbVRQR1FTNFNjRV8?oc=5"
+      "summary": "คริปโต: Bitcoin ปรับขึ้น +2.71% ที่ $46,941 (7 วัน +2.7%, 1 เดือน -20.2%) · ETH $1,562 +3.15%",
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $40,864 – สูงสุด $61,417 · 5 วัน +2.7% · 1 เดือน -20.2%\n\nข่าวล่าสุด:\n• ราคาบิตคอยน์วันนี้ (20 ธ.ค. 69) ขยับขึ้น 2.36% อยู่ที่ 46,874 เหรียญสหรัฐ (ประชาชาติธุรกิจ)\n• วิธีซื้อ Would (WOULD) ในปี 2026: คู่มือทีละขั้นตอนสำหรับมือใหม่ (WEEX)\n• 10 ปัจจัยหนุน-ฉุดบิตคอยน์สำคัญที่สุด ก่อนเข้าสู่ปี 2027 (Bitcoin News)",
+      "sourceName": "ประชาชาติธุรกิจ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LNEotRnFZeGw0dGtINXUzeVZsN3dzV1F4czlKZHJMaHE0S3VDMVpqUGhhNGhpTUx2OWY3YzM5NlpXVlZoanV0N3Y0aENSTWthSHo4NHRQc0hUTzA?oc=5"
     },
     {
       "id": "art-3",
       "title": "ตลาดหุ้นไทย",
       "summary": "หุ้นไทย: SET ทรงตัว +0.10% ที่ 1,441.21 จุด · บวกเด่น GULF +1.71% · ลบเด่น DELTA -1.98%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 1,437.18 จุด – สูงสุด 1,447.05 จุด · 5 วัน +0.0% · 1 เดือน +0.0%\n\nข่าวล่าสุด:\n• “กองทุน-พร็อพ-ต่างชาติ” เทขายหุ้นไทยทะลุ 4 พันล้าน กด SET ปิดร่วง 2 จุด | ข่าวหุ้นธุรกิจ (LINE TODAY)\n• “กองทุน-พร็อพ-ต่างชาติ” ขายหุ้นไทย 274 ล้านบาท กด SET ปิดลบ 1 จุด | ข่าวหุ้นธุรกิจ (LINE TODAY)\n• สหรัฐฯ คุมส่งออกชิป AI ฉุดหุ้นไทยเสี่ยงร่วง-DELTA วูบ 7.3 หมื่นล้าน (เนชั่นทีวี สถานีข่าว 24 ชั่วโมง)",
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 1,437.18 จุด – สูงสุด 1,447.05 จุด · 5 วัน +0.0% · 1 เดือน +0.0%\n\nข่าวล่าสุด:\n• หุ้นไทย ปิดบวก 1.41 จุด แรงกดดัน DELTA กังวลมาตรการจำกัดส่งออกชิปสหรัฐ | การเงินธนาคาร (LINE TODAY)\n• “กสิกรไทย” มอง SET สัปดาห์หน้า 1,415-1,475 จุด จับตา กนง.-ฟันด์โฟลว์-เงินเฟ้อสหรัฐฯ (ข่าวหุ้นธุรกิจออนไลน์)\n• หุ้นไทยภาคเช้า ปิดลบ 1.99 จุด เด้งขึ้นก่อนเผชิญแรงขายกดดัชนีย่อตัว วอลุ่มเบาบาง (LINE TODAY)",
       "sourceName": "LINE TODAY",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HZFRCbEd0N19LMV9DZUdNYUNRcEN4WER3b3B1MU04akduSXFEcjBGdEpGX1RvbjQ2QnBnb3N5LTJaVzEtY3Vod1BDeHpkQUNjMkpaeENR?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kRTc3RUZWNDFQTlNrYUg3RWw2czlaZVF2elBvYXJ2VzdFd0p2M3hVa3hyWUVQMTBHUkY1TlRneU5PeEd0S09FZ21Oa2pNU2FPX3hnYWV3?oc=5"
     },
     {
       "id": "art-4",
       "title": "ทองคำ & น้ำมัน",
-      "summary": "ทองคำ ปรับลง -1.59% ที่ $3,675/oz · น้ำมันเบรนท์ $88.23 -1.59%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $3,425 – สูงสุด $3,881 · 5 วัน -1.8% · 1 เดือน -1.8%\n\nข่าวล่าสุด:\n• ราคาน้ำมันทรงตัว หลังอิหร่านโจมตีเรือบรรทุกน้ำมัน 8 ลำในตะวันออกกลาง (Head Topics)\n• น้ำมันทรงตัว-ทองปรับลดหนัก หุ้นสหรัฐฯพุ่งได้แรงหนุนกลุ่มสินค้าฟุ่มเฟือย (ผู้จัดการออนไลน์)\n• ปิดตลาด!! สรุปราคาทองวันนี้ 18 ธ.ค. 69 | มุมข่าว (LINE TODAY)",
-      "sourceName": "Head Topics",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1R3hEaE1pMjNzXzBrakNsbFhYYmt3SUxXRERWdGs1RWNTRHlHLWJueVdtc2VnRU4xX2dXYmFzN1hFUHpxaDJUYTZRUWYzOS1HajRtd0p4dWJkcnI5NmdVbDFJMWNFbEY5ZUNud2FR?oc=5"
+      "summary": "ทองคำ ปรับลง -1.52% ที่ $3,678/oz · น้ำมันเบรนท์ $87.80 -2.07%",
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $3,425 – สูงสุด $3,881 · 5 วัน -1.8% · 1 เดือน -0.2%\n\nข่าวล่าสุด:\n• ราคาน้ำมันวันนี้ ( 20 ธ.ค. 69) เช็กราคา 5 ปั๊ม ดีเซล-เบนซิน-แก๊สโซฮอล์ ล่าสุด | The Better (LINE TODAY)\n• ดาวโจนส์พุ่ง 600 จุด! Nasdaq บวกเกือบ 2% หุ้นเทคฯ หนุนตลาดฟื้นตัวต่อเนื่อง (LINE TODAY)\n• GCAP GOLD มองทองปี 2570 ยังไม่พ้นแรงกดดัน ลุ้นฟื้นครึ่งปีหลัง จับตาเฟด–ราคาน้ำมันกำหนดทิศทาง (นิตยสารผู้จัดการ)",
+      "sourceName": "LINE TODAY",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qYkxuQ3ZHeDFTYk5KcGxjb3ViaUtNZ3VUT1UzRkFmZ2tYOFV6UWZ0Um16Y0ZrNzR6Nkh4TzBadzR1TVE1ZlZfeEtPb1hNNzRHSXcwUlBB?oc=5"
     }
   ],
   "keyCatalysts": [
     {
       "id": "cat-1",
-      "title": "อารมณ์ยัง Fear บิตคอยน์ ‘ยังซึม’ สัปดาห์นี้เกาะติด PPI และเม็ดเงิน ETF มาจริงหรือหลอก?",
+      "title": "ราคาบิตคอยน์วันนี้ (20 ธ.ค. 69) ขยับขึ้น 2.36% อยู่ที่ 46,874 เหรียญสหรัฐ",
       "impact": "High",
-      "sentiment": "negative",
-      "description": "efinanceThai · ตลาดที่เกี่ยวข้องเคลื่อนไหว +5.40% ใน 24 ชม.",
+      "sentiment": "neutral",
+      "description": "ประชาชาติธุรกิจ · ตลาดที่เกี่ยวข้องเคลื่อนไหว +2.71% ใน 24 ชม.",
       "category": "คริปโต",
       "fullDetail": {
-        "overview": "อารมณ์ยัง Fear บิตคอยน์ ‘ยังซึม’ สัปดาห์นี้เกาะติด PPI และเม็ดเงิน ETF มาจริงหรือหลอก?\n\nที่มา: efinanceThai · 19 ธ.ค. 2569 07:55 น.",
-        "marketImpact": "คริปโต เคลื่อนไหว +5.40% ใน 24 ชม.",
+        "overview": "ราคาบิตคอยน์วันนี้ (20 ธ.ค. 69) ขยับขึ้น 2.36% อยู่ที่ 46,874 เหรียญสหรัฐ\n\nที่มา: ประชาชาติธุรกิจ · 20 ธ.ค. 2569 07:15 น.",
+        "marketImpact": "คริปโต เคลื่อนไหว +2.71% ใน 24 ชม.",
         "outlook": "อ่านข่าวต้นฉบับเพื่อดูรายละเอียดก่อนตัดสินใจ",
-        "sourceName": "efinanceThai",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZzA3cHZHcFpJZmVCOFJCZ2tOeThuYk93N2hNN0oyUGlPdUEzN3FtcE1NaTA2am1MaHBzbW1WR2F4MDBKZEFob0Vvbk5kMjBNSWhXdTJ5bnhCa0l0YWwwektZZkxqQUlvd1VSMDQybkk3Mjh2WEoyN0xfbVRQR1FTNFNjRV8?oc=5"
+        "sourceName": "ประชาชาติธุรกิจ",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LNEotRnFZeGw0dGtINXUzeVZsN3dzV1F4czlKZHJMaHE0S3VDMVpqUGhhNGhpTUx2OWY3YzM5NlpXVlZoanV0N3Y0aENSTWthSHo4NHRQc0hUTzA?oc=5"
       }
     },
     {
       "id": "cat-2",
-      "title": "ราคาน้ำมันทรงตัว หลังอิหร่านโจมตีเรือบรรทุกน้ำมัน 8 ลำในตะวันออกกลาง",
+      "title": "ราคาน้ำมันวันนี้ ( 20 ธ.ค. 69) เช็กราคา 5 ปั๊ม ดีเซล-เบนซิน-แก๊สโซฮอล์ ล่าสุด | The Better",
       "impact": "High",
       "sentiment": "neutral",
-      "description": "Head Topics · ตลาดที่เกี่ยวข้องเคลื่อนไหว -1.59% ใน 24 ชม.",
+      "description": "LINE TODAY · ตลาดที่เกี่ยวข้องเคลื่อนไหว -1.52% ใน 24 ชม.",
       "category": "ทองคำ & น้ำมัน",
       "fullDetail": {
-        "overview": "ราคาน้ำมันทรงตัว หลังอิหร่านโจมตีเรือบรรทุกน้ำมัน 8 ลำในตะวันออกกลาง\n\nที่มา: Head Topics · 19 ธ.ค. 2569 04:28 น.",
-        "marketImpact": "ทองคำ & น้ำมัน เคลื่อนไหว -1.59% ใน 24 ชม.",
+        "overview": "ราคาน้ำมันวันนี้ ( 20 ธ.ค. 69) เช็กราคา 5 ปั๊ม ดีเซล-เบนซิน-แก๊สโซฮอล์ ล่าสุด | The Better\n\nที่มา: LINE TODAY · 20 ธ.ค. 2569 06:51 น.",
+        "marketImpact": "ทองคำ & น้ำมัน เคลื่อนไหว -1.52% ใน 24 ชม.",
         "outlook": "อ่านข่าวต้นฉบับเพื่อดูรายละเอียดก่อนตัดสินใจ",
-        "sourceName": "Head Topics",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1R3hEaE1pMjNzXzBrakNsbFhYYmt3SUxXRERWdGs1RWNTRHlHLWJueVdtc2VnRU4xX2dXYmFzN1hFUHpxaDJUYTZRUWYzOS1HajRtd0p4dWJkcnI5NmdVbDFJMWNFbEY5ZUNud2FR?oc=5"
+        "sourceName": "LINE TODAY",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qYkxuQ3ZHeDFTYk5KcGxjb3ViaUtNZ3VUT1UzRkFmZ2tYOFV6UWZ0Um16Y0ZrNzR6Nkh4TzBadzR1TVE1ZlZfeEtPb1hNNzRHSXcwUlBB?oc=5"
       }
     },
     {
       "id": "cat-3",
-      "title": "วอลล์สตรีทตามหาคนหาย! หลัง \"ซานต้า\" ไม่มา \"แรลลี่\" ติดต่อกัน 3 ปี?!",
+      "title": "กรุงเทพธุรกิจ. . หุ้นไทยหมดรอบ? วอลล์สตรีทเตือน 'สหรัฐ' คุมชิป ฉุด DELTA วูบ 2 ล้านล้าน | Highlights กรุงเทพธุรกิจ INSIGHT\n.\nวอลล์สตรีทหั่นเป้าเตือนหุ้นไทย หลังสหรัฐฯ คุมเข้มส่งออกชิป AI ฉุด DELTA มูลค่าตลาดวูบ 7.3 หมื่นล้านดอลลาร์ และกด SET Index ถอยลง 13% จากจุดสูงสุด เตือนเฟดจ่อขึ้นดอกเบี้ยอาจเร่งเงินทุนไหลออก\n.\nAnnouncer | พิภู พุ่มแก้วกล้า และ ไอลดา พิศสุวรรณ\n.\n#หุ้นไทย #SETIndex #DELTA #เดลต้า #สหรัฐคุมชิป #DataCenter #วอลล์สตรีท #ท่องเที่ยวไทย #ฟันด์โฟลว์ #กรุงเทพธุรกิจINSIGHT",
       "impact": "Medium",
-      "sentiment": "neutral",
-      "description": "สำนักข่าวอินโฟเควสท์ · ตลาดที่เกี่ยวข้องเคลื่อนไหว +1.46% ใน 24 ชม.",
+      "sentiment": "positive",
+      "description": "Facebook · ตลาดที่เกี่ยวข้องเคลื่อนไหว +1.46% ใน 24 ชม.",
       "category": "หุ้นสหรัฐฯ",
       "fullDetail": {
-        "overview": "วอลล์สตรีทตามหาคนหาย! หลัง \"ซานต้า\" ไม่มา \"แรลลี่\" ติดต่อกัน 3 ปี?!\n\nที่มา: สำนักข่าวอินโฟเควสท์ · 18 ธ.ค. 2569 22:26 น.",
+        "overview": "กรุงเทพธุรกิจ. . หุ้นไทยหมดรอบ? วอลล์สตรีทเตือน 'สหรัฐ' คุมชิป ฉุด DELTA วูบ 2 ล้านล้าน | Highlights กรุงเทพธุรกิจ INSIGHT\n.\nวอลล์สตรีทหั่นเป้าเตือนหุ้นไทย หลังสหรัฐฯ คุมเข้มส่งออกชิป AI ฉุด DELTA มูลค่าตลาดวูบ 7.3 หมื่นล้านดอลลาร์ และกด SET Index ถอยลง 13% จากจุดสูงสุด เตือนเฟดจ่อขึ้นดอกเบี้ยอาจเร่งเงินทุนไหลออก\n.\nAnnouncer | พิภู พุ่มแก้วกล้า และ ไอลดา พิศสุวรรณ\n.\n#หุ้นไทย #SETIndex #DELTA #เดลต้า #สหรัฐคุมชิป #DataCenter #วอลล์สตรีท #ท่องเที่ยวไทย #ฟันด์โฟลว์ #กรุงเทพธุรกิจINSIGHT\n\nที่มา: Facebook · 20 ธ.ค. 2569 06:00 น.",
         "marketImpact": "หุ้นสหรัฐฯ เคลื่อนไหว +1.46% ใน 24 ชม.",
         "outlook": "อ่านข่าวต้นฉบับเพื่อดูรายละเอียดก่อนตัดสินใจ",
-        "sourceName": "สำนักข่าวอินโฟเควสท์",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2QlFjR3hJM0lTZ0VxOVUwVWJmcXFfWmNvb0UzOUZJN0d5ejU0dk01SUZHSks4R2tQbVI5em12Q0RlT1NQQ3U5STc4QnIxd0di?oc=5"
+        "sourceName": "Facebook",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMingZBVV95cUxNTU1VUGRaRTFGdy1DdkFKaFVHcFQ1NlBLVHJyOXdKUEN5RUNZVl90akdqeWhlOUdkT21helVVT0hFQmlVTDRUVlFlTlRMUG0wYXdFZFNHSWVHbUNXdUVqOGVLaDNFbVVTYmVtam1JQkU2dGdFMjZHQXk3YjVCYXlBeTZrN01jVFh2WTYzR0llSnhjSmpJemRab2V4XzJPQTZRV1YyVFBIWEUyQXJOd29BbDVka1Z0ZkZzWk9jbUtqbmMxWml2NWtkZWNrc0FhbkhkLVBhWmU1a2c4VzJqQVFQRFB2UlBWblhibGtBWTQ2WGk1bThGMUNzNzI0M0xhRS1Xb2JkTDl6WkZvMWZ6cW0tLXBpTkFWS0NpVW1ZUFlLTmpCYnpoczM3YXRDVXhBcWtkRUdWYnZSNG1iMHJKX01aaWxqQ1R4akVMZXZNZlRVY012eWpSbXd6N19lUU1JODJ2bzFXMG1lajFFaFdQYXJkY3VhUUxsT2J6ZnRqdEJ4clROaGpsTGFLVzZqVFNsRTVrSF8wMjdwU1Q1amE0RjgwdVVtb0djZDhwa3g5Y2h0eDROT0NPRDNaSWVxb3BzdDVmUEdVOGVtUHEtMWJsOTBoUmNVWkJERFJHelRUYzBQX0gybjJsWGI3TDNEakpSVm01UnBQN3U3czJuZkNKQ0JUbmJOU1hNM0ZtRzZmcU5aN0EzRkdDdkM1S3RESHBmVFRZM3ZYQkM4Y0ZzT1dPX1JfWVFISkhVRE9GUWRWVlB2OU5hSXZsQWdOSUdEbW8za2NIenlnTmp6cjNTV2lidndTbTdSVzJFTEtkamJIUnJ4Vml5czNYTlFtZnJDVDg4MDFqdDFCajJmQy1Fdi1PR3FmeVBGeERoQkVodExKdmloT1M3QU93RC03YmRMbVlVSDRickdqZVVPdHlXTUl3MGVGenl6Ni0wU0dWeFhsNm9kMnY3NnVXMFF1Q0tHQjRycVB2T0dsd25ZaTZtUDNwNGFTajAtWEhNX1pqdklabzlYNVh3aUVKcUVvbGcxRk9LTFlGNllPclJXdDlVaHRCZnc?oc=5"
       }
     }
   ],
@@ -103,30 +103,30 @@
   ],
   "topGainers": [
     {
-      "symbol": "NVDA",
-      "change": 14.55
+      "symbol": "PLTR",
+      "change": 4.86
     },
     {
-      "symbol": "ARM",
-      "change": 14.32
+      "symbol": "TSLA",
+      "change": 4.6
     },
     {
-      "symbol": "AMD",
-      "change": 12.85
+      "symbol": "SOL",
+      "change": 4.15
     }
   ],
   "topLosers": [
+    {
+      "symbol": "BZ",
+      "change": -2.07
+    },
     {
       "symbol": "DELTA",
       "change": -1.98
     },
     {
-      "symbol": "BZ",
-      "change": -1.59
-    },
-    {
       "symbol": "GC",
-      "change": -1.59
+      "change": -1.52
     }
   ],
   "dataStats": {
