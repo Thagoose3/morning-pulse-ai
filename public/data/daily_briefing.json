@@ -1,104 +1,121 @@
 {
-  "generatedAt": "วันอาทิตย์ที่ 20 ธันวาคม 2569 • 08:26 น.",
-  "generatedAtISO": "2026-12-20T01:26:20.633Z",
-  "headline": "ตลาดเช้านี้: S&P 500 ปรับขึ้น +1.46% | PLTR +4.86% | Bitcoin $46,941 (+2.7%)",
+  "generatedAt": "วันจันทร์ที่ 21 ธันวาคม 2569 • 08:33 น.",
+  "generatedAtISO": "2026-12-21T01:33:39.225Z",
+  "headline": "ตลาดเช้านี้: S&P 500 ปรับขึ้น +1.46% | PLTR +4.86% | Bitcoin $45,867 (-2.5%)",
   "readingTimeSeconds": 45,
   "sentiment": "Strong Bullish",
-  "fearGreedIndex": 69,
+  "fearGreedIndex": 67,
   "fearGreedBasis": "คำนวณจาก VIX 40% · สัดส่วนสินทรัพย์ที่ปรับขึ้น 30% · S&P 500 เทียบค่าเฉลี่ย 20 วัน 30%",
-  "marketStatusSummary": "Wall Street ปิดบวก S&P 500 +1.46% ที่ 7,301.33 จุด, Nasdaq +1.92% · ดัชนีความกลัว VIX อยู่ที่ 17.4 · SET +0.10% ที่ 1,441.21 จุด · Bitcoin 1 เดือน -20.2%",
+  "marketStatusSummary": "Wall Street ปิดบวก S&P 500 +1.46% ที่ 7,301.33 จุด, Nasdaq +1.92% · ดัชนีความกลัว VIX อยู่ที่ 17.4 · SET +0.10% ที่ 1,441.21 จุด · Bitcoin 1 เดือน -23.7%",
   "executiveSummary": [
     "หุ้นสหรัฐฯ: S&P 500 ปรับขึ้น +1.46% · ตัวนำ PLTR +4.86% · ตัวถ่วง TSM -0.56%",
-    "คริปโต: Bitcoin ปรับขึ้น +2.71% ที่ $46,941 (7 วัน +2.7%, 1 เดือน -20.2%) · ETH $1,562 +3.15%",
+    "คริปโต: Bitcoin ปรับลง -2.51% ที่ $45,867 (7 วัน +3.7%, 1 เดือน -23.7%) · ETH $1,516 -3.06%",
     "หุ้นไทย: SET ทรงตัว +0.10% ที่ 1,441.21 จุด · บวกเด่น GULF +1.71% · ลบเด่น DELTA -1.98%",
-    "ทองคำ ปรับลง -1.52% ที่ $3,678/oz · น้ำมันเบรนท์ $87.80 -2.07%"
+    "ทองคำ ขยับขึ้น +0.27% ที่ $3,688/oz · น้ำมันเบรนท์ $88.08 -2.16%"
   ],
   "detailedArticles": [
     {
       "id": "art-1",
       "title": "ตลาดหุ้นสหรัฐฯ",
       "summary": "หุ้นสหรัฐฯ: S&P 500 ปรับขึ้น +1.46% · ตัวนำ PLTR +4.86% · ตัวถ่วง TSM -0.56%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 6,882.66 จุด – สูงสุด 7,427.36 จุด · 5 วัน +3.3% · 1 เดือน +1.8%\n\nข่าวล่าสุด:\n• กรุงเทพธุรกิจ. . หุ้นไทยหมดรอบ? วอลล์สตรีทเตือน 'สหรัฐ' คุมชิป ฉุด DELTA วูบ 2 ล้านล้าน | Highlights กรุงเทพธุรกิจ INSIGHT\n.\nวอลล์สตรีทหั่นเป้าเตือนหุ้นไทย หลังสหรัฐฯ คุมเข้มส่งออกชิป AI ฉุด DELTA มูลค่าตลาดวูบ 7.3 หมื่นล้านดอลลาร์ และกด SET Index ถอยลง 13% จากจุดสูงสุด เตือนเฟดจ่อขึ้นดอกเบี้ยอาจเร่งเงินทุนไหลออก\n.\nAnnouncer | พิภู พุ่มแก้วกล้า และ ไอลดา พิศสุวรรณ\n.\n#หุ้นไทย #SETIndex #DELTA #เดลต้า #สหรัฐคุมชิป #DataCenter #วอลล์สตรีท #ท่องเที่ยวไทย #ฟันด์โฟลว์ #กรุงเทพธุรกิจINSIGHT (Facebook)\n• LEO ชวนวิ่งการกุศล “LEO Run For Child 2027” ระดมทุนซ่อมโรงเรียน ส่งต่อโอกาสให้น้อง | ข่าวหุ้นธุรกิจ (LINE TODAY)\n• บริษัทปัญญาประดิษฐ์ Anthropic มีมูลค่าตลาดทะลุ 2 ล้านล้านดอลลาร์สหรัฐเป็นครั้งแรก (Vietnam.vn)",
-      "sourceName": "Facebook",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingZBVV95cUxNTU1VUGRaRTFGdy1DdkFKaFVHcFQ1NlBLVHJyOXdKUEN5RUNZVl90akdqeWhlOUdkT21helVVT0hFQmlVTDRUVlFlTlRMUG0wYXdFZFNHSWVHbUNXdUVqOGVLaDNFbVVTYmVtam1JQkU2dGdFMjZHQXk3YjVCYXlBeTZrN01jVFh2WTYzR0llSnhjSmpJemRab2V4XzJPQTZRV1YyVFBIWEUyQXJOd29BbDVka1Z0ZkZzWk9jbUtqbmMxWml2NWtkZWNrc0FhbkhkLVBhWmU1a2c4VzJqQVFQRFB2UlBWblhibGtBWTQ2WGk1bThGMUNzNzI0M0xhRS1Xb2JkTDl6WkZvMWZ6cW0tLXBpTkFWS0NpVW1ZUFlLTmpCYnpoczM3YXRDVXhBcWtkRUdWYnZSNG1iMHJKX01aaWxqQ1R4akVMZXZNZlRVY012eWpSbXd6N19lUU1JODJ2bzFXMG1lajFFaFdQYXJkY3VhUUxsT2J6ZnRqdEJ4clROaGpsTGFLVzZqVFNsRTVrSF8wMjdwU1Q1amE0RjgwdVVtb0djZDhwa3g5Y2h0eDROT0NPRDNaSWVxb3BzdDVmUEdVOGVtUHEtMWJsOTBoUmNVWkJERFJHelRUYzBQX0gybjJsWGI3TDNEakpSVm01UnBQN3U3czJuZkNKQ0JUbmJOU1hNM0ZtRzZmcU5aN0EzRkdDdkM1S3RESHBmVFRZM3ZYQkM4Y0ZzT1dPX1JfWVFISkhVRE9GUWRWVlB2OU5hSXZsQWdOSUdEbW8za2NIenlnTmp6cjNTV2lidndTbTdSVzJFTEtkamJIUnJ4Vml5czNYTlFtZnJDVDg4MDFqdDFCajJmQy1Fdi1PR3FmeVBGeERoQkVodExKdmloT1M3QU93RC03YmRMbVlVSDRickdqZVVPdHlXTUl3MGVGenl6Ni0wU0dWeFhsNm9kMnY3NnVXMFF1Q0tHQjRycVB2T0dsd25ZaTZtUDNwNGFTajAtWEhNX1pqdklabzlYNVh3aUVKcUVvbGcxRk9LTFlGNllPclJXdDlVaHRCZnc?oc=5"
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 6,882.66 จุด – สูงสุด 7,427.36 จุด · 5 วัน +3.3% · 1 เดือน +1.8%\n\nข่าวล่าสุด:\n• ภาวะตลาดหุ้นโตเกียว: นิกเกอิเปิดบวก 573.11 จุด ตามทิศทางวอลล์สตรีท (RYT9)\n• เสียงเตือน ‘วอลล์สตรีท’!..กับหุ้นไทยปี 2570 (ข่าวหุ้นธุรกิจออนไลน์)\n• ตลาดหุ้นวอลล์สตรีทกำลังรอคอย \"ซานตาคลอส\" หลังจากผ่านปีที่ผันผวนมาอย่างหนัก (Vietnam.vn)",
+      "sourceName": "RYT9",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB3UC14dVFXWnFzNWk4Q3E3dzdrU092R01oYjJ0b0xXRGZBSUREWXFsQld4VE02clVRQXVwX242SE9FM1EyVHNCSDBB?oc=5"
     },
     {
       "id": "art-2",
       "title": "ตลาดคริปโต",
-      "summary": "คริปโต: Bitcoin ปรับขึ้น +2.71% ที่ $46,941 (7 วัน +2.7%, 1 เดือน -20.2%) · ETH $1,562 +3.15%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $40,864 – สูงสุด $61,417 · 5 วัน +2.7% · 1 เดือน -20.2%\n\nข่าวล่าสุด:\n• ราคาบิตคอยน์วันนี้ (20 ธ.ค. 69) ขยับขึ้น 2.36% อยู่ที่ 46,874 เหรียญสหรัฐ (ประชาชาติธุรกิจ)\n• วิธีซื้อ Would (WOULD) ในปี 2026: คู่มือทีละขั้นตอนสำหรับมือใหม่ (WEEX)\n• 10 ปัจจัยหนุน-ฉุดบิตคอยน์สำคัญที่สุด ก่อนเข้าสู่ปี 2027 (Bitcoin News)",
+      "summary": "คริปโต: Bitcoin ปรับลง -2.51% ที่ $45,867 (7 วัน +3.7%, 1 เดือน -23.7%) · ETH $1,516 -3.06%",
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $40,864 – สูงสุด $61,417 · 5 วัน +3.7% · 1 เดือน -23.7%\n\nข่าวล่าสุด:\n• ราคาบิตคอยน์วันนี้ (21 ธ.ค. 69) ปรับลง 0.92% อยู่ที่ 46,406 เหรียญสหรัฐ (ประชาชาติธุรกิจ)\n• Polymarket ชี้โอกาส XRP แตะ $2 ก่อนปี 2028 มีแค่ 14% (Bitcoin News)\n• ข้อมูล CMC เผย SHIB เปลี่ยนแปลง -3.92% โดยมูลค่าการซื้อขายอยู่ที่ 0.90 เท่าของค่ามัธยฐาน (CoinMarketCap)",
       "sourceName": "ประชาชาติธุรกิจ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LNEotRnFZeGw0dGtINXUzeVZsN3dzV1F4czlKZHJMaHE0S3VDMVpqUGhhNGhpTUx2OWY3YzM5NlpXVlZoanV0N3Y0aENSTWthSHo4NHRQc0hUTzA?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NS3Bfb2FlNnRmWVpUeXNZOEYtX2RtUkRRTXdqRmVUQ3hETWRrWFBNNDE4ZzlpcmwxVkEtTV9jYm5VUzE3RE56MzlkVHBFV0czUFhpakFkTWpoZlU?oc=5"
     },
     {
       "id": "art-3",
       "title": "ตลาดหุ้นไทย",
       "summary": "หุ้นไทย: SET ทรงตัว +0.10% ที่ 1,441.21 จุด · บวกเด่น GULF +1.71% · ลบเด่น DELTA -1.98%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 1,437.18 จุด – สูงสุด 1,447.05 จุด · 5 วัน +0.0% · 1 เดือน +0.0%\n\nข่าวล่าสุด:\n• หุ้นไทย ปิดบวก 1.41 จุด แรงกดดัน DELTA กังวลมาตรการจำกัดส่งออกชิปสหรัฐ | การเงินธนาคาร (LINE TODAY)\n• “กสิกรไทย” มอง SET สัปดาห์หน้า 1,415-1,475 จุด จับตา กนง.-ฟันด์โฟลว์-เงินเฟ้อสหรัฐฯ (ข่าวหุ้นธุรกิจออนไลน์)\n• หุ้นไทยภาคเช้า ปิดลบ 1.99 จุด เด้งขึ้นก่อนเผชิญแรงขายกดดัชนีย่อตัว วอลุ่มเบาบาง (LINE TODAY)",
-      "sourceName": "LINE TODAY",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kRTc3RUZWNDFQTlNrYUg3RWw2czlaZVF2elBvYXJ2VzdFd0p2M3hVa3hyWUVQMTBHUkY1TlRneU5PeEd0S09FZ21Oa2pNU2FPX3hnYWV3?oc=5"
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 1,437.18 จุด – สูงสุด 1,447.05 จุด · 5 วัน +0.0% · 1 เดือน +0.0%\n\nข่าวล่าสุด:\n• “กรุงศรี” มอง SET ไซด์เวย์อัพ รับธีม AI ฟื้น-ลุ้น กนง.คงดอกเบี้ย ชู DELTA-GPSC-CPAXT เด่น (ข่าวหุ้นธุรกิจออนไลน์)\n• เสียงเตือน ‘วอลล์สตรีท’!..กับหุ้นไทยปี 2570 | ข่าวหุ้นธุรกิจ (LINE TODAY)\n• ‘กิติพงศ์ อุรพีพัฒนพงศ์’ 3 ปี ภารกิจวางรากฐานตลาดหุ้นไทย (ข่าวหุ้นธุรกิจออนไลน์)",
+      "sourceName": "ข่าวหุ้นธุรกิจออนไลน์",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4wd1poQkRFU29UaGRXbGJTR0dnZEpsUVQ4dDd6R3k3Qko1Zk1Ndk1IMlpONGRPQ3B0TzRab1RzOXdmbEIwYXg2U2NnWQ?oc=5"
     },
     {
       "id": "art-4",
       "title": "ทองคำ & น้ำมัน",
-      "summary": "ทองคำ ปรับลง -1.52% ที่ $3,678/oz · น้ำมันเบรนท์ $87.80 -2.07%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $3,425 – สูงสุด $3,881 · 5 วัน -1.8% · 1 เดือน -0.2%\n\nข่าวล่าสุด:\n• ราคาน้ำมันวันนี้ ( 20 ธ.ค. 69) เช็กราคา 5 ปั๊ม ดีเซล-เบนซิน-แก๊สโซฮอล์ ล่าสุด | The Better (LINE TODAY)\n• ดาวโจนส์พุ่ง 600 จุด! Nasdaq บวกเกือบ 2% หุ้นเทคฯ หนุนตลาดฟื้นตัวต่อเนื่อง (LINE TODAY)\n• GCAP GOLD มองทองปี 2570 ยังไม่พ้นแรงกดดัน ลุ้นฟื้นครึ่งปีหลัง จับตาเฟด–ราคาน้ำมันกำหนดทิศทาง (นิตยสารผู้จัดการ)",
-      "sourceName": "LINE TODAY",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qYkxuQ3ZHeDFTYk5KcGxjb3ViaUtNZ3VUT1UzRkFmZ2tYOFV6UWZ0Um16Y0ZrNzR6Nkh4TzBadzR1TVE1ZlZfeEtPb1hNNzRHSXcwUlBB?oc=5"
+      "summary": "ทองคำ ขยับขึ้น +0.27% ที่ $3,688/oz · น้ำมันเบรนท์ $88.08 -2.16%",
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $3,425 – สูงสุด $3,881 · 5 วัน -0.0% · 1 เดือน +4.9%\n\nข่าวล่าสุด:\n• ราคาทองไทยจ่อทะลุ 60,000 บาท MTS Gold เปิดเป้าหมายปลายปี จับตาทองโลกฟื้น (thansettakij)\n• \"กรุงไทย\" เตือนเงินบาทเสี่ยงอ่อนค่า จับตาทดสอบ 34.50 บาท รับแรงกดดันน้ำมันพุ่ง-ดอลลาร์แข็ง (THE BETTER)\n• WTI remains below $81.00 despite shipping attacks, Jeddah drone strike, supply risks (tmgm.com)",
+      "sourceName": "thansettakij",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yQWwwQTdLMGw3TjdCbS1uaW5TcEx4V3hQaXJVOHEzWm5jaU8tREQ5WkhRMk9mX2xkWUNQbzd5VGdLby1qMDkyR0REYUE3eXNRM1ZyMnF3?oc=5"
     }
   ],
   "keyCatalysts": [
     {
       "id": "cat-1",
-      "title": "ราคาบิตคอยน์วันนี้ (20 ธ.ค. 69) ขยับขึ้น 2.36% อยู่ที่ 46,874 เหรียญสหรัฐ",
+      "title": "ราคาบิตคอยน์วันนี้ (21 ธ.ค. 69) ปรับลง 0.92% อยู่ที่ 46,406 เหรียญสหรัฐ",
       "impact": "High",
-      "sentiment": "neutral",
-      "description": "ประชาชาติธุรกิจ · ตลาดที่เกี่ยวข้องเคลื่อนไหว +2.71% ใน 24 ชม.",
+      "sentiment": "negative",
+      "description": "ประชาชาติธุรกิจ · ตลาดที่เกี่ยวข้องเคลื่อนไหว -2.51% ใน 24 ชม.",
       "category": "คริปโต",
       "fullDetail": {
-        "overview": "ราคาบิตคอยน์วันนี้ (20 ธ.ค. 69) ขยับขึ้น 2.36% อยู่ที่ 46,874 เหรียญสหรัฐ\n\nที่มา: ประชาชาติธุรกิจ · 20 ธ.ค. 2569 07:15 น.",
-        "marketImpact": "คริปโต เคลื่อนไหว +2.71% ใน 24 ชม.",
+        "overview": "ราคาบิตคอยน์วันนี้ (21 ธ.ค. 69) ปรับลง 0.92% อยู่ที่ 46,406 เหรียญสหรัฐ\n\nที่มา: ประชาชาติธุรกิจ · 21 ธ.ค. 2569 07:19 น.",
+        "marketImpact": "คริปโต เคลื่อนไหว -2.51% ใน 24 ชม.",
         "outlook": "อ่านข่าวต้นฉบับเพื่อดูรายละเอียดก่อนตัดสินใจ",
         "sourceName": "ประชาชาติธุรกิจ",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LNEotRnFZeGw0dGtINXUzeVZsN3dzV1F4czlKZHJMaHE0S3VDMVpqUGhhNGhpTUx2OWY3YzM5NlpXVlZoanV0N3Y0aENSTWthSHo4NHRQc0hUTzA?oc=5"
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NS3Bfb2FlNnRmWVpUeXNZOEYtX2RtUkRRTXdqRmVUQ3hETWRrWFBNNDE4ZzlpcmwxVkEtTV9jYm5VUzE3RE56MzlkVHBFV0czUFhpakFkTWpoZlU?oc=5"
       }
     },
     {
       "id": "cat-2",
-      "title": "ราคาน้ำมันวันนี้ ( 20 ธ.ค. 69) เช็กราคา 5 ปั๊ม ดีเซล-เบนซิน-แก๊สโซฮอล์ ล่าสุด | The Better",
-      "impact": "High",
-      "sentiment": "neutral",
-      "description": "LINE TODAY · ตลาดที่เกี่ยวข้องเคลื่อนไหว -1.52% ใน 24 ชม.",
-      "category": "ทองคำ & น้ำมัน",
+      "title": "ภาวะตลาดหุ้นโตเกียว: นิกเกอิเปิดบวก 573.11 จุด ตามทิศทางวอลล์สตรีท",
+      "impact": "Medium",
+      "sentiment": "positive",
+      "description": "RYT9 · ตลาดที่เกี่ยวข้องเคลื่อนไหว +1.46% ใน 24 ชม.",
+      "category": "หุ้นสหรัฐฯ",
       "fullDetail": {
-        "overview": "ราคาน้ำมันวันนี้ ( 20 ธ.ค. 69) เช็กราคา 5 ปั๊ม ดีเซล-เบนซิน-แก๊สโซฮอล์ ล่าสุด | The Better\n\nที่มา: LINE TODAY · 20 ธ.ค. 2569 06:51 น.",
-        "marketImpact": "ทองคำ & น้ำมัน เคลื่อนไหว -1.52% ใน 24 ชม.",
+        "overview": "ภาวะตลาดหุ้นโตเกียว: นิกเกอิเปิดบวก 573.11 จุด ตามทิศทางวอลล์สตรีท\n\nที่มา: RYT9 · 21 ธ.ค. 2569 07:52 น.",
+        "marketImpact": "หุ้นสหรัฐฯ เคลื่อนไหว +1.46% ใน 24 ชม.",
         "outlook": "อ่านข่าวต้นฉบับเพื่อดูรายละเอียดก่อนตัดสินใจ",
-        "sourceName": "LINE TODAY",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qYkxuQ3ZHeDFTYk5KcGxjb3ViaUtNZ3VUT1UzRkFmZ2tYOFV6UWZ0Um16Y0ZrNzR6Nkh4TzBadzR1TVE1ZlZfeEtPb1hNNzRHSXcwUlBB?oc=5"
+        "sourceName": "RYT9",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB3UC14dVFXWnFzNWk4Q3E3dzdrU092R01oYjJ0b0xXRGZBSUREWXFsQld4VE02clVRQXVwX242SE9FM1EyVHNCSDBB?oc=5"
       }
     },
     {
       "id": "cat-3",
-      "title": "กรุงเทพธุรกิจ. . หุ้นไทยหมดรอบ? วอลล์สตรีทเตือน 'สหรัฐ' คุมชิป ฉุด DELTA วูบ 2 ล้านล้าน | Highlights กรุงเทพธุรกิจ INSIGHT\n.\nวอลล์สตรีทหั่นเป้าเตือนหุ้นไทย หลังสหรัฐฯ คุมเข้มส่งออกชิป AI ฉุด DELTA มูลค่าตลาดวูบ 7.3 หมื่นล้านดอลลาร์ และกด SET Index ถอยลง 13% จากจุดสูงสุด เตือนเฟดจ่อขึ้นดอกเบี้ยอาจเร่งเงินทุนไหลออก\n.\nAnnouncer | พิภู พุ่มแก้วกล้า และ ไอลดา พิศสุวรรณ\n.\n#หุ้นไทย #SETIndex #DELTA #เดลต้า #สหรัฐคุมชิป #DataCenter #วอลล์สตรีท #ท่องเที่ยวไทย #ฟันด์โฟลว์ #กรุงเทพธุรกิจINSIGHT",
-      "impact": "Medium",
+      "title": "ราคาทองไทยจ่อทะลุ 60,000 บาท MTS Gold เปิดเป้าหมายปลายปี จับตาทองโลกฟื้น",
+      "impact": "Low",
       "sentiment": "positive",
-      "description": "Facebook · ตลาดที่เกี่ยวข้องเคลื่อนไหว +1.46% ใน 24 ชม.",
-      "category": "หุ้นสหรัฐฯ",
+      "description": "thansettakij · ตลาดที่เกี่ยวข้องเคลื่อนไหว +0.27% ใน 24 ชม.",
+      "category": "ทองคำ & น้ำมัน",
       "fullDetail": {
-        "overview": "กรุงเทพธุรกิจ. . หุ้นไทยหมดรอบ? วอลล์สตรีทเตือน 'สหรัฐ' คุมชิป ฉุด DELTA วูบ 2 ล้านล้าน | Highlights กรุงเทพธุรกิจ INSIGHT\n.\nวอลล์สตรีทหั่นเป้าเตือนหุ้นไทย หลังสหรัฐฯ คุมเข้มส่งออกชิป AI ฉุด DELTA มูลค่าตลาดวูบ 7.3 หมื่นล้านดอลลาร์ และกด SET Index ถอยลง 13% จากจุดสูงสุด เตือนเฟดจ่อขึ้นดอกเบี้ยอาจเร่งเงินทุนไหลออก\n.\nAnnouncer | พิภู พุ่มแก้วกล้า และ ไอลดา พิศสุวรรณ\n.\n#หุ้นไทย #SETIndex #DELTA #เดลต้า #สหรัฐคุมชิป #DataCenter #วอลล์สตรีท #ท่องเที่ยวไทย #ฟันด์โฟลว์ #กรุงเทพธุรกิจINSIGHT\n\nที่มา: Facebook · 20 ธ.ค. 2569 06:00 น.",
-        "marketImpact": "หุ้นสหรัฐฯ เคลื่อนไหว +1.46% ใน 24 ชม.",
+        "overview": "ราคาทองไทยจ่อทะลุ 60,000 บาท MTS Gold เปิดเป้าหมายปลายปี จับตาทองโลกฟื้น\n\nที่มา: thansettakij · 21 ธ.ค. 2569 08:29 น.",
+        "marketImpact": "ทองคำ & น้ำมัน เคลื่อนไหว +0.27% ใน 24 ชม.",
         "outlook": "อ่านข่าวต้นฉบับเพื่อดูรายละเอียดก่อนตัดสินใจ",
-        "sourceName": "Facebook",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMingZBVV95cUxNTU1VUGRaRTFGdy1DdkFKaFVHcFQ1NlBLVHJyOXdKUEN5RUNZVl90akdqeWhlOUdkT21helVVT0hFQmlVTDRUVlFlTlRMUG0wYXdFZFNHSWVHbUNXdUVqOGVLaDNFbVVTYmVtam1JQkU2dGdFMjZHQXk3YjVCYXlBeTZrN01jVFh2WTYzR0llSnhjSmpJemRab2V4XzJPQTZRV1YyVFBIWEUyQXJOd29BbDVka1Z0ZkZzWk9jbUtqbmMxWml2NWtkZWNrc0FhbkhkLVBhWmU1a2c4VzJqQVFQRFB2UlBWblhibGtBWTQ2WGk1bThGMUNzNzI0M0xhRS1Xb2JkTDl6WkZvMWZ6cW0tLXBpTkFWS0NpVW1ZUFlLTmpCYnpoczM3YXRDVXhBcWtkRUdWYnZSNG1iMHJKX01aaWxqQ1R4akVMZXZNZlRVY012eWpSbXd6N19lUU1JODJ2bzFXMG1lajFFaFdQYXJkY3VhUUxsT2J6ZnRqdEJ4clROaGpsTGFLVzZqVFNsRTVrSF8wMjdwU1Q1amE0RjgwdVVtb0djZDhwa3g5Y2h0eDROT0NPRDNaSWVxb3BzdDVmUEdVOGVtUHEtMWJsOTBoUmNVWkJERFJHelRUYzBQX0gybjJsWGI3TDNEakpSVm01UnBQN3U3czJuZkNKQ0JUbmJOU1hNM0ZtRzZmcU5aN0EzRkdDdkM1S3RESHBmVFRZM3ZYQkM4Y0ZzT1dPX1JfWVFISkhVRE9GUWRWVlB2OU5hSXZsQWdOSUdEbW8za2NIenlnTmp6cjNTV2lidndTbTdSVzJFTEtkamJIUnJ4Vml5czNYTlFtZnJDVDg4MDFqdDFCajJmQy1Fdi1PR3FmeVBGeERoQkVodExKdmloT1M3QU93RC03YmRMbVlVSDRickdqZVVPdHlXTUl3MGVGenl6Ni0wU0dWeFhsNm9kMnY3NnVXMFF1Q0tHQjRycVB2T0dsd25ZaTZtUDNwNGFTajAtWEhNX1pqdklabzlYNVh3aUVKcUVvbGcxRk9LTFlGNllPclJXdDlVaHRCZnc?oc=5"
+        "sourceName": "thansettakij",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yQWwwQTdLMGw3TjdCbS1uaW5TcEx4V3hQaXJVOHEzWm5jaU8tREQ5WkhRMk9mX2xkWUNQbzd5VGdLby1qMDkyR0REYUE3eXNRM1ZyMnF3?oc=5"
       }
     }
   ],
   "watchItemsToday": [
     {
-      "time": "ทั้งวัน",
-      "event": "ตลาดหุ้นไทยและสหรัฐฯ ปิดทำการวันหยุดสุดสัปดาห์ (คริปโตยังเปิด 24 ชม.)",
+      "time": "10:00 น.",
+      "event": "ตลาดหุ้นไทย (SET) เปิดภาคเช้า",
+      "impact": "Medium",
+      "forecast": "SET ปิดล่าสุด 1,441.21 จุด (+0.10%)"
+    },
+    {
+      "time": "16:30 น.",
+      "event": "ตลาดหุ้นไทยปิดภาคบ่าย",
       "impact": "Low"
+    },
+    {
+      "time": "21:30 น.",
+      "event": "ตลาดหุ้นสหรัฐฯ เปิด",
+      "impact": "High",
+      "forecast": "S&P 500 ล่าสุด 7,301.33 (+1.46%) · VIX 17.4"
+    },
+    {
+      "time": "04:00 น.",
+      "event": "ตลาดหุ้นสหรัฐฯ ปิด (เช้าวันถัดไปตามเวลาไทย)",
+      "impact": "Medium"
     }
   ],
   "topGainers": [
@@ -111,22 +128,22 @@
       "change": 4.6
     },
     {
-      "symbol": "SOL",
-      "change": 4.15
+      "symbol": "MSFT",
+      "change": 2.95
     }
   ],
   "topLosers": [
     {
-      "symbol": "BZ",
-      "change": -2.07
+      "symbol": "ETH",
+      "change": -3.06
     },
     {
-      "symbol": "DELTA",
-      "change": -1.98
+      "symbol": "SOL",
+      "change": -2.54
     },
     {
-      "symbol": "GC",
-      "change": -1.52
+      "symbol": "BTC",
+      "change": -2.51
     }
   ],
   "dataStats": {
