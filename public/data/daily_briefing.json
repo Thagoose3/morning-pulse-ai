@@ -1,96 +1,96 @@
 {
-  "generatedAt": "วันอังคารที่ 22 ธันวาคม 2569 • 04:04 น.",
-  "generatedAtISO": "2026-12-21T21:04:41.479Z",
-  "headline": "ตลาดเช้านี้: S&P 500 ขยับขึ้น +0.66% | COIN +3.37% | Bitcoin $44,781 (-3.5%)",
+  "generatedAt": "วันอังคารที่ 22 ธันวาคม 2569 • 10:30 น.",
+  "generatedAtISO": "2026-12-22T03:30:38.125Z",
+  "headline": "ตลาดเช้านี้: S&P 500 ขยับขึ้น +0.66% | COIN +3.37% | Bitcoin $45,648 (-1.6%)",
   "readingTimeSeconds": 45,
   "sentiment": "Bullish",
-  "fearGreedIndex": 71,
+  "fearGreedIndex": 69,
   "fearGreedBasis": "คำนวณจาก VIX 40% · สัดส่วนสินทรัพย์ที่ปรับขึ้น 30% · S&P 500 เทียบค่าเฉลี่ย 20 วัน 30%",
-  "marketStatusSummary": "Wall Street ปิดบวก S&P 500 +0.66% ที่ 7,349.16 จุด, Nasdaq +0.52% · ดัชนีความกลัว VIX อยู่ที่ 17.0 · SET +0.73% ที่ 1,451.74 จุด · Bitcoin 1 เดือน -25.5%",
+  "marketStatusSummary": "Wall Street ปิดบวก S&P 500 +0.66% ที่ 7,349.16 จุด, Nasdaq +0.52% · ดัชนีความกลัว VIX อยู่ที่ 17.0 · SET +0.26% ที่ 1,455.50 จุด · Bitcoin 1 เดือน -25.4%",
   "executiveSummary": [
     "หุ้นสหรัฐฯ: S&P 500 ขยับขึ้น +0.66% · ตัวนำ COIN +3.37% · ตัวถ่วง AMD -1.54%",
-    "คริปโต: Bitcoin ร่วงหนัก -3.50% ที่ $44,781 (7 วัน +1.8%, 1 เดือน -25.5%) · ETH $1,475 -4.20%",
-    "หุ้นไทย: SET ขยับขึ้น +0.73% ที่ 1,451.74 จุด · บวกเด่น DELTA +1.98% · ลบเด่น AOT -1.40%",
-    "ทองคำ ปรับลง -1.20% ที่ $3,634/oz · น้ำมันเบรนท์ $88.63 -1.54%"
+    "คริปโต: Bitcoin ปรับลง -1.64% ที่ $45,648 (7 วัน +3.8%, 1 เดือน -25.4%) · ETH $1,506 -2.19%",
+    "หุ้นไทย: SET ขยับขึ้น +0.26% ที่ 1,455.50 จุด · บวกเด่น GULF +0.84% · ลบเด่น DELTA -0.83%",
+    "ทองคำ ทรงตัว +0.07% ที่ $3,639/oz · น้ำมันเบรนท์ $88.40 -2.44%"
   ],
   "detailedArticles": [
     {
       "id": "art-1",
       "title": "ตลาดหุ้นสหรัฐฯ",
       "summary": "หุ้นสหรัฐฯ: S&P 500 ขยับขึ้น +0.66% · ตัวนำ COIN +3.37% · ตัวถ่วง AMD -1.54%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 6,885.91 จุด – สูงสุด 7,427.36 จุด · 5 วัน +5.2% · 1 เดือน +1.6%\n\nข่าวล่าสุด:\n• ดาวโจนส์ฟิวเจอร์/Nasdaq/S&P 500 พร้อมใจบวก ส่งสัญญาณวอลล์สตรีทเดินหน้า ต่อเนื่องสัปดาห์ที่แล้ว (RYT9)\n• ตลาดหุ้นเอเชียปิดเช้าบวก ขานรับวอลล์สตรีทพุ่งแรง จับตาดัชนี PCE ประเมินดบ.เฟด (RYT9)\n• ONDO ร่วงหนักเซ่นพิษศึกชิงอำนาจ! แม่ผู้ก่อตั้ง Ondo Finance ชนะคดีตั้งบอร์ด (TrueID)",
-      "sourceName": "RYT9",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ibC1mU1pkZ2taRnM0WkJHcUZiOG15NDZBQnV5Z1hIVURRdDdNSW1WSWlHODZtcnVJdUJzQnRqQldmTjBtNVp5ZGhn?oc=5"
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 6,885.91 จุด – สูงสุด 7,427.36 จุด · 5 วัน +5.2% · 1 เดือน +1.6%\n\nข่าวล่าสุด:\n• วอลล์สตรีทปรับตัวขึ้น จับตาระดับสำคัญของ IHSG ก่อนวันหยุดคริสต์มาส (IDNFinancials)\n• 🔼 วอลล์สตรีทเปิดสัปดาห์ในแดนบวก สัญญาณฟื้นตัวของหุ้นเทคโนโลยีเริ่มชัดเจนแล้วหรือยัง? (XTB.com)\n• ดาวโจนส์ พุ่งกว่า 225 จุด หุ้นเทคหนุนวอลล์สตรีทบวกต่อเนื่อง จับตาเงินเฟ้อสหรัฐฯ ด้านทองคำร่วงแตะระดับต่ำสุดรอบเกือบ 3 สัปดาห์ | การเงินธนาคาร (LINE TODAY)",
+      "sourceName": "IDNFinancials",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAZBVV95cUxOMlZNRlUzTmNmUVlneFNOMXkzZ0EzSi0zV2JkMWZHc3dYWlFUeTVQcmtCNktxR2lhTEFhVjNSa3VhSEduOXczTGJzd2Ztek4yVVJpLVBQemxEQkdTc293eHNKYkExajZPaEtpTzdOWXlVSTVvc05jLVdQX0FjalI3Vjd0OVpHc0Z0UUxKdFdOcEZNXzlxOU5YMmhZUVhwbjNFYWdaenozZFRIS0MtcGRtd1ZuUUJSZkJfeG1maVlyVFdaR3BHckVOSjBPbW4yMkg3OUdJbmd1UnViSWl1SDFPZ3V4elJhYXB0bHBWSUEyb0tFb1Qyc3N4V2diWUZWbU1tREdlR0xQd0JpODdlSmw1UUFCdVAyTXlSM1lDQ3d0UFBmT20xQklPa2FvTENFZ1lOeGM3Tmx6UXJRNU9vQlRuX1ptdEc3S0w2UjRscDZHdzI2a3dxakdBRkYtTG9hejItRFBGUG14SEc4YVBQd0hlSnBIdndoaGdxeDVQa0FyUGItQ19QWDI2UXNhUVp3LWZOUF9HQnc5X0ZoUlpHMmRRRklTTnpiR1FwdndlOHBaTjVLNW1yS0ZXZ2lmUHZjUmlfUnR1YUc5UVFQbUNLdmpjY01keFo5LTRsOWVvTDRyMlAzbFUtTG9SdjEtWklsWFdYMkxlSlBZOE1WSDhMR3U5N19XU1hMZjRabDZFU1BuU2oybVpCNnlRRm82UnNxaHEzaUZ3M2ctYWFTU1F1dTk5eDF6WVFmU2cycWxpUzZDR2N4cFdCWDlZWWE1RGwwcEtsak9KU29rbTU4Q1htLVRBOUhPWFViOU9YUWFuUU81OUl4bUhiVU9IcmE2YzNwOUpicHNIRkVJQUp5VVZpVHNHckpQZVMtSUhxeVZhb1I1N2V4U2kyVGVfS2pMYloxVUlvTE5Od2pfaDA4SnhhUHczWUdJbmR4QnZJWWZmejJnRVV2bnJmT0lDTHBGS1lFdVJOTm11UGoyaGdGWTJGQ1NKaUdDUkluOHRCcnExWWNlNHduR0FraHhjMVlfYXRIUTNabkY4bzFmaEphczZyWU5ZN1l1ME8?oc=5"
     },
     {
       "id": "art-2",
       "title": "ตลาดคริปโต",
-      "summary": "คริปโต: Bitcoin ร่วงหนัก -3.50% ที่ $44,781 (7 วัน +1.8%, 1 เดือน -25.5%) · ETH $1,475 -4.20%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $40,864 – สูงสุด $60,655 · 5 วัน +1.8% · 1 เดือน -25.5%\n\nข่าวล่าสุด:\n• ชอร์ต ETF บิตคอยน์ BlackRock พุ่งสูงสุดเป็นประวัติการณ์ นักลงทุนขาลงแห่เข้า (Bitcoin News)\n• อดัม แบ็คคาด ซาโตชิอาจโอนบิตคอยน์ 1.1 ล้านเหรียญ เสี่ยงควอนตัม (Bitcoin News)\n• ราคา ONDO ร่วงหนัก ระหว่างศึกชิงมรดก 1.1 พันล้านดอลลาร์ของผู้ก่อตั้งที่เสียชีวิต (Bitcoin News)",
-      "sourceName": "Bitcoin News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWThXcDJ1NFlIdk50Wk5XQmg2YnZUMWlXdks2N1hhUjhpZkFwa3NveTMyaHNtRFlSQlE4WUROamNpQzVuTTJWOTBNWGZxeFAxaUtISXJDUmJiWnh5MVZuUU1VSktfbExDNEdha3VkbmNvQXhFTFBVZ2V3TU55Vnc1MHZnVExadkE2S2xPbmZ5VmdaRFFTbUJWaTMwQWtBWk9oSzhNM2FEMDJGdEU2NHZub2RVYVR3UVBEQUp3Ty1pWnItQQ?oc=5"
+      "summary": "คริปโต: Bitcoin ปรับลง -1.64% ที่ $45,648 (7 วัน +3.8%, 1 เดือน -25.4%) · ETH $1,506 -2.19%",
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $40,864 – สูงสุด $60,655 · 5 วัน +3.8% · 1 เดือน -25.4%\n\nข่าวล่าสุด:\n• ตลาดเริ่มจับตา โอกาส Satoshi ขยับ Bitcoin พุ่งแตะ 29.9% ก่อนปี 2028 (Siam Blockchain)\n• วิกฤตข้อมูลรั่วไหลลามวงการ Bitcoin! \nต่อจาก Trezor ล่าสุด Casa โดนเจาะระบบ\n\n#Bitcoin #BTC #บิทคอยน์ #Casa #Trezor #คริปโต #สินทรัพย์ดิจิทัล #คริปโทเคอร์เรนซี (Facebook)\n• 【สรุปข่าวการเงิน TMGM】ETF บิตคอยน์เผชิญเงินทุนไหลออก 7.4 พันล้านดอลลาร์ ขณะที่บิตคอยน์มีแนวโน้มปรับตัวลงรายปีติดต่อกันเป็นครั้งแรกนับตั้งแต่มีการบันทึกข้อมูล (tmgm.com)",
+      "sourceName": "Siam Blockchain",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYmNsMXl0djJzbmFlckJ0b3FnWFI4V09VNF84SnFJeHBpc0FqMGdiWWxvN0huUjFnaDNrcTIxRDNwRUpWTG9oVWRZdUVFWlpRWGs5eWVXeFpmYnJYNm5XYVUtV0hHZFRHcFlkYmFBOVZrNXNXZm8zOEpDdW1FejRXZUVPQkNRVVJVSTRfQ2FaeE9BM2M?oc=5"
     },
     {
       "id": "art-3",
       "title": "ตลาดหุ้นไทย",
-      "summary": "หุ้นไทย: SET ขยับขึ้น +0.73% ที่ 1,451.74 จุด · บวกเด่น DELTA +1.98% · ลบเด่น AOT -1.40%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 1,439.11 จุด – สูงสุด 1,452.55 จุด · 5 วัน +0.0% · 1 เดือน +0.0%\n\nข่าวล่าสุด:\n• “กองทุน-พร็อพ-ต่างชาติ” เคาะซื้อหุ้นไทยเฉียด 2 พันล้าน ดัน SET ปิดบวก 10 จุด (LINE TODAY)\n• หุ้นไทยยืนเหนือ 1450\nDELTA-หุ้นแบงก์ดันตลาด #delta #หุ้นไทยวันนี้ #หุ้นอิเล็กทรอนิกส์ #หุ้นแบงก์ #ทันหุ้น (Facebook)\n• SET ปิดเช้าบวก 8 จุด รับแรงซื้อหุ้นอิเล็กฯ-เม็ดเงินกองทุนลดหย่อนภาษีไหลเข้าบิ๊กแคป (LINE TODAY)",
+      "summary": "หุ้นไทย: SET ขยับขึ้น +0.26% ที่ 1,455.50 จุด · บวกเด่น GULF +0.84% · ลบเด่น DELTA -0.83%",
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 1,449.81 จุด – สูงสุด 1,458.46 จุด · 5 วัน +0.0% · 1 เดือน +0.0%\n\nข่าวล่าสุด:\n• ลุ้น Santa Rally หนุนหุ้นไทยส่งท้ายปี สถิติ 10 ปี SET มีโอกาสบวก 80% ผลตอบแทนเฉลี่ย 1.99% | การเงินธนาคาร (LINE TODAY)\n• หุ้นไทยเปิดลบ 1.51 จุด คาด SETตลาดยังรอปัจจัยใหม่ๆ เข้ามาหนุนในช่วงปลายปี (เดลินิวส์)\n• บล.กสิกรไทย มองหุ้นไทยได้แรงหนุนจากเทคโลก กรอบ SET 1,440-1,465 จุด (Head Topics)",
       "sourceName": "LINE TODAY",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rcTZ3UWNnaTZmN0xlbm13dVFEQXNHVHg2ZHVVQXVpNTNxZjJzc3h1MjBzTFZrZ2dMSkdRWi0zY1ZoR2lTRDNweXc1LUtpbDY4SVNYTE1FNHhTdkJFOXNDQmlSRVp4M0xLdzJkQnk1VkxpaVJfOG44?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTYzhrc0FyNjZGMFVfYVA5T3ZzQnk0V25FY1ZqVHY2aFZYWW1hUHFJS1FlWlpNVFVDVHB3eFpvMTlBTW9Wamt3ZEpac1Q4LVB3RVAwZmhR?oc=5"
     },
     {
       "id": "art-4",
       "title": "ทองคำ & น้ำมัน",
-      "summary": "ทองคำ ปรับลง -1.20% ที่ $3,634/oz · น้ำมันเบรนท์ $88.63 -1.54%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $3,425 – สูงสุด $3,881 · 5 วัน -1.5% · 1 เดือน -0.5%\n\nข่าวล่าสุด:\n• Crude Oil holds its gains as the SPR falls to another record low (tmgm.com)\n• ราคาทองวันนี้ 21 ธ.ค. ปิดร่วง 350 บาท รูปพรรณขายออก 59,900 YLG เตือนจับตาแนวรับ 3,613 ดอลลาร์ ดูสงครามอิหร่าน-ทิศทาง Fed (LINE TODAY)\n• WTI Oil holds gains above $80 as Hormuz attacks revive supply fears (tmgm.com)",
-      "sourceName": "tmgm.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZHdKSERCZzdaazd0dDBWSXNhM1VSQjY3YTBVN1BZZ3poaG9TdDlYQTM4OUMzNnc3VUlEYVRfT3F0Qk5HX2hpQ3ZEbkdFUHpQVmowbk1TNXhSVEYzZl9rV0hzcHNEQlhNZjlTVldVT2hCdHIxSC0wMmRNN05IOUdSb21xRFB1MGJaeUp3SGY3XzNTM3h6VjZyVWJ6Vlhwa1RocW42NzRhWVRvRU9FRW5OUXJla1VRTUp3ci1nOEs4TktCdWVZNGNCSWtB?oc=5"
+      "summary": "ทองคำ ทรงตัว +0.07% ที่ $3,639/oz · น้ำมันเบรนท์ $88.40 -2.44%",
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $3,425 – สูงสุด $3,881 · 5 วัน -2.7% · 1 เดือน -0.3%\n\nข่าวล่าสุด:\n• ราคาน้ำมันดิบขยับขึ้น ตะวันออกกลางระอุ จับตาปี 2570 น้ำมันล้นตลาด (www.businesstoday.co)\n• เปิดตลาด ร่วง 600 บาท อัปเดตราคาทองเช้าวันนี้ | สวพ.FM91 (LINE TODAY)\n• ราคาน้ำมันวันนี้ 22 ธ.ค. 69 ดีเซล เบนซิน แก๊สโซฮอล์ คงราคาเดิม (Thaiger)",
+      "sourceName": "www.businesstoday.co",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CS2EtN1B6VUQ4QkotVEZBNmdvcnZhZXRPVEUtMUJ5dnE0T29PWWZrVTNhQ1pDV2JRaENiRFdKQVRtNktGSVBjbTB1bUVrdmpoUEdtNFZzSVRuTEpnMVlVUW5BOGYtdw?oc=5"
     }
   ],
   "keyCatalysts": [
     {
       "id": "cat-1",
-      "title": "ชอร์ต ETF บิตคอยน์ BlackRock พุ่งสูงสุดเป็นประวัติการณ์ นักลงทุนขาลงแห่เข้า",
+      "title": "ตลาดเริ่มจับตา โอกาส Satoshi ขยับ Bitcoin พุ่งแตะ 29.9% ก่อนปี 2028",
       "impact": "High",
       "sentiment": "positive",
-      "description": "Bitcoin News · ตลาดที่เกี่ยวข้องเคลื่อนไหว -3.50% ใน 24 ชม.",
+      "description": "Siam Blockchain · ตลาดที่เกี่ยวข้องเคลื่อนไหว -1.64% ใน 24 ชม.",
       "category": "คริปโต",
       "fullDetail": {
-        "overview": "ชอร์ต ETF บิตคอยน์ BlackRock พุ่งสูงสุดเป็นประวัติการณ์ นักลงทุนขาลงแห่เข้า\n\nที่มา: Bitcoin News · 22 ธ.ค. 2569 03:25 น.",
-        "marketImpact": "คริปโต เคลื่อนไหว -3.50% ใน 24 ชม.",
+        "overview": "ตลาดเริ่มจับตา โอกาส Satoshi ขยับ Bitcoin พุ่งแตะ 29.9% ก่อนปี 2028\n\nที่มา: Siam Blockchain · 22 ธ.ค. 2569 10:26 น.",
+        "marketImpact": "คริปโต เคลื่อนไหว -1.64% ใน 24 ชม.",
         "outlook": "อ่านข่าวต้นฉบับเพื่อดูรายละเอียดก่อนตัดสินใจ",
-        "sourceName": "Bitcoin News",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWThXcDJ1NFlIdk50Wk5XQmg2YnZUMWlXdks2N1hhUjhpZkFwa3NveTMyaHNtRFlSQlE4WUROamNpQzVuTTJWOTBNWGZxeFAxaUtISXJDUmJiWnh5MVZuUU1VSktfbExDNEdha3VkbmNvQXhFTFBVZ2V3TU55Vnc1MHZnVExadkE2S2xPbmZ5VmdaRFFTbUJWaTMwQWtBWk9oSzhNM2FEMDJGdEU2NHZub2RVYVR3UVBEQUp3Ty1pWnItQQ?oc=5"
+        "sourceName": "Siam Blockchain",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYmNsMXl0djJzbmFlckJ0b3FnWFI4V09VNF84SnFJeHBpc0FqMGdiWWxvN0huUjFnaDNrcTIxRDNwRUpWTG9oVWRZdUVFWlpRWGs5eWVXeFpmYnJYNm5XYVUtV0hHZFRHcFlkYmFBOVZrNXNXZm8zOEpDdW1FejRXZUVPQkNRVVJVSTRfQ2FaeE9BM2M?oc=5"
       }
     },
     {
       "id": "cat-2",
-      "title": "Crude Oil holds its gains as the SPR falls to another record low",
+      "title": "วอลล์สตรีทปรับตัวขึ้น จับตาระดับสำคัญของ IHSG ก่อนวันหยุดคริสต์มาส",
       "impact": "Medium",
-      "sentiment": "neutral",
-      "description": "tmgm.com · ตลาดที่เกี่ยวข้องเคลื่อนไหว -1.20% ใน 24 ชม.",
-      "category": "ทองคำ & น้ำมัน",
+      "sentiment": "positive",
+      "description": "IDNFinancials · ตลาดที่เกี่ยวข้องเคลื่อนไหว +0.66% ใน 24 ชม.",
+      "category": "หุ้นสหรัฐฯ",
       "fullDetail": {
-        "overview": "Crude Oil holds its gains as the SPR falls to another record low\n\nที่มา: tmgm.com · 21 ธ.ค. 2569 23:59 น.",
-        "marketImpact": "ทองคำ & น้ำมัน เคลื่อนไหว -1.20% ใน 24 ชม.",
+        "overview": "วอลล์สตรีทปรับตัวขึ้น จับตาระดับสำคัญของ IHSG ก่อนวันหยุดคริสต์มาส\n\nที่มา: IDNFinancials · 22 ธ.ค. 2569 08:31 น.",
+        "marketImpact": "หุ้นสหรัฐฯ เคลื่อนไหว +0.66% ใน 24 ชม.",
         "outlook": "อ่านข่าวต้นฉบับเพื่อดูรายละเอียดก่อนตัดสินใจ",
-        "sourceName": "tmgm.com",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZHdKSERCZzdaazd0dDBWSXNhM1VSQjY3YTBVN1BZZ3poaG9TdDlYQTM4OUMzNnc3VUlEYVRfT3F0Qk5HX2hpQ3ZEbkdFUHpQVmowbk1TNXhSVEYzZl9rV0hzcHNEQlhNZjlTVldVT2hCdHIxSC0wMmRNN05IOUdSb21xRFB1MGJaeUp3SGY3XzNTM3h6VjZyVWJ6Vlhwa1RocW42NzRhWVRvRU9FRW5OUXJla1VRTUp3ci1nOEs4TktCdWVZNGNCSWtB?oc=5"
+        "sourceName": "IDNFinancials",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMipAZBVV95cUxOMlZNRlUzTmNmUVlneFNOMXkzZ0EzSi0zV2JkMWZHc3dYWlFUeTVQcmtCNktxR2lhTEFhVjNSa3VhSEduOXczTGJzd2Ztek4yVVJpLVBQemxEQkdTc293eHNKYkExajZPaEtpTzdOWXlVSTVvc05jLVdQX0FjalI3Vjd0OVpHc0Z0UUxKdFdOcEZNXzlxOU5YMmhZUVhwbjNFYWdaenozZFRIS0MtcGRtd1ZuUUJSZkJfeG1maVlyVFdaR3BHckVOSjBPbW4yMkg3OUdJbmd1UnViSWl1SDFPZ3V4elJhYXB0bHBWSUEyb0tFb1Qyc3N4V2diWUZWbU1tREdlR0xQd0JpODdlSmw1UUFCdVAyTXlSM1lDQ3d0UFBmT20xQklPa2FvTENFZ1lOeGM3Tmx6UXJRNU9vQlRuX1ptdEc3S0w2UjRscDZHdzI2a3dxakdBRkYtTG9hejItRFBGUG14SEc4YVBQd0hlSnBIdndoaGdxeDVQa0FyUGItQ19QWDI2UXNhUVp3LWZOUF9HQnc5X0ZoUlpHMmRRRklTTnpiR1FwdndlOHBaTjVLNW1yS0ZXZ2lmUHZjUmlfUnR1YUc5UVFQbUNLdmpjY01keFo5LTRsOWVvTDRyMlAzbFUtTG9SdjEtWklsWFdYMkxlSlBZOE1WSDhMR3U5N19XU1hMZjRabDZFU1BuU2oybVpCNnlRRm82UnNxaHEzaUZ3M2ctYWFTU1F1dTk5eDF6WVFmU2cycWxpUzZDR2N4cFdCWDlZWWE1RGwwcEtsak9KU29rbTU4Q1htLVRBOUhPWFViOU9YUWFuUU81OUl4bUhiVU9IcmE2YzNwOUpicHNIRkVJQUp5VVZpVHNHckpQZVMtSUhxeVZhb1I1N2V4U2kyVGVfS2pMYloxVUlvTE5Od2pfaDA4SnhhUHczWUdJbmR4QnZJWWZmejJnRVV2bnJmT0lDTHBGS1lFdVJOTm11UGoyaGdGWTJGQ1NKaUdDUkluOHRCcnExWWNlNHduR0FraHhjMVlfYXRIUTNabkY4bzFmaEphczZyWU5ZN1l1ME8?oc=5"
       }
     },
     {
       "id": "cat-3",
-      "title": "“กองทุน-พร็อพ-ต่างชาติ” เคาะซื้อหุ้นไทยเฉียด 2 พันล้าน ดัน SET ปิดบวก 10 จุด",
-      "impact": "Medium",
+      "title": "ลุ้น Santa Rally หนุนหุ้นไทยส่งท้ายปี สถิติ 10 ปี SET มีโอกาสบวก 80% ผลตอบแทนเฉลี่ย 1.99% | การเงินธนาคาร",
+      "impact": "Low",
       "sentiment": "positive",
-      "description": "LINE TODAY · ตลาดที่เกี่ยวข้องเคลื่อนไหว +0.73% ใน 24 ชม.",
+      "description": "LINE TODAY · ตลาดที่เกี่ยวข้องเคลื่อนไหว +0.26% ใน 24 ชม.",
       "category": "หุ้นไทย",
       "fullDetail": {
-        "overview": "“กองทุน-พร็อพ-ต่างชาติ” เคาะซื้อหุ้นไทยเฉียด 2 พันล้าน ดัน SET ปิดบวก 10 จุด\n\nที่มา: LINE TODAY · 21 ธ.ค. 2569 19:05 น.",
-        "marketImpact": "หุ้นไทย เคลื่อนไหว +0.73% ใน 24 ชม.",
+        "overview": "ลุ้น Santa Rally หนุนหุ้นไทยส่งท้ายปี สถิติ 10 ปี SET มีโอกาสบวก 80% ผลตอบแทนเฉลี่ย 1.99% | การเงินธนาคาร\n\nที่มา: LINE TODAY · 22 ธ.ค. 2569 10:26 น.",
+        "marketImpact": "หุ้นไทย เคลื่อนไหว +0.26% ใน 24 ชม.",
         "outlook": "อ่านข่าวต้นฉบับเพื่อดูรายละเอียดก่อนตัดสินใจ",
         "sourceName": "LINE TODAY",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rcTZ3UWNnaTZmN0xlbm13dVFEQXNHVHg2ZHVVQXVpNTNxZjJzc3h1MjBzTFZrZ2dMSkdRWi0zY1ZoR2lTRDNweXc1LUtpbDY4SVNYTE1FNHhTdkJFOXNDQmlSRVp4M0xLdzJkQnk1VkxpaVJfOG44?oc=5"
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTYzhrc0FyNjZGMFVfYVA5T3ZzQnk0V25FY1ZqVHY2aFZYWW1hUHFJS1FlWlpNVFVDVHB3eFpvMTlBTW9Wamt3ZEpac1Q4LVB3RVAwZmhR?oc=5"
       }
     }
   ],
@@ -99,7 +99,7 @@
       "time": "10:00 น.",
       "event": "ตลาดหุ้นไทย (SET) เปิดภาคเช้า",
       "impact": "Medium",
-      "forecast": "SET ปิดล่าสุด 1,451.74 จุด (+0.73%)"
+      "forecast": "SET ปิดล่าสุด 1,455.50 จุด (+0.26%)"
     },
     {
       "time": "16:30 น.",
@@ -134,16 +134,16 @@
   ],
   "topLosers": [
     {
-      "symbol": "ETH",
-      "change": -4.2
+      "symbol": "BZ",
+      "change": -2.44
     },
     {
       "symbol": "SOL",
-      "change": -3.82
+      "change": -2.41
     },
     {
-      "symbol": "BTC",
-      "change": -3.5
+      "symbol": "ETH",
+      "change": -2.19
     }
   ],
   "dataStats": {
