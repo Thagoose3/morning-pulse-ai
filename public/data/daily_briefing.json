@@ -1,96 +1,96 @@
 {
-  "generatedAt": "วันพฤหัสบดีที่ 24 ธันวาคม 2569 • 01:59 น.",
-  "generatedAtISO": "2026-12-23T18:59:57.695Z",
-  "headline": "ตลาดเช้านี้: S&P 500 ขยับขึ้น +0.18% | ARM -6.21% | Bitcoin $46,866 (-2.3%)",
+  "generatedAt": "วันพฤหัสบดีที่ 24 ธันวาคม 2569 • 09:55 น.",
+  "generatedAtISO": "2026-12-24T02:55:45.205Z",
+  "headline": "ตลาดเช้านี้: S&P 500 ขยับขึ้น +0.82% | ARM -4.87% | Bitcoin $47,107 (-1.8%)",
   "readingTimeSeconds": 45,
   "sentiment": "Bullish",
-  "fearGreedIndex": 70,
+  "fearGreedIndex": 71,
   "fearGreedBasis": "คำนวณจาก VIX 40% · สัดส่วนสินทรัพย์ที่ปรับขึ้น 30% · S&P 500 เทียบค่าเฉลี่ย 20 วัน 30%",
-  "marketStatusSummary": "Wall Street ปิดทรงตัว S&P 500 +0.18% ที่ 7,362.50 จุด, Nasdaq -0.26% · ดัชนีความกลัว VIX อยู่ที่ 15.9 · SET -0.08% ที่ 1,453.43 จุด · Bitcoin 1 เดือน -23.4%",
+  "marketStatusSummary": "Wall Street ปิดบวก S&P 500 +0.82% ที่ 7,378.44 จุด, Nasdaq +1.14% · ดัชนีความกลัว VIX อยู่ที่ 15.7 · SET -0.08% ที่ 1,453.43 จุด · Bitcoin 1 เดือน -21.2%",
   "executiveSummary": [
-    "หุ้นสหรัฐฯ: S&P 500 ขยับขึ้น +0.18% · ตัวนำ NFLX +2.34% · ตัวถ่วง ARM -6.21%",
-    "คริปโต: Bitcoin ปรับลง -2.33% ที่ $46,866 (7 วัน +2.5%, 1 เดือน -23.4%) · ETH $1,510 -2.26%",
-    "หุ้นไทย: SET ทรงตัว -0.08% ที่ 1,453.43 จุด · บวกเด่น BBL +4.48% · ลบเด่น DELTA -1.11%",
-    "ทองคำ ขยับขึ้น +0.40% ที่ $3,622/oz · น้ำมันเบรนท์ $88.35 -5.91%"
+    "หุ้นสหรัฐฯ: S&P 500 ขยับขึ้น +0.82% · ตัวนำ NVDA +4.36% · ตัวถ่วง ARM -4.87%",
+    "คริปโต: Bitcoin ปรับลง -1.83% ที่ $47,107 (7 วัน +3.1%, 1 เดือน -21.2%) · ETH $1,532 -0.86%",
+    "หุ้นไทย: SET ทรงตัว -0.08% ที่ 1,453.43 จุด · บวกเด่น BBL +1.63% · ลบเด่น CPALL -0.49%",
+    "ทองคำ ขยับขึ้น +0.61% ที่ $3,641/oz · น้ำมันเบรนท์ $88.18 -2.72%"
   ],
   "detailedArticles": [
     {
       "id": "art-1",
       "title": "ตลาดหุ้นสหรัฐฯ",
-      "summary": "หุ้นสหรัฐฯ: S&P 500 ขยับขึ้น +0.18% · ตัวนำ NFLX +2.34% · ตัวถ่วง ARM -6.21%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 6,885.91 จุด – สูงสุด 7,427.36 จุด · 5 วัน +6.8% · 1 เดือน +1.7%\n\nข่าวล่าสุด:\n• ดาวโจนส์ฟิวเจอร์พุ่งกว่า 100 จุด ก่อนสหรัฐเผยดัชนี PCE คืนนี้ (สำนักข่าวอินโฟเควสท์)\n• ‘กฎหมายคุมส่งออกชิปสหรัฐ’ สะเทือนห่วงโซ่อุปทานโลก หุ้นเซมิคอนดักเตอร์ร่วงทุกตลาด (The Bangkok Insight)\n• ปฏิทินเศรษฐกิจ: จับตาเงินเฟ้อ PCE และ GDP สหรัฐฯ (XTB.com)",
-      "sourceName": "สำนักข่าวอินโฟเควสท์",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5IekMyNkFvUmc5TWZHWUl2ZlRrSGhSUjVNWnZkYi1wMFd4MWJYUmNYQ0FfRFg3bHhxX2pGZkFLd1NITUc3dzNFWGFFdXBXOEd2?oc=5"
+      "summary": "หุ้นสหรัฐฯ: S&P 500 ขยับขึ้น +0.82% · ตัวนำ NVDA +4.36% · ตัวถ่วง ARM -4.87%",
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 6,885.91 จุด – สูงสุด 7,427.36 จุด · 5 วัน +5.8% · 1 เดือน +2.5%\n\nข่าวล่าสุด:\n• หุ้นสหรัฐพุ่งขึ้นก่อนวันคริสต์มาส Nvidia ฟื้นตัวอย่างแข็งแกร่ง (Vietnam.vn)\n• ตลาดหุ้นยุโรปปรับตัวขึ้น ราคาน้ำมันร่วง จีนออกมาตอบโต้ (XTB.com)\n• ดาวโจนส์ ทะลุ 50,000 จุด หุ้นชิปพุ่งหนุนวอลล์สตรีท รับสหรัฐฯ-จีนขยายเวลาพักรบการค้า (วารสารการเงินธนาคาร)",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT1BZZlhLRzhpSUx1Vl9zaFc1S00wX2J4MWM2VVlPaTBQRmdMaDlSeWd1bmRNYzllMDlkYURrQ21hOHJrY1dMTDBBYTZ1RWdCN1c3NXdsOWoxQTU5YW82c25NVDVhTllVMHZKT3lBNlhMd25LS1RYZU1FWU51YnJHckdRV0lOUlZ0d0FZSTN4c1k?oc=5"
     },
     {
       "id": "art-2",
       "title": "ตลาดคริปโต",
-      "summary": "คริปโต: Bitcoin ปรับลง -2.33% ที่ $46,866 (7 วัน +2.5%, 1 เดือน -23.4%) · ETH $1,510 -2.26%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $40,864 – สูงสุด $53,517 · 5 วัน +2.5% · 1 เดือน -23.4%\n\nข่าวล่าสุด:\n• บิตคอยน์ฟื้นจากกังวลควอนตัมเริ่มจาง หลังเงินเฟ้อสหรัฐฯ พุ่ง 3.4% (Bitcoin News)\n• ค้นหา Bitcoin Quantum เพิ่มเกือบ 6 เท่า ขณะกิจกรรมบน X พุ่ง 58 เท่า (Bitcoin News)\n• Paribu ตลาดคริปโตตุรกีถูกโจมตี สูญเงินฮอตวอลเล็ต 13.6 ล้านดอลลาร์ (Bitcoin News)",
-      "sourceName": "Bitcoin News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNUZjT0U3V3hVMFFnQ1lENnA0aEMxVnJYaVlpRTBpYzZBOEptTzNrM2YzSVlUOWcxdlhpTjIxU0h1MGVmQW5tOFJyM19wbHBfamE1R1d6VjkwMmtXQWNUVktZeFJ4T0ZsMXFJWDVpM3pLUjhwemNmSU1SZDdxLUNOMC1tMlM5dTNWc3JWNTJseUhRN0F4UDVmUUxzNXl0RU1yYTFqWmJuWXZsNHJjWTdRZ2Q5WWZaWE9ickVOSlJLN0JGcXc?oc=5"
+      "summary": "คริปโต: Bitcoin ปรับลง -1.83% ที่ $47,107 (7 วัน +3.1%, 1 เดือน -21.2%) · ETH $1,532 -0.86%",
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $40,864 – สูงสุด $53,517 · 5 วัน +3.1% · 1 เดือน -21.2%\n\nข่าวล่าสุด:\n• Crypto ETF ล้นตลาด! 2 ใน 3 เก็บค่าธรรมเนียมไม่ถึง 3 แสนดอลลาร์ต่อปี เสี่ยงเป็นกองซอมบี้ โดย Bitcoinaddict (Investing.com)\n• เปิดอันดับ 10 เหรียญคริปโทฯ ชั้นนำที่ผลงานแย่สุดในปี 2026 ร่วงหนักสุดเกือบ 80% (Siam Blockchain)\n• จีนจ่อขยายแบนขุด Bitcoin ยกชุด ครอบคลุมซับพลายเชน-ซ่อมเครื่องขุด-Mining Pool เปิดรับฟังความเห็นถึง 21 ม.ค. 2027 (Siam Blockchain)",
+      "sourceName": "Investing.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jYTRCRzRBMXVkdGNubjZ6S3UwbTRPWE53V1hmaGtWdEV0b1FGWTNOWXFHYWR4VnZWTVhHUTFjblFLdnZpbExHOXNaeXduYmVRWVRXSFFDSGF1S09YdVRKZ3RxMUlMelgzMnhiT2dBaE5fQQ?oc=5"
     },
     {
       "id": "art-3",
       "title": "ตลาดหุ้นไทย",
-      "summary": "หุ้นไทย: SET ทรงตัว -0.08% ที่ 1,453.43 จุด · บวกเด่น BBL +4.48% · ลบเด่น DELTA -1.11%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 1,449.54 จุด – สูงสุด 1,458.26 จุด · 5 วัน +0.0% · 1 เดือน +0.0%\n\nข่าวล่าสุด:\n• ตลท.! ยันมาตรการกำกับซื้อขาย(Zero-Plus Tick/Uptick)ไม่มีผลต่อการขึ้นลงของSETโดยตรง\n\n#ตลท #ตลาดหุ้นไทย #Uptick #ZeroPlusTick #ทันหุ้น (Facebook)\n• FINNO ลุยขยายธุรกิจหลังเข้า SET มองหุ้นไทยทะยาน 1,600 จุด (มิติหุ้น)\n• หุ้นไทย ปิดลบ 1.23 จุด วอลุ่มบางกลุ่มแบงก์ฟื้นสวนทางโรงกลั่น-โรงไฟฟ้า-เครื่องดื่มพักฐาน จับตา PCE สหรัฐ (LINE TODAY)",
+      "summary": "หุ้นไทย: SET ทรงตัว -0.08% ที่ 1,453.43 จุด · บวกเด่น BBL +1.63% · ลบเด่น CPALL -0.49%",
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 1,449.54 จุด – สูงสุด 1,458.26 จุด · 5 วัน +0.0% · 1 เดือน +0.0%\n\nข่าวล่าสุด:\n• #ทันหุ้น #ปันผล #Thailand #ลงทุน #ตลาดหุ้น #SET #หุ้นเด่นวันนี้ CPAXT KTB - SET 1,440-1,465 จุด เน้นย่อตั้งรับหุ้นคาดกำไรดี\n .  \nบริษัทหลักทรัพย์ กสิกรไทย จำกัด (มหาชน) ประเมินดัชนี SET วันนี้ (24 ธ.ค. 2569) เคลื่อนไหวในกรอบ 1,440-1,465 จุด แนะกลยุทธ์ทยอยสะสมหุ้นเมื่อราคาอ่อนตัว โดยเลือกธนาคารกรุงไทย (KTB) และบริษัท ซีพี แอ็กซ์ตร้า จำกัด (มหาชน) (CPAXT) เป็นหุ้นเด่น จากแนวโน้มกำไรที่คาดว่าจะเติบโตดี ขณะที่ตลาดยังได้รับแรงหนุนจากหุ้นเทคโนโลยีต่างประเทศ แม้ต้องติดตามความไม่แน่นอนด้านมาตรการควบคุมการส่งออกชิปของสหรัฐฯ และทิศทางดอกเบี้ยในระยะถัดไป\n .\nสำหรับ KTB ให้ราคาเป้าหมาย 48 บาท โดยคาดว่าการเติบโตของสินเชื่อและส่วนต่างรายได้ดอกเบี้ยสุทธิ (NIM) จะปรับตัวดีขึ้นในช่วงครึ่งหลังปี 2569 จากความต้องการสินเชื่อของลูกค้าธุรกิจขนาดใหญ่ เอสเอ็มอี และหน่วยงานภาครัฐที่เพิ่มขึ้น ขณะที่รายได้ค่าธรรมเนียมและคุณภาพสินทรัพย์ยังแข็งแกร่ง ประกอบกับอัตราสำรองต่อหนี้เสียที่อยู่ในระดับสูง มีแนวโน้มช่วยให้ต้นทุนเครดิต (Credit Cost) ทยอยลดลง โดยคงคำแนะนำ “ซื้อ” จากแนวโน้มกำไรที่ชัดเจนและอัตราผลตอบแทนเงินปันผล (Facebook)\n• SET ลุ้นทดสอบ 1,465 จุด รับหุ้นเทคฯ ฟื้น-สหรัฐฯ จีนพักรบการค้า จับตา “ช้อปดีมีคืน” (ข่าวหุ้นธุรกิจออนไลน์)\n• ภาวะตลาดหุ้นไทย:แนวโน้มดัชนีเช้าโทนบวกรับหุ้นเทคฯรีบาวด์ สหรัฐ-จีนพักรบการค้า ลุ้นรัฐออก\"ช้อปดีมีคืน\" (สำนักข่าวอินโฟเควสท์)",
       "sourceName": "Facebook",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwZBVV95cUxPckRabmlyRjhZS2pDVl9SZWJtN0NNc0l0TV96TTMtLVNIc3VVWU83WEZEWlp2NGM0dlgxVWp4bmhiNVJXQUZ0NmJmQTQ3RFBKOWdjR2JwX3oweHpuVFRNN3NOUnVJYldSSll5RTE4cG43UHJRU2lIcFNhYTZMNGFxOEIzRXc4TkdLbVdsY1FfYVFPdHRhbW9Hc1I4aWhCeWgzakF1cnFJLUYybFFNdjB2elNWT29vOHNQcWtPTllGNWVNNVl4TWtwZkt3Tk1OOExCdXlwQVdFN181RUdMVkNWdHpCUTlaY3MyVVVlYzEtQlZfTWp5YTd4TzIwd3p4VnlFTUhfTTg5QXdhQVUyUmNpbjVCWmZ2WXI3dzhLQ3BDTUllQ3R3N3ZUcjJ5Umxnd00zaFhJejZ3RmNGN3hJMFJaWktlbkJKMmwxMm05LWt2UU1aVjJsTVpYV0tTTF9xcjVKZE9NaVI0SXdyUHFkbFkwRk1PM2F2X2RkWk9vdTBhdFpRbTFVM1J6ZkdqMlVoUzFuU3R5TTA3WldHQ3psai1xSTI0QkY5SlhzYVJCMEpZUHBJNW5hMU9MVkNRSFBOZTVDbnRESFNxM3hzUDhnRTdZbHF5cGRaVXlTeUZPcmpUMW14SUszUS1zTUdWUm16QndWdVJaMGNJNUtGRGd0QTlRVlEwWnp6eHdkQlBleEZYU21hV3pOcE5JdXJ3cnFjY0E3UjlqV0xtb3dCdndqZF85QnJ3NVJxcjhkeTRyVTFtQ3N4cHRqdWJsNEp1ZS1Ec1pUT2JmbkFCbXlldzhlYmZWRzNZVm8tVjdzc1kyM3lDQnZTWURmeHpjeTBLSnZQbTV5RFpEOXJ0N1BodDBHdGVvdENUUlJrb3I1b0RHOVljc2FhVjk5djFVclB3N2Q0eDd2ekJLTkZfMXIwUkltRXBranNYT0tqZE0yNTJsOTFPaDdFczRpX1Y4Nk5ublEtY3NwNzg3cURzbHBaZkZ1NzB1VUZ2T056aE1JVXctZTE4dVg1X3BMSERJVERpNUxmTS1za2wtemVycFV2Q0ZKUGdoTjNlNk5pa2c?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi_ARBVV95cUxQQTdrX3NfRDFSaHU5eU9mUU5aZFBoOEhEcGxfOWpsYU5HOXhaTGp3VDFueENZN1JSc295RmlTY2lSWk5pdk13Rm9fX2Y1ejRWQ2Vscm5YNEVYRmFySUdZbjRVY0ZnSmpYRi1jbkNIZVlVQ3JIS0ZIU3BoNzVYSDhDU042MnkzclhDcXJZbG93Vm13Rm9keUdVbk1qYTIxUmZ6Qm8zV3Vac2pFb05LVFc1aXVndEJvaG1EeW5FWUpNa25KMkxZNndYdkRMVkpBbDBSUVZtV3otYUhJZjlyNHphRHRLV0JBNnY5Z2lLbGQtOFNWcl9PZzcyWlE2NDVrSjBwd01iYktOdXY4NXBVaGpXRzQxbkpEcVhkMXNYNlpuOS1TN2ZEZGh0YVkzckNjTmlJYTBuT2VhLXBIaW03N0JEOHBFUzg3VjN6UlJLcEhxb0Nzc19tSjFmVnV1ZnN5N1liTUl4MnBjeWR2V3R3aHZoM2V2ZXlwNS1zd1ItbU9XeXZLb0gwWGkwanRIRjNoSVFmVFlTN0JPOTl6V2FHczI5WEwxM2tjNW5pNjVIRFowYnhrR1IxNno4TmpuU25yWmRzWWpkZUxMZFZ1Rl9HS3p6dXRVcjEwYWJ4TzQ2eTJpU0xlTTFVYzNSXzI1SHVBeGw5WVBKaWlLZV9jU2VXcTczaDN1S0REUlBRbUY0QzJSSlRLZl9iXzNkLW1UZ01xdkFndktwaW9fNFBkcXVqWVVHY2owZjd4dFhCdXJWZUU4Smt6NnN4T0gyOTJrUEtFSENyblc0WnZubGQtM1BickNvRnVjb2lzNE1vd1VTTzZ4LTBtNTZjY042UERDMjY?oc=5"
     },
     {
       "id": "art-4",
       "title": "ทองคำ & น้ำมัน",
-      "summary": "ทองคำ ขยับขึ้น +0.40% ที่ $3,622/oz · น้ำมันเบรนท์ $88.35 -5.91%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $3,425 – สูงสุด $3,881 · 5 วัน -0.5% · 1 เดือน -0.8%\n\nข่าวล่าสุด:\n• ราคาทองวันนี้ 23 ธ.ค. ปิดตลาดบวก 150 บาท ทองรูปพรรณขายออก 59,000 บาท | การเงินธนาคาร (LINE TODAY)\n• ราคาทองคำซื้อขายอยู่ที่ระดับสูงกว่า 130 ล้านดองต่อตำลึง (Vietnam.vn)\n• ราคาทองคำเคลื่อนไหวใกล้ระดับต่ำสุดในรอบ 3 สัปดาห์ ข้อมูลดัชนี PCE พื้นฐานอาจกดดันให้ราคาปรับตัวลงต่อหรือไม่? (www.tmgm.com)",
+      "summary": "ทองคำ ขยับขึ้น +0.61% ที่ $3,641/oz · น้ำมันเบรนท์ $88.18 -2.72%",
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $3,550 – สูงสุด $3,881 · 5 วัน -2.5% · 1 เดือน -0.3%\n\nข่าวล่าสุด:\n• เปิดตลาดแล้ว! ราคาทองวันนี้ 24 ธันวาคม 2569 | มุมข่าว (LINE TODAY)\n• เช็กราคาทองคำวันนี้ 24 ธ.ค.69 เปิดตลาดปรับตัวเพิ่มขึ้น 200 บาท ทองรูปพรรณขายออกบาทละ 59,200 บาท | สวพ.FM91 (LINE TODAY)\n• ราคาน้ำมันโลกปรับลดลงมากกว่า 3% หลังจากการแถลงของประธานาธิบดีสหรัฐฯ เกี่ยวกับอิหร่าน (Vietnam.vn)",
       "sourceName": "LINE TODAY",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40UjE2VU1qWk9vTGVXQXVyOXdhX0dNQTYtS0VvSGRYQkxWdkZsSzVxWmRzWWtfMmR4MnIzMG91dU56OEI2TzRNb29JbkpHUWVGY3VWZ0x3?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4ydTJ3SDYxZkxBd0s5RFBKYW00SGhXQmtHaWkzdVlUTmdObXRjMW5hYkYyaUJHeDByeThvMHM5SzhxZW1WWHBGLVhNeEVycUZTMV92cTln?oc=5"
     }
   ],
   "keyCatalysts": [
     {
       "id": "cat-1",
-      "title": "บิตคอยน์ฟื้นจากกังวลควอนตัมเริ่มจาง หลังเงินเฟ้อสหรัฐฯ พุ่ง 3.4%",
+      "title": "Crypto ETF ล้นตลาด! 2 ใน 3 เก็บค่าธรรมเนียมไม่ถึง 3 แสนดอลลาร์ต่อปี เสี่ยงเป็นกองซอมบี้ โดย Bitcoinaddict",
       "impact": "High",
       "sentiment": "neutral",
-      "description": "Bitcoin News · ตลาดที่เกี่ยวข้องเคลื่อนไหว -2.33% ใน 24 ชม.",
+      "description": "Investing.com · ตลาดที่เกี่ยวข้องเคลื่อนไหว -1.83% ใน 24 ชม.",
       "category": "คริปโต",
       "fullDetail": {
-        "overview": "บิตคอยน์ฟื้นจากกังวลควอนตัมเริ่มจาง หลังเงินเฟ้อสหรัฐฯ พุ่ง 3.4%\n\nที่มา: Bitcoin News · 24 ธ.ค. 2569 00:27 น.",
-        "marketImpact": "คริปโต เคลื่อนไหว -2.33% ใน 24 ชม.",
+        "overview": "Crypto ETF ล้นตลาด! 2 ใน 3 เก็บค่าธรรมเนียมไม่ถึง 3 แสนดอลลาร์ต่อปี เสี่ยงเป็นกองซอมบี้ โดย Bitcoinaddict\n\nที่มา: Investing.com · 24 ธ.ค. 2569 09:49 น.",
+        "marketImpact": "คริปโต เคลื่อนไหว -1.83% ใน 24 ชม.",
         "outlook": "อ่านข่าวต้นฉบับเพื่อดูรายละเอียดก่อนตัดสินใจ",
-        "sourceName": "Bitcoin News",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNUZjT0U3V3hVMFFnQ1lENnA0aEMxVnJYaVlpRTBpYzZBOEptTzNrM2YzSVlUOWcxdlhpTjIxU0h1MGVmQW5tOFJyM19wbHBfamE1R1d6VjkwMmtXQWNUVktZeFJ4T0ZsMXFJWDVpM3pLUjhwemNmSU1SZDdxLUNOMC1tMlM5dTNWc3JWNTJseUhRN0F4UDVmUUxzNXl0RU1yYTFqWmJuWXZsNHJjWTdRZ2Q5WWZaWE9ickVOSlJLN0JGcXc?oc=5"
+        "sourceName": "Investing.com",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jYTRCRzRBMXVkdGNubjZ6S3UwbTRPWE53V1hmaGtWdEV0b1FGWTNOWXFHYWR4VnZWTVhHUTFjblFLdnZpbExHOXNaeXduYmVRWVRXSFFDSGF1S09YdVRKZ3RxMUlMelgzMnhiT2dBaE5fQQ?oc=5"
       }
     },
     {
       "id": "cat-2",
-      "title": "ราคาทองวันนี้ 23 ธ.ค. ปิดตลาดบวก 150 บาท ทองรูปพรรณขายออก 59,000 บาท | การเงินธนาคาร",
-      "impact": "Low",
+      "title": "หุ้นสหรัฐพุ่งขึ้นก่อนวันคริสต์มาส Nvidia ฟื้นตัวอย่างแข็งแกร่ง",
+      "impact": "Medium",
       "sentiment": "positive",
-      "description": "LINE TODAY · ตลาดที่เกี่ยวข้องเคลื่อนไหว +0.40% ใน 24 ชม.",
-      "category": "ทองคำ & น้ำมัน",
+      "description": "Vietnam.vn · ตลาดที่เกี่ยวข้องเคลื่อนไหว +0.82% ใน 24 ชม.",
+      "category": "หุ้นสหรัฐฯ",
       "fullDetail": {
-        "overview": "ราคาทองวันนี้ 23 ธ.ค. ปิดตลาดบวก 150 บาท ทองรูปพรรณขายออก 59,000 บาท | การเงินธนาคาร\n\nที่มา: LINE TODAY · 23 ธ.ค. 2569 18:06 น.",
-        "marketImpact": "ทองคำ & น้ำมัน เคลื่อนไหว +0.40% ใน 24 ชม.",
+        "overview": "หุ้นสหรัฐพุ่งขึ้นก่อนวันคริสต์มาส Nvidia ฟื้นตัวอย่างแข็งแกร่ง\n\nที่มา: Vietnam.vn · 24 ธ.ค. 2569 08:52 น.",
+        "marketImpact": "หุ้นสหรัฐฯ เคลื่อนไหว +0.82% ใน 24 ชม.",
         "outlook": "อ่านข่าวต้นฉบับเพื่อดูรายละเอียดก่อนตัดสินใจ",
-        "sourceName": "LINE TODAY",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40UjE2VU1qWk9vTGVXQXVyOXdhX0dNQTYtS0VvSGRYQkxWdkZsSzVxWmRzWWtfMmR4MnIzMG91dU56OEI2TzRNb29JbkpHUWVGY3VWZ0x3?oc=5"
+        "sourceName": "Vietnam.vn",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT1BZZlhLRzhpSUx1Vl9zaFc1S00wX2J4MWM2VVlPaTBQRmdMaDlSeWd1bmRNYzllMDlkYURrQ21hOHJrY1dMTDBBYTZ1RWdCN1c3NXdsOWoxQTU5YW82c25NVDVhTllVMHZKT3lBNlhMd25LS1RYZU1FWU51YnJHckdRV0lOUlZ0d0FZSTN4c1k?oc=5"
       }
     },
     {
       "id": "cat-3",
-      "title": "ดาวโจนส์ฟิวเจอร์พุ่งกว่า 100 จุด ก่อนสหรัฐเผยดัชนี PCE คืนนี้",
-      "impact": "Low",
-      "sentiment": "positive",
-      "description": "สำนักข่าวอินโฟเควสท์ · ตลาดที่เกี่ยวข้องเคลื่อนไหว +0.18% ใน 24 ชม.",
-      "category": "หุ้นสหรัฐฯ",
+      "title": "เปิดตลาดแล้ว! ราคาทองวันนี้ 24 ธันวาคม 2569 | มุมข่าว",
+      "impact": "Medium",
+      "sentiment": "neutral",
+      "description": "LINE TODAY · ตลาดที่เกี่ยวข้องเคลื่อนไหว +0.61% ใน 24 ชม.",
+      "category": "ทองคำ & น้ำมัน",
       "fullDetail": {
-        "overview": "ดาวโจนส์ฟิวเจอร์พุ่งกว่า 100 จุด ก่อนสหรัฐเผยดัชนี PCE คืนนี้\n\nที่มา: สำนักข่าวอินโฟเควสท์ · 23 ธ.ค. 2569 19:24 น.",
-        "marketImpact": "หุ้นสหรัฐฯ เคลื่อนไหว +0.18% ใน 24 ชม.",
+        "overview": "เปิดตลาดแล้ว! ราคาทองวันนี้ 24 ธันวาคม 2569 | มุมข่าว\n\nที่มา: LINE TODAY · 24 ธ.ค. 2569 09:38 น.",
+        "marketImpact": "ทองคำ & น้ำมัน เคลื่อนไหว +0.61% ใน 24 ชม.",
         "outlook": "อ่านข่าวต้นฉบับเพื่อดูรายละเอียดก่อนตัดสินใจ",
-        "sourceName": "สำนักข่าวอินโฟเควสท์",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5IekMyNkFvUmc5TWZHWUl2ZlRrSGhSUjVNWnZkYi1wMFd4MWJYUmNYQ0FfRFg3bHhxX2pGZkFLd1NITUc3dzNFWGFFdXBXOEd2?oc=5"
+        "sourceName": "LINE TODAY",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4ydTJ3SDYxZkxBd0s5RFBKYW00SGhXQmtHaWkzdVlUTmdObXRjMW5hYkYyaUJHeDByeThvMHM5SzhxZW1WWHBGLVhNeEVycUZTMV92cTln?oc=5"
       }
     }
   ],
@@ -110,7 +110,7 @@
       "time": "21:30 น.",
       "event": "ตลาดหุ้นสหรัฐฯ เปิด",
       "impact": "High",
-      "forecast": "S&P 500 ล่าสุด 7,362.50 (+0.18%) · VIX 15.9"
+      "forecast": "S&P 500 ล่าสุด 7,378.44 (+0.82%) · VIX 15.7"
     },
     {
       "time": "04:00 น.",
@@ -120,30 +120,30 @@
   ],
   "topGainers": [
     {
-      "symbol": "BBL",
-      "change": 4.48
+      "symbol": "NVDA",
+      "change": 4.36
+    },
+    {
+      "symbol": "AMD",
+      "change": 2.52
     },
     {
       "symbol": "NFLX",
-      "change": 2.34
-    },
-    {
-      "symbol": "KBANK",
-      "change": 1.22
+      "change": 2.45
     }
   ],
   "topLosers": [
     {
       "symbol": "ARM",
-      "change": -6.21
+      "change": -4.87
     },
     {
       "symbol": "BZ",
-      "change": -5.91
+      "change": -2.72
     },
     {
-      "symbol": "AMD",
-      "change": -5.32
+      "symbol": "SOL",
+      "change": -2.25
     }
   ],
   "dataStats": {
