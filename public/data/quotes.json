@@ -24,25 +24,25 @@
       141.83
     ],
     "marketTime": "2026-12-24T18:00:00.000Z",
-    "updatedAt": "2026-12-25T02:46:28.131Z",
+    "updatedAt": "2026-12-25T18:44:15.601Z",
     "news": [
       {
-        "title": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
-        "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-calls-chip-selloff-overdone-relative-to-ai-buildout-strength-says-hyperscaler-capex-is-the-next-catalyst/cNdlBc2RaJM?.tsrc=rss",
+        "title": "My Christmas message to investors: Jensen Huang isn't your investment strategy",
+        "link": "https://finance.yahoo.com/markets/stocks/article/my-christmas-message-to-investors-jensen-huang-isnt-your-investment-strategy-140000647.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T23:27:17.000Z"
+        "publishedAt": "2026-12-25T14:00:00.000Z"
       },
       {
-        "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
-        "link": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/?.tsrc=rss",
+        "title": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia",
+        "link": "https://247wallst.com/investing/2026/12/25/selling-ai-servers-beat-owning-nvidia-in-2026-hpe-dell-and-cisco-crushed-nvidia/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T22:24:47.000Z"
+        "publishedAt": "2026-12-25T18:17:22.000Z"
       },
       {
-        "title": "Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027.",
-        "link": "https://www.fool.com/investing/2026/12/24/nvidia-flagged-new-risk-for-ai-boom-where-id-invest-instead-in-2027/?.tsrc=rss",
+        "title": "Nvidia’s biggest bull resets his stock price target for 2027",
+        "link": "https://www.thestreet.com/investing/stocks/nvidias-biggest-bull-resets-his-stock-price-target-for-2027?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T22:20:02.000Z"
+        "publishedAt": "2026-12-25T18:17:00.000Z"
       }
     ],
     "forecast": {
@@ -52,8 +52,8 @@
       "reasoning": "ราคา $141.83 อยู่เหนือค่าเฉลี่ย 20 วัน ($137.58) 3.1% · 5 วัน +3.0% · 1 เดือน -5.0%",
       "support": "$118.25",
       "resistance": "$159.98",
-      "keyNews": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
-      "sourceUrl": "https://stocktwits.com/news-articles/markets/equity/dan-ives-calls-chip-selloff-overdone-relative-to-ai-buildout-strength-says-hyperscaler-capex-is-the-next-catalyst/cNdlBc2RaJM?.tsrc=rss"
+      "keyNews": "My Christmas message to investors: Jensen Huang isn't your investment strategy",
+      "sourceUrl": "https://finance.yahoo.com/markets/stocks/article/my-christmas-message-to-investors-jensen-huang-isnt-your-investment-strategy-140000647.html?.tsrc=rss"
     }
   },
   "TSLA": {
@@ -64,7 +64,7 @@
     "change24h": -0.13,
     "changeAmount": -0.5,
     "high24h": 399.41,
-    "low24h": 393,
+    "low24h": 393.03,
     "change5d": 4.65,
     "change1m": 3.52,
     "sma5": 392.91,
@@ -81,25 +81,25 @@
       393.52
     ],
     "marketTime": "2026-12-24T18:00:00.000Z",
-    "updatedAt": "2026-12-25T02:46:28.334Z",
+    "updatedAt": "2026-12-25T18:44:15.828Z",
     "news": [
       {
-        "title": "Tesla's first Cybercab private owner takes a 'thrilling' inaugural drive",
-        "link": "https://finance.yahoo.com/video/teslas-first-cybercab-private-owner-takes-a-thrilling-inaugural-drive-160703294.html?.tsrc=rss",
+        "title": "‘Tesla FSD Is Mindblowing,’ Says Elon Musk, Who Also Floated 200 MPGe for Cybercab. Tesla Has Jumped 8% in a Week",
+        "link": "https://247wallst.com/investing/2026/12/25/tesla-fsd-is-mindblowing-says-elon-musk-who-also-floated-200-mpge-for-cybercab-tesla-has-jumped-8-in-a-week/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T16:01:48.000Z"
+        "publishedAt": "2026-12-25T17:07:17.000Z"
       },
       {
-        "title": "Elon Musk's $29,990 Tesla Cybercab could be a wake-up call for investors",
-        "link": "https://finance.yahoo.com/markets/stocks/article/elon-musks-29990-tesla-cybercab-could-be-a-wake-up-call-for-investors-150000284.html?.tsrc=rss",
+        "title": "GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO",
+        "link": "https://247wallst.com/investing/2026/12/25/gm-is-about-to-beat-tesla-stock-two-years-in-a-row-for-the-first-time-since-its-2010-ipo/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T15:00:00.000Z"
+        "publishedAt": "2026-12-25T16:42:46.000Z"
       },
       {
-        "title": "Tesla's Cybercab turns a $29,990 car into recurring revenue",
-        "link": "https://finance.yahoo.com/video/teslas-cybercab-turns-a-29990-car-into-recurring-revenue-151357054.html?.tsrc=rss",
+        "title": "Tesla Has a 2027 SpaceX Shot—Dan Ives Explains the Math",
+        "link": "https://247wallst.com/investing/2026/12/25/tesla-has-a-2027-spacex-shot-dan-ives-explains-the-math/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T15:13:57.000Z"
+        "publishedAt": "2026-12-25T14:07:33.000Z"
       }
     ],
     "forecast": {
@@ -109,8 +109,8 @@
       "reasoning": "ราคา $393.52 อยู่เหนือค่าเฉลี่ย 20 วัน ($385.50) 2.1% · 5 วัน +4.7% · 1 เดือน +3.5%",
       "support": "$343.60",
       "resistance": "$430.50",
-      "keyNews": "Tesla's first Cybercab private owner takes a 'thrilling' inaugural drive",
-      "sourceUrl": "https://finance.yahoo.com/video/teslas-first-cybercab-private-owner-takes-a-thrilling-inaugural-drive-160703294.html?.tsrc=rss"
+      "keyNews": "‘Tesla FSD Is Mindblowing,’ Says Elon Musk, Who Also Floated 200 MPGe for Cybercab. Tesla Has Jumped 8% in a Week",
+      "sourceUrl": "https://247wallst.com/investing/2026/12/25/tesla-fsd-is-mindblowing-says-elon-musk-who-also-floated-200-mpge-for-cybercab-tesla-has-jumped-8-in-a-week/?.tsrc=rss"
     }
   },
   "AAPL": {
@@ -138,25 +138,25 @@
       345.67
     ],
     "marketTime": "2026-12-24T18:00:01.000Z",
-    "updatedAt": "2026-12-25T02:46:28.567Z",
+    "updatedAt": "2026-12-25T18:44:16.080Z",
     "news": [
       {
-        "title": "Apple reclaims title as most valuable company, re-approaches $5T",
-        "link": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html?.tsrc=rss",
+        "title": "Tech Tops 40% of the Market, Craig Johnson Says. That’s “Only Happened One Other Time.” Nvidia and Apple Should Worry",
+        "link": "https://www.tikr.com/blog/tech-tops-40-of-the-market-craig-johnson-says-thats-only-happened-one-other-time-nvidia-and-apple-should-worry?ref=yahoofinance&tlnk=yf-261225-4g248pfc&.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T18:24:43.000Z"
+        "publishedAt": "2026-12-25T12:07:05.000Z"
       },
       {
-        "title": "DOW back above 50K, Huang returns to the public eye, bridging the gap between AI and Main St.",
-        "link": "https://finance.yahoo.com/video/dow-back-above-50k-huang-returns-to-the-public-eye-bridging-the-gap-between-ai-and-main-st-150721877.html?.tsrc=rss",
+        "title": "Apple Could “Become the Kings of Local AI,” Says Hugging Face’s CEO. That’s Why It Can Skip the Capex Race",
+        "link": "https://www.tikr.com/blog/apple-could-become-the-kings-of-local-ai-says-hugging-faces-ceo-thats-why-it-can-skip-the-capex-race?ref=yahoofinance&tlnk=yf-261225-mjhcp799&.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T15:07:21.000Z"
+        "publishedAt": "2026-12-25T12:06:18.000Z"
       },
       {
-        "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
-        "link": "https://finance.yahoo.com/video/magnificent-7-stocks-need-this-to-go-right-in-2027-to-get-their-magic-back-145702556.html?.tsrc=rss",
+        "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
+        "link": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T14:57:02.000Z"
+        "publishedAt": "2026-12-25T11:11:01.000Z"
       }
     ],
     "forecast": {
@@ -166,8 +166,8 @@
       "reasoning": "ราคา $345.67 อยู่เหนือค่าเฉลี่ย 20 วัน ($343.42) 0.7% · 5 วัน +5.2% · 1 เดือน -2.8%",
       "support": "$323.20",
       "resistance": "$359.50",
-      "keyNews": "Apple reclaims title as most valuable company, re-approaches $5T",
-      "sourceUrl": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html?.tsrc=rss"
+      "keyNews": "Tech Tops 40% of the Market, Craig Johnson Says. That’s “Only Happened One Other Time.” Nvidia and Apple Should Worry",
+      "sourceUrl": "https://www.tikr.com/blog/tech-tops-40-of-the-market-craig-johnson-says-thats-only-happened-one-other-time-nvidia-and-apple-should-worry?ref=yahoofinance&tlnk=yf-261225-4g248pfc&.tsrc=rss"
     }
   },
   "MSFT": {
@@ -177,7 +177,7 @@
     "price": 466.63,
     "change24h": 1.4,
     "changeAmount": 6.42,
-    "high24h": 466.79,
+    "high24h": 466.84,
     "low24h": 462.58,
     "change5d": 6.25,
     "change1m": -4.76,
@@ -195,25 +195,25 @@
       466.63
     ],
     "marketTime": "2026-12-24T18:00:01.000Z",
-    "updatedAt": "2026-12-25T02:46:28.790Z",
+    "updatedAt": "2026-12-25T18:44:16.331Z",
     "news": [
       {
-        "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
-        "link": "https://finance.yahoo.com/video/magnificent-7-stocks-need-this-to-go-right-in-2027-to-get-their-magic-back-145702556.html?.tsrc=rss",
+        "title": "VIG Pays Quarterly. WisdomTree’s $16 Billion Dividend Growth ETF Pays Every Month and Has Averaged About 12.5% a Year Since 2013",
+        "link": "https://247wallst.com/investing/etf/2026/12/25/vig-pays-quarterly-wisdomtrees-16-billion-dividend-growth-etf-pays-every-month-and-has-averaged-about-12-5-a-year-since-2013/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T14:57:02.000Z"
+        "publishedAt": "2026-12-25T17:33:18.000Z"
       },
       {
-        "title": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
-        "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-calls-chip-selloff-overdone-relative-to-ai-buildout-strength-says-hyperscaler-capex-is-the-next-catalyst/cNdlBc2RaJM?.tsrc=rss",
+        "title": "Opinion: Cyber Names “Like Okta Are Going to Be on the Table.” Microsoft and Alphabet Have the Cash to Buy",
+        "link": "https://www.tikr.com/blog/okta-stock-takeover-microsoft-alphabet?ref=yahoofinance&tlnk=yf-261225-pq744m9h&.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T23:27:17.000Z"
+        "publishedAt": "2026-12-25T16:07:57.000Z"
       },
       {
-        "title": "Why Microsoft (MSFT) Outpaced the Stock Market Today",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/why-microsoft-msft-outpaced-stock-214503598.html?.tsrc=rss",
+        "title": "Satya Nadella: Cyber Defense Will Be “a Permanent Tax on the World.” Who Collects: Microsoft or Palo Alto?",
+        "link": "https://www.tikr.com/blog/satya-nadella-cyber-tax-microsoft-vs-palo-alto?ref=yahoofinance&tlnk=yf-261225-h9353r85&.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T21:45:03.000Z"
+        "publishedAt": "2026-12-25T16:07:10.000Z"
       }
     ],
     "forecast": {
@@ -223,8 +223,8 @@
       "reasoning": "ราคา $466.63 อยู่เหนือค่าเฉลี่ย 20 วัน ($456.63) 2.2% · 5 วัน +6.3% · 1 เดือน -4.8%",
       "support": "$418.67",
       "resistance": "$500.47",
-      "keyNews": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
-      "sourceUrl": "https://finance.yahoo.com/video/magnificent-7-stocks-need-this-to-go-right-in-2027-to-get-their-magic-back-145702556.html?.tsrc=rss"
+      "keyNews": "VIG Pays Quarterly. WisdomTree’s $16 Billion Dividend Growth ETF Pays Every Month and Has Averaged About 12.5% a Year Since 2013",
+      "sourceUrl": "https://247wallst.com/investing/etf/2026/12/25/vig-pays-quarterly-wisdomtrees-16-billion-dividend-growth-etf-pays-every-month-and-has-averaged-about-12-5-a-year-since-2013/?.tsrc=rss"
     }
   },
   "PLTR": {
@@ -252,25 +252,25 @@
       208.16
     ],
     "marketTime": "2026-12-24T18:00:00.000Z",
-    "updatedAt": "2026-12-25T02:46:29.016Z",
+    "updatedAt": "2026-12-25T18:44:16.555Z",
     "news": [
       {
-        "title": "Palantir Stock Hinges On Contracts, Not Sales Growth",
-        "link": "https://www.trefis.com/stock/pltr/articles/638434/palantir-stock-hinges-on-contracts-not-sales-growth/2026-12-24?.tsrc=rss",
+        "title": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
+        "link": "https://www.fool.com/coverage/better-buy/2026/12/25/servicenow-vs-palantir-which-ai-software-stock-is-a-better-investment-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T19:45:15.000Z"
+        "publishedAt": "2026-12-25T16:28:08.000Z"
       },
       {
-        "title": "Stanley Druckenmiller Dumped Palantir Stock Earlier in the Artificial Intelligence (AI) Revolution. Here's Why He Just Bought It Back.",
-        "link": "https://www.fool.com/investing/2026/12/24/stanley-druckenmiller-dumped-palantir-stock-earlier-in-the-artificial-intelligence-ai-revolution-here-s-why-he-just-bought-it-back/?.tsrc=rss",
+        "title": "PD or PLTR: Which Is the Better Value Stock Right Now?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/pd-pltr-better-value-stock-154003746.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T18:20:02.000Z"
+        "publishedAt": "2026-12-25T15:40:03.000Z"
       },
       {
-        "title": "Two Stocks Make Nasdaq's 142% Rally Look Small",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/two-stocks-nasdaqs-142-rally-171125256.html?.tsrc=rss",
+        "title": "Peter Thiel Bought $122 Million of Palantir Stock 5 Weeks Ago. He’s Up $55 Million",
+        "link": "https://247wallst.com/investing/2026/12/25/peter-thiel-bought-122-million-of-palantir-stock-5-weeks-ago-hes-up-55-million/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T17:11:25.000Z"
+        "publishedAt": "2026-12-25T14:52:08.000Z"
       }
     ],
     "forecast": {
@@ -280,8 +280,8 @@
       "reasoning": "ราคา $208.16 อยู่เหนือค่าเฉลี่ย 20 วัน ($187.02) 11.3% · 5 วัน +6.9% · 1 เดือน +27.2%",
       "support": "$164.80",
       "resistance": "$210.97",
-      "keyNews": "Palantir Stock Hinges On Contracts, Not Sales Growth",
-      "sourceUrl": "https://www.trefis.com/stock/pltr/articles/638434/palantir-stock-hinges-on-contracts-not-sales-growth/2026-12-24?.tsrc=rss"
+      "keyNews": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
+      "sourceUrl": "https://www.fool.com/coverage/better-buy/2026/12/25/servicenow-vs-palantir-which-ai-software-stock-is-a-better-investment-for-2027/?.tsrc=rss"
     }
   },
   "AMD": {
@@ -309,25 +309,25 @@
       481.1
     ],
     "marketTime": "2026-12-24T18:00:01.000Z",
-    "updatedAt": "2026-12-25T02:46:29.220Z",
+    "updatedAt": "2026-12-25T18:44:16.780Z",
     "news": [
       {
-        "title": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
-        "link": "https://www.thestreet.com/investing/stocks/jim-cramer-splits-nvidia-amd-stocks-ceo-warning?.tsrc=rss",
+        "title": "Hold AMD Near $480: Export Headlines Keep Volatility High—Here’s What I Need to See to Add More",
+        "link": "https://247wallst.com/investing/2026/12/25/hold-amd-near-480-export-headlines-keep-volatility-high-heres-what-i-need-to-see-to-add-more/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T22:17:00.000Z"
+        "publishedAt": "2026-12-25T17:47:51.000Z"
       },
       {
-        "title": "Trump Reportedly Backs Down From Veto Threat On Sweeping Chip Export Bill: Rare-Earth Stocks Rebound",
-        "link": "https://stocktwits.com/news-articles/markets/equity/trump-reportedly-backs-down-from-veto-threat-on-sweeping-chip-export-bill-rare-earth-stocks-rebound/cNdld1ARaJA?.tsrc=rss",
+        "title": "$10,000 in AMD Became $22,460 in 2026. The Same in Nvidia Is $7,600",
+        "link": "https://247wallst.com/investing/2026/12/25/10000-in-amd-became-22460-in-2026-the-same-in-nvidia-is-7600/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T20:36:18.000Z"
+        "publishedAt": "2026-12-25T15:57:38.000Z"
       },
       {
-        "title": "AMD CEO Lisa Su Sold 40,000 Shares at About $411 This Month. Now the Stock Trades Near $490 and Is Up 129% This Year",
-        "link": "https://247wallst.com/investing/2026/12/24/amd-ceo-lisa-su-sold-40000-shares-at-about-411-this-month-now-the-stock-trades-near-490-and-is-up-129-this-year/?.tsrc=rss",
+        "title": "HPE vs. AMD: Which Stock Is the Better Value Option?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/hpe-vs-amd-stock-better-154003413.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T15:51:04.000Z"
+        "publishedAt": "2026-12-25T15:40:03.000Z"
       }
     ],
     "forecast": {
@@ -337,8 +337,8 @@
       "reasoning": "ราคา $481.10 อยู่เหนือค่าเฉลี่ย 20 วัน ($453.83) 6.0% · 5 วัน -5.1% · 1 เดือน +18.5%",
       "support": "$398.59",
       "resistance": "$515.64",
-      "keyNews": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
-      "sourceUrl": "https://www.thestreet.com/investing/stocks/jim-cramer-splits-nvidia-amd-stocks-ceo-warning?.tsrc=rss"
+      "keyNews": "Hold AMD Near $480: Export Headlines Keep Volatility High—Here’s What I Need to See to Add More",
+      "sourceUrl": "https://247wallst.com/investing/2026/12/25/hold-amd-near-480-export-headlines-keep-volatility-high-heres-what-i-need-to-see-to-add-more/?.tsrc=rss"
     }
   },
   "META": {
@@ -366,25 +366,25 @@
       736.89
     ],
     "marketTime": "2026-12-24T18:00:01.000Z",
-    "updatedAt": "2026-12-25T02:46:29.424Z",
+    "updatedAt": "2026-12-25T18:44:17.018Z",
     "news": [
       {
-        "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
-        "link": "https://finance.yahoo.com/video/magnificent-7-stocks-need-this-to-go-right-in-2027-to-get-their-magic-back-145702556.html?.tsrc=rss",
+        "title": "Anthropic Is Now Worth More Than Meta With 15% of Its Revenue",
+        "link": "https://247wallst.com/investing/2026/12/25/anthropic-is-now-worth-more-than-meta-with-15-of-its-revenue/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T14:57:02.000Z"
+        "publishedAt": "2026-12-25T14:03:47.000Z"
       },
       {
-        "title": "Worrying News For Meta Stock Fans",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/worrying-news-meta-stock-fans-173740537.html?.tsrc=rss",
+        "title": "Opinion: AI Debt Issuance Has “Finished With the First Period” of Three. Expect Far More Bonds From Meta and Oracle",
+        "link": "https://www.tikr.com/blog/opinion-ai-debt-issuance-has-finished-with-the-first-period-of-three-expect-far-more-bonds-from-meta-and-oracle?ref=yahoofinance&tlnk=yf-261225-wxr4x8w5&.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T17:37:40.000Z"
+        "publishedAt": "2026-12-25T12:36:21.000Z"
       },
       {
-        "title": "Meta’s Muse Integration Positions Shopify (SHOP) Over Amazon in Agentic Commerce Infrastructure",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/meta-muse-integration-positions-shopify-164717724.html?.tsrc=rss",
+        "title": "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It?",
+        "link": "https://www.ibtimes.com/big-tech-ai-spending-free-cash-flow-decline-3811203?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T16:47:17.000Z"
+        "publishedAt": "2026-12-25T12:32:01.000Z"
       }
     ],
     "forecast": {
@@ -394,8 +394,8 @@
       "reasoning": "ราคา $736.89 อยู่เหนือค่าเฉลี่ย 20 วัน ($672.08) 9.6% · 5 วัน +4.7% · 1 เดือน +20.8%",
       "support": "$620.80",
       "resistance": "$744.64",
-      "keyNews": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
-      "sourceUrl": "https://finance.yahoo.com/video/magnificent-7-stocks-need-this-to-go-right-in-2027-to-get-their-magic-back-145702556.html?.tsrc=rss"
+      "keyNews": "Anthropic Is Now Worth More Than Meta With 15% of Its Revenue",
+      "sourceUrl": "https://247wallst.com/investing/2026/12/25/anthropic-is-now-worth-more-than-meta-with-15-of-its-revenue/?.tsrc=rss"
     }
   },
   "GOOGL": {
@@ -423,25 +423,25 @@
       292.91
     ],
     "marketTime": "2026-12-24T18:00:01.000Z",
-    "updatedAt": "2026-12-25T02:46:29.637Z",
+    "updatedAt": "2026-12-25T18:44:17.245Z",
     "news": [
       {
-        "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
-        "link": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/?.tsrc=rss",
+        "title": "Bull of the Day: Marvell Technology (MRVL)",
+        "link": "https://finance.yahoo.com/technology/ai/articles/bull-day-marvell-technology-mrvl-080000047.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T22:08:42.000Z"
+        "publishedAt": "2026-12-25T08:00:00.000Z"
       },
       {
-        "title": "Big Tech Is Dragging the Market Lower. Here's Why That Matters for Your ETF Portfolio.",
-        "link": "https://www.fool.com/investing/2026/12/24/big-tech-is-dragging-the-market-lower-heres-why-that-matters-for-your-etf-portfolio/?.tsrc=rss",
+        "title": "Forget Alphabet: Berkshire Hathaway's Biggest AI Opportunity Might Be Hiding in Plain Sight",
+        "link": "https://www.fool.com/investing/2026/12/25/forget-alphabet-berkshire-hathaway-s-biggest-ai-opportunity-might-be-hiding-in-plain-sight/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T21:57:02.000Z"
+        "publishedAt": "2026-12-25T18:35:02.000Z"
       },
       {
-        "title": "Alphabet (GOOGL) Outpaces Stock Market Gains: What You Should Know",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-outpaces-stock-market-214505983.html?.tsrc=rss",
+        "title": "Prediction: This Stock Could Double by the End of 2027",
+        "link": "https://247wallst.com/investing/2026/12/25/prediction-this-stock-could-double-by-the-end-of-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T21:45:05.000Z"
+        "publishedAt": "2026-12-25T17:04:15.000Z"
       }
     ],
     "forecast": {
@@ -451,8 +451,8 @@
       "reasoning": "ราคา $292.91 อยู่เหนือค่าเฉลี่ย 20 วัน ($282.72) 3.6% · 5 วัน +4.6% · 1 เดือน +7.3%",
       "support": "$259.00",
       "resistance": "$301.68",
-      "keyNews": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
-      "sourceUrl": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/?.tsrc=rss"
+      "keyNews": "Bull of the Day: Marvell Technology (MRVL)",
+      "sourceUrl": "https://finance.yahoo.com/technology/ai/articles/bull-day-marvell-technology-mrvl-080000047.html?.tsrc=rss"
     }
   },
   "AMZN": {
@@ -480,25 +480,25 @@
       274.21
     ],
     "marketTime": "2026-12-24T18:00:01.000Z",
-    "updatedAt": "2026-12-25T02:46:29.818Z",
+    "updatedAt": "2026-12-25T18:44:17.469Z",
     "news": [
       {
-        "title": "Why Amazon ultimately had to drop 'Artificial,' the Sam Altman biopic",
-        "link": "https://finance.yahoo.com/video/why-amazon-ultimately-had-to-drop-artificial-the-sam-altman-biopic-142756442.html?.tsrc=rss",
+        "title": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once",
+        "link": "https://247wallst.com/investing/2026/12/25/new-nancy-pelosi-a-congresswoman-just-disclosed-3013-stock-trades-at-once/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T14:27:56.000Z"
+        "publishedAt": "2026-12-25T15:38:42.000Z"
       },
       {
-        "title": "Amazon, Walmart, Netflix forced to drop endless AI customer calls",
-        "link": "https://www.thestreet.com/retail/amazon-walmart-netflix-face-15-minute-customer-service-deadline-ai-chatbot?.tsrc=rss",
+        "title": "Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?",
+        "link": "https://www.fool.com/investing/2026/12/25/alphabet-vs-amazon-which-ai-giant-is-the-better-buy-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-25T00:00:00.000Z"
+        "publishedAt": "2026-12-25T14:26:01.000Z"
       },
       {
-        "title": "If You Invest $1,000 in Amazon Stock Right Now, Here's What It Could Be Worth in 2036.",
-        "link": "https://www.fool.com/investing/2026/12/24/if-you-invest-usd1-000-in-amazon-stock-right-now-here-s-what-it-could-be-worth-in-2036/?.tsrc=rss",
+        "title": "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It?",
+        "link": "https://www.ibtimes.com/big-tech-ai-spending-free-cash-flow-decline-3811203?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T18:39:02.000Z"
+        "publishedAt": "2026-12-25T12:32:01.000Z"
       }
     ],
     "forecast": {
@@ -508,8 +508,8 @@
       "reasoning": "ราคา $274.21 อยู่เหนือค่าเฉลี่ย 20 วัน ($259.69) 5.6% · 5 วัน +5.7% · 1 เดือน +12.2%",
       "support": "$245.56",
       "resistance": "$275.60",
-      "keyNews": "Why Amazon ultimately had to drop 'Artificial,' the Sam Altman biopic",
-      "sourceUrl": "https://finance.yahoo.com/video/why-amazon-ultimately-had-to-drop-artificial-the-sam-altman-biopic-142756442.html?.tsrc=rss"
+      "keyNews": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once",
+      "sourceUrl": "https://247wallst.com/investing/2026/12/25/new-nancy-pelosi-a-congresswoman-just-disclosed-3013-stock-trades-at-once/?.tsrc=rss"
     }
   },
   "COIN": {
@@ -537,25 +537,25 @@
       101.72
     ],
     "marketTime": "2026-12-24T18:00:01.000Z",
-    "updatedAt": "2026-12-25T02:46:30.023Z",
+    "updatedAt": "2026-12-25T18:44:17.694Z",
     "news": [
       {
-        "title": "Former CFTC Chair: Nothing you do with money is private anymore",
-        "link": "https://finance.yahoo.com/video/former-cftc-chair-nothing-money-110000149.html?.tsrc=rss",
+        "title": "Coinbase confirms exploit",
+        "link": "https://www.thestreet.com/crypto/markets/coinbase-gets-hacked-on-christmas?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T11:00:00.000Z"
+        "publishedAt": "2026-12-25T17:38:39.000Z"
       },
       {
-        "title": "Coinbase Brings Prediction Markets to AI Agents, Enabling Automated Trades for US Users",
-        "link": "https://www.cryptoprowl.com/releases/coinbase-brings-prediction-markets-to-ai-agents-enabling-automated-trades-for-us-users-8539?.tsrc=rss",
+        "title": "Coinbase Hacked on Christmas Day, Loss Could Exceed Q3 Profit",
+        "link": "https://beincrypto.com/coinbase-christmas-hack-q3-profit/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T21:39:00.000Z"
+        "publishedAt": "2026-12-25T16:02:37.000Z"
       },
       {
-        "title": "Coinbase Stock Climbs Past $100, but Nearly Half Its Revenue Isn't Trading",
-        "link": "https://finance.yahoo.com/markets/crypto/articles/coinbase-stock-climbs-past-100-191716458.html?.tsrc=rss",
+        "title": "If an AI-built portfolio falls 40%, who is responsible? Coinbase, Robinhood, and Ulys differ",
+        "link": "https://finance.yahoo.com/markets/crypto/articles/ai-built-portfolio-falls-40-084600966.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T19:17:16.000Z"
+        "publishedAt": "2026-12-25T08:46:00.000Z"
       }
     ],
     "forecast": {
@@ -565,8 +565,8 @@
       "reasoning": "ราคา $101.72 อยู่เหนือค่าเฉลี่ย 20 วัน ($98.60) 3.2% · 5 วัน +9.5% · 1 เดือน -1.9%",
       "support": "$84.70",
       "resistance": "$113.62",
-      "keyNews": "Former CFTC Chair: Nothing you do with money is private anymore",
-      "sourceUrl": "https://finance.yahoo.com/video/former-cftc-chair-nothing-money-110000149.html?.tsrc=rss"
+      "keyNews": "Coinbase confirms exploit",
+      "sourceUrl": "https://www.thestreet.com/crypto/markets/coinbase-gets-hacked-on-christmas?.tsrc=rss"
     }
   },
   "ARM": {
@@ -577,7 +577,7 @@
     "change24h": -1.5,
     "changeAmount": -2.81,
     "high24h": 187.08,
-    "low24h": 183.42,
+    "low24h": 183.35,
     "change5d": -4.06,
     "change1m": 14.41,
     "sma5": 190.39,
@@ -594,7 +594,7 @@
       184.79
     ],
     "marketTime": "2026-12-24T18:00:01.000Z",
-    "updatedAt": "2026-12-25T02:46:30.227Z",
+    "updatedAt": "2026-12-25T18:44:17.918Z",
     "news": [
       {
         "title": "Can Arm Holdings' Royalty Growth Usher in a New Era of Expansion?",
@@ -603,16 +603,16 @@
         "publishedAt": "2026-12-24T17:57:00.000Z"
       },
       {
-        "title": "SoftBank CEO Masayoshi Son Sees AI Industry Growing 50-Fold By 2040, Says Arm Holdings Has ‘Great Opportunity’ In Chips",
-        "link": "https://stocktwits.com/news-articles/markets/equity/softbank-ceo-masayoshi-son-sees-ai-industry-growing-50-fold-by-2040-says-arm-holdings-has-great-opportunity-in-chips/cNdKnK3Rae1?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-23T13:10:43.000Z"
-      },
-      {
         "title": "Nvidia Has a Stronger Profit Shield Against a Brutal Slump",
         "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stronger-profit-shield-against-134143661.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "publishedAt": "2026-12-24T13:41:43.000Z"
+      },
+      {
+        "title": "Sam Altman Wants a Federal Agency to Cap How Smart AI Can Get",
+        "link": "https://247wallst.com/investing/2026/12/24/sam-altman-wants-a-federal-agency-to-cap-how-smart-ai-can-get/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-24T15:23:52.000Z"
       }
     ],
     "forecast": {
@@ -651,8 +651,14 @@
       57.07
     ],
     "marketTime": "2026-12-24T18:00:01.000Z",
-    "updatedAt": "2026-12-25T02:46:30.448Z",
+    "updatedAt": "2026-12-25T18:44:18.203Z",
     "news": [
+      {
+        "title": "The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash",
+        "link": "https://247wallst.com/investing/2026/12/25/the-brutal-choice-between-intel-and-broadcom-burn-20b-in-concrete-or-print-45-3b-in-cash/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-25T13:49:31.000Z"
+      },
       {
         "title": "Intel Has Up to $22 Billion in AI Chip Commitments. Can It Deliver?",
         "link": "https://finance.yahoo.com/technology/ai/articles/intel-22-billion-ai-chip-191748293.html?.tsrc=rss",
@@ -664,12 +670,6 @@
         "link": "https://finance.yahoo.com/technology/ai/articles/intels-upcoming-d270-gpu-meet-125900511.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "publishedAt": "2026-12-24T12:59:00.000Z"
-      },
-      {
-        "title": "Intel Has 72% of Its Stock Portfolio in Mobileye Global. The Stock Has Tumbled 36% Since Sept. 30",
-        "link": "https://www.tikr.com/blog/intel-mobileye-stock-13f-stake?ref=yahoofinance&tlnk=yf-261224-2w26jw86&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T10:55:34.000Z"
       }
     ],
     "forecast": {
@@ -679,8 +679,8 @@
       "reasoning": "ราคา $57.07 อยู่ใต้ค่าเฉลี่ย 20 วัน ($57.15) 0.1% · 5 วัน -2.6% · 1 เดือน +4.8%",
       "support": "$51.28",
       "resistance": "$63.92",
-      "keyNews": "Intel Has Up to $22 Billion in AI Chip Commitments. Can It Deliver?",
-      "sourceUrl": "https://finance.yahoo.com/technology/ai/articles/intel-22-billion-ai-chip-191748293.html?.tsrc=rss"
+      "keyNews": "The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash",
+      "sourceUrl": "https://247wallst.com/investing/2026/12/25/the-brutal-choice-between-intel-and-broadcom-burn-20b-in-concrete-or-print-45-3b-in-cash/?.tsrc=rss"
     }
   },
   "NFLX": {
@@ -708,14 +708,8 @@
       65.59
     ],
     "marketTime": "2026-12-24T18:00:00.000Z",
-    "updatedAt": "2026-12-25T02:46:30.650Z",
+    "updatedAt": "2026-12-25T18:44:18.435Z",
     "news": [
-      {
-        "title": "Everything that's gone wrong for Netflix this year",
-        "link": "https://finance.yahoo.com/markets/stocks/article/everything-thats-gone-wrong-for-netflix-this-year-165103693.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T16:51:03.000Z"
-      },
       {
         "title": "Netflix Stock Fell 33% in 2026. Is It Finally a Buy?",
         "link": "https://www.fool.com/investing/2026/12/24/netflix-stock-fell-33-in-2026-is-it-finally-a-buy/?.tsrc=rss",
@@ -727,6 +721,12 @@
         "link": "https://www.fool.com/investing/2026/12/24/is-netflix-stock-cheap-right-now/?.tsrc=rss",
         "source": "Yahoo Finance",
         "publishedAt": "2026-12-24T20:11:01.000Z"
+      },
+      {
+        "title": "Netflix World Cup deal sparks 'paywall' backlash in Washington",
+        "link": "https://www.thestreet.com/entertainment/netflix-world-cup-paywall-backlash-washington?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-24T17:33:00.000Z"
       }
     ],
     "forecast": {
@@ -736,8 +736,8 @@
       "reasoning": "ราคา $65.59 อยู่เหนือค่าเฉลี่ย 20 วัน ($60.90) 7.7% · 5 วัน +8.4% · 1 เดือน +10.4%",
       "support": "$57.93",
       "resistance": "$65.75",
-      "keyNews": "Everything that's gone wrong for Netflix this year",
-      "sourceUrl": "https://finance.yahoo.com/markets/stocks/article/everything-thats-gone-wrong-for-netflix-this-year-165103693.html?.tsrc=rss"
+      "keyNews": "Netflix Stock Fell 33% in 2026. Is It Finally a Buy?",
+      "sourceUrl": "https://www.fool.com/investing/2026/12/24/netflix-stock-fell-33-in-2026-is-it-finally-a-buy/?.tsrc=rss"
     }
   },
   "TSM": {
@@ -765,7 +765,7 @@
       348.11
     ],
     "marketTime": "2026-12-24T18:00:02.000Z",
-    "updatedAt": "2026-12-25T02:46:30.869Z",
+    "updatedAt": "2026-12-25T18:44:18.673Z",
     "news": [
       {
         "title": "Cathie Wood Loads Up on TSMC Stock, Cuts Anthropic Stake",
@@ -801,256 +801,256 @@
     "symbol": "BTC-USD",
     "name": "Bitcoin",
     "group": "crypto",
-    "price": 49483,
-    "change24h": 5.29,
-    "changeAmount": 2484.21,
-    "high24h": 49562.06,
+    "price": 49455.74,
+    "change24h": 0.55,
+    "changeAmount": 268.24,
+    "high24h": 50582.84,
     "low24h": 49099.43,
-    "change5d": 5.18,
-    "change1m": -18.04,
-    "sma5": 47171.19,
-    "sma20": 46542.05,
-    "low20": 40863.93,
+    "change5d": 6.57,
+    "change1m": -18.09,
+    "sma5": 47721.97,
+    "sma20": 46849.15,
+    "low20": 42477.93,
     "high20": 51023.45,
     "sparkline": [
-      45702.83,
       47046.84,
       46406.33,
       44984.32,
       47983.52,
       46998.79,
-      49483
+      49187.5,
+      49455.74
     ],
-    "marketTime": "2026-12-25T02:46:24.000Z",
-    "updatedAt": "2026-12-25T02:46:31.066Z",
+    "marketTime": "2026-12-25T18:44:15.000Z",
+    "updatedAt": "2026-12-25T18:44:18.897Z",
     "news": [
       {
-        "title": "Bitcoin’s Worst Nightmare: Satoshi’s Return and a $52 Billion Paradox",
-        "link": "https://beincrypto.com/satoshi-bitcoin-52-billion-paradox/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+        "title": "'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls",
+        "link": "https://www.fool.com/investing/2026/12/25/shark-tank-star-kevin-o-leary-just-issued-a-blunt-warning-to-the-bitcoin-bulls/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-25T00:30:53.000Z"
+        "publishedAt": "2026-12-25T18:03:01.000Z"
       },
       {
-        "title": "How Two Bitcoin Address Types Could Revive the Fight Over Satoshi’s Coins",
-        "link": "https://unchainedcrypto.com/how-two-bitcoin-address-types-could-revive-the-fight-over-satoshis-coins/?.tsrc=rss",
+        "title": "Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like?",
+        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/25/bitcoin-has-lost-nearly-half-its-value-in-2026-what-could-2027-look-like/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-25T00:15:00.000Z"
+        "publishedAt": "2026-12-25T17:53:52.000Z"
       },
       {
-        "title": "Analyst spots bullish Bitcoin signal after 2 months",
-        "link": "https://www.thestreet.com/crypto/markets/analyst-spots-bullish-bitcoin-signal-after-2-months?.tsrc=rss",
+        "title": "Prediction: Can XRP Recover Its 2026 Losses in 2027?",
+        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/25/prediction-can-xrp-recover-its-2026-losses-in-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T23:00:00.000Z"
+        "publishedAt": "2026-12-25T17:01:38.000Z"
       }
     ],
     "forecast": {
       "direction": "bullish",
       "signalLabel": "แนวโน้มขาขึ้น (Uptrend)",
-      "confidence": 78,
-      "reasoning": "ราคา $49,483 อยู่เหนือค่าเฉลี่ย 20 วัน ($46,542) 6.3% · 5 วัน +5.2% · 1 เดือน -18.0%",
-      "support": "$40,864",
+      "confidence": 77,
+      "reasoning": "ราคา $49,456 อยู่เหนือค่าเฉลี่ย 20 วัน ($46,849) 5.6% · 5 วัน +6.6% · 1 เดือน -18.1%",
+      "support": "$42,478",
       "resistance": "$51,023",
-      "keyNews": "Bitcoin’s Worst Nightmare: Satoshi’s Return and a $52 Billion Paradox",
-      "sourceUrl": "https://beincrypto.com/satoshi-bitcoin-52-billion-paradox/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+      "keyNews": "'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls",
+      "sourceUrl": "https://www.fool.com/investing/2026/12/25/shark-tank-star-kevin-o-leary-just-issued-a-blunt-warning-to-the-bitcoin-bulls/?.tsrc=rss"
     }
   },
   "BTC": {
     "symbol": "BTC-USD",
     "name": "Bitcoin",
     "group": "crypto",
-    "price": 49483,
-    "change24h": 5.29,
-    "changeAmount": 2484.21,
-    "high24h": 49562.06,
+    "price": 49455.74,
+    "change24h": 0.55,
+    "changeAmount": 268.24,
+    "high24h": 50582.84,
     "low24h": 49099.43,
-    "change5d": 5.18,
-    "change1m": -18.04,
-    "sma5": 47171.19,
-    "sma20": 46542.05,
-    "low20": 40863.93,
+    "change5d": 6.57,
+    "change1m": -18.09,
+    "sma5": 47721.97,
+    "sma20": 46849.15,
+    "low20": 42477.93,
     "high20": 51023.45,
     "sparkline": [
-      45702.83,
       47046.84,
       46406.33,
       44984.32,
       47983.52,
       46998.79,
-      49483
+      49187.5,
+      49455.74
     ],
-    "marketTime": "2026-12-25T02:46:24.000Z",
-    "updatedAt": "2026-12-25T02:46:31.066Z",
+    "marketTime": "2026-12-25T18:44:15.000Z",
+    "updatedAt": "2026-12-25T18:44:18.897Z",
     "news": [
       {
-        "title": "Bitcoin’s Worst Nightmare: Satoshi’s Return and a $52 Billion Paradox",
-        "link": "https://beincrypto.com/satoshi-bitcoin-52-billion-paradox/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+        "title": "'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls",
+        "link": "https://www.fool.com/investing/2026/12/25/shark-tank-star-kevin-o-leary-just-issued-a-blunt-warning-to-the-bitcoin-bulls/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-25T00:30:53.000Z"
+        "publishedAt": "2026-12-25T18:03:01.000Z"
       },
       {
-        "title": "How Two Bitcoin Address Types Could Revive the Fight Over Satoshi’s Coins",
-        "link": "https://unchainedcrypto.com/how-two-bitcoin-address-types-could-revive-the-fight-over-satoshis-coins/?.tsrc=rss",
+        "title": "Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like?",
+        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/25/bitcoin-has-lost-nearly-half-its-value-in-2026-what-could-2027-look-like/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-25T00:15:00.000Z"
+        "publishedAt": "2026-12-25T17:53:52.000Z"
       },
       {
-        "title": "Analyst spots bullish Bitcoin signal after 2 months",
-        "link": "https://www.thestreet.com/crypto/markets/analyst-spots-bullish-bitcoin-signal-after-2-months?.tsrc=rss",
+        "title": "Prediction: Can XRP Recover Its 2026 Losses in 2027?",
+        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/25/prediction-can-xrp-recover-its-2026-losses-in-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T23:00:00.000Z"
+        "publishedAt": "2026-12-25T17:01:38.000Z"
       }
     ],
     "forecast": {
       "direction": "bullish",
       "signalLabel": "แนวโน้มขาขึ้น (Uptrend)",
-      "confidence": 78,
-      "reasoning": "ราคา $49,483 อยู่เหนือค่าเฉลี่ย 20 วัน ($46,542) 6.3% · 5 วัน +5.2% · 1 เดือน -18.0%",
-      "support": "$40,864",
+      "confidence": 77,
+      "reasoning": "ราคา $49,456 อยู่เหนือค่าเฉลี่ย 20 วัน ($46,849) 5.6% · 5 วัน +6.6% · 1 เดือน -18.1%",
+      "support": "$42,478",
       "resistance": "$51,023",
-      "keyNews": "Bitcoin’s Worst Nightmare: Satoshi’s Return and a $52 Billion Paradox",
-      "sourceUrl": "https://beincrypto.com/satoshi-bitcoin-52-billion-paradox/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+      "keyNews": "'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls",
+      "sourceUrl": "https://www.fool.com/investing/2026/12/25/shark-tank-star-kevin-o-leary-just-issued-a-blunt-warning-to-the-bitcoin-bulls/?.tsrc=rss"
     }
   },
   "ETH-USD": {
     "symbol": "ETH-USD",
     "name": "Ethereum",
     "group": "crypto",
-    "price": 1566.37,
-    "change24h": 2.77,
-    "changeAmount": 42.26,
-    "high24h": 1570.91,
+    "price": 1575.82,
+    "change24h": 1.01,
+    "changeAmount": 15.82,
+    "high24h": 1621.78,
     "low24h": 1555.71,
-    "change5d": 0.19,
-    "change1m": -7.36,
-    "sma5": 1532.26,
-    "sma20": 1463.01,
-    "low20": 1245.52,
-    "high20": 1588.08,
+    "change5d": 2.32,
+    "change1m": -6.8,
+    "sma5": 1538.12,
+    "sma20": 1475.09,
+    "low20": 1303.34,
+    "high20": 1621.78,
     "sparkline": [
-      1514.79,
       1563.36,
       1540.16,
       1485.67,
       1545.01,
       1524.11,
-      1566.37
+      1560,
+      1575.82
     ],
-    "marketTime": "2026-12-25T02:46:26.000Z",
-    "updatedAt": "2026-12-25T02:46:31.269Z",
+    "marketTime": "2026-12-25T18:44:14.000Z",
+    "updatedAt": "2026-12-25T18:44:19.124Z",
     "news": [
       {
-        "title": "Bitmine Immersion Technologies (BMNR) Stock May Be A Bargain Following Pay Package News",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/bitmine-immersion-technologies-bmnr-stock-001241985.html?.tsrc=rss",
+        "title": "Coinbase confirms exploit",
+        "link": "https://www.thestreet.com/crypto/markets/coinbase-gets-hacked-on-christmas?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-25T00:12:41.000Z"
+        "publishedAt": "2026-12-25T17:38:39.000Z"
       },
       {
-        "title": "Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto",
-        "link": "https://www.fool.com/coverage/stock-market-today/2026/12/24/crypto-market-today-dec-24-bitcoin-ethereum-and-solana-climb-as-wall-street-s-holiday-optimism-spills-into-crypto/?.tsrc=rss",
+        "title": "Prediction: Can XRP Recover Its 2026 Losses in 2027?",
+        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/25/prediction-can-xrp-recover-its-2026-losses-in-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T22:41:22.000Z"
+        "publishedAt": "2026-12-25T17:01:38.000Z"
       },
       {
-        "title": "How Ethereum Control Will Impact Bitmine Immersion Technologies (BMNR) Investors",
-        "link": "https://finance.yahoo.com/markets/crypto/articles/ethereum-control-impact-bitmine-immersion-221038677.html?.tsrc=rss",
+        "title": "Initia intends to cover losses from $3.5M exploit as its blockchain stays halted",
+        "link": "https://cryptonews.com/news/initia-exploit-shortfall-cover-chain-halted/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T22:10:38.000Z"
+        "publishedAt": "2026-12-25T16:13:06.000Z"
       }
     ],
     "forecast": {
       "direction": "bullish",
       "signalLabel": "แนวโน้มขาขึ้น (Uptrend)",
-      "confidence": 74,
-      "reasoning": "ราคา $1,566 อยู่เหนือค่าเฉลี่ย 20 วัน ($1,463) 7.1% · 5 วัน +0.2% · 1 เดือน -7.4%",
-      "support": "$1,246",
-      "resistance": "$1,588",
-      "keyNews": "Bitmine Immersion Technologies (BMNR) Stock May Be A Bargain Following Pay Package News",
-      "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/bitmine-immersion-technologies-bmnr-stock-001241985.html?.tsrc=rss"
+      "confidence": 76,
+      "reasoning": "ราคา $1,576 อยู่เหนือค่าเฉลี่ย 20 วัน ($1,475) 6.8% · 5 วัน +2.3% · 1 เดือน -6.8%",
+      "support": "$1,303",
+      "resistance": "$1,622",
+      "keyNews": "Coinbase confirms exploit",
+      "sourceUrl": "https://www.thestreet.com/crypto/markets/coinbase-gets-hacked-on-christmas?.tsrc=rss"
     }
   },
   "ETH": {
     "symbol": "ETH-USD",
     "name": "Ethereum",
     "group": "crypto",
-    "price": 1566.37,
-    "change24h": 2.77,
-    "changeAmount": 42.26,
-    "high24h": 1570.91,
+    "price": 1575.82,
+    "change24h": 1.01,
+    "changeAmount": 15.82,
+    "high24h": 1621.78,
     "low24h": 1555.71,
-    "change5d": 0.19,
-    "change1m": -7.36,
-    "sma5": 1532.26,
-    "sma20": 1463.01,
-    "low20": 1245.52,
-    "high20": 1588.08,
+    "change5d": 2.32,
+    "change1m": -6.8,
+    "sma5": 1538.12,
+    "sma20": 1475.09,
+    "low20": 1303.34,
+    "high20": 1621.78,
     "sparkline": [
-      1514.79,
       1563.36,
       1540.16,
       1485.67,
       1545.01,
       1524.11,
-      1566.37
+      1560,
+      1575.82
     ],
-    "marketTime": "2026-12-25T02:46:26.000Z",
-    "updatedAt": "2026-12-25T02:46:31.269Z",
+    "marketTime": "2026-12-25T18:44:14.000Z",
+    "updatedAt": "2026-12-25T18:44:19.124Z",
     "news": [
       {
-        "title": "Bitmine Immersion Technologies (BMNR) Stock May Be A Bargain Following Pay Package News",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/bitmine-immersion-technologies-bmnr-stock-001241985.html?.tsrc=rss",
+        "title": "Coinbase confirms exploit",
+        "link": "https://www.thestreet.com/crypto/markets/coinbase-gets-hacked-on-christmas?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-25T00:12:41.000Z"
+        "publishedAt": "2026-12-25T17:38:39.000Z"
       },
       {
-        "title": "Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto",
-        "link": "https://www.fool.com/coverage/stock-market-today/2026/12/24/crypto-market-today-dec-24-bitcoin-ethereum-and-solana-climb-as-wall-street-s-holiday-optimism-spills-into-crypto/?.tsrc=rss",
+        "title": "Prediction: Can XRP Recover Its 2026 Losses in 2027?",
+        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/25/prediction-can-xrp-recover-its-2026-losses-in-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T22:41:22.000Z"
+        "publishedAt": "2026-12-25T17:01:38.000Z"
       },
       {
-        "title": "How Ethereum Control Will Impact Bitmine Immersion Technologies (BMNR) Investors",
-        "link": "https://finance.yahoo.com/markets/crypto/articles/ethereum-control-impact-bitmine-immersion-221038677.html?.tsrc=rss",
+        "title": "Initia intends to cover losses from $3.5M exploit as its blockchain stays halted",
+        "link": "https://cryptonews.com/news/initia-exploit-shortfall-cover-chain-halted/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T22:10:38.000Z"
+        "publishedAt": "2026-12-25T16:13:06.000Z"
       }
     ],
     "forecast": {
       "direction": "bullish",
       "signalLabel": "แนวโน้มขาขึ้น (Uptrend)",
-      "confidence": 74,
-      "reasoning": "ราคา $1,566 อยู่เหนือค่าเฉลี่ย 20 วัน ($1,463) 7.1% · 5 วัน +0.2% · 1 เดือน -7.4%",
-      "support": "$1,246",
-      "resistance": "$1,588",
-      "keyNews": "Bitmine Immersion Technologies (BMNR) Stock May Be A Bargain Following Pay Package News",
-      "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/bitmine-immersion-technologies-bmnr-stock-001241985.html?.tsrc=rss"
+      "confidence": 76,
+      "reasoning": "ราคา $1,576 อยู่เหนือค่าเฉลี่ย 20 วัน ($1,475) 6.8% · 5 วัน +2.3% · 1 เดือน -6.8%",
+      "support": "$1,303",
+      "resistance": "$1,622",
+      "keyNews": "Coinbase confirms exploit",
+      "sourceUrl": "https://www.thestreet.com/crypto/markets/coinbase-gets-hacked-on-christmas?.tsrc=rss"
     }
   },
   "SOL-USD": {
     "symbol": "SOL-USD",
     "name": "Solana",
     "group": "crypto",
-    "price": 61.54,
-    "change24h": 4.05,
-    "changeAmount": 2.39,
-    "high24h": 61.56,
-    "low24h": 61.07,
-    "change5d": 2.09,
-    "change1m": -12.58,
-    "sma5": 59.71,
-    "sma20": 58.31,
+    "price": 61.08,
+    "change24h": -0.29,
+    "changeAmount": -0.18,
+    "high24h": 62.55,
+    "low24h": 60.79,
+    "change5d": 2.75,
+    "change1m": -13.23,
+    "sma5": 59.98,
+    "sma20": 58.52,
     "low20": 53,
     "high20": 63.2,
     "sparkline": [
-      57.69,
       60.28,
       59.44,
       58.01,
       60.41,
       59.15,
-      61.54
+      61.26,
+      61.08
     ],
-    "marketTime": "2026-12-25T02:46:23.000Z",
-    "updatedAt": "2026-12-25T02:46:31.471Z",
+    "marketTime": "2026-12-25T18:44:08.000Z",
+    "updatedAt": "2026-12-25T18:44:19.351Z",
     "news": [
       {
         "title": "Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto",
@@ -1074,8 +1074,8 @@
     "forecast": {
       "direction": "bullish",
       "signalLabel": "แนวโน้มขาขึ้น (Uptrend)",
-      "confidence": 70,
-      "reasoning": "ราคา $61.54 อยู่เหนือค่าเฉลี่ย 20 วัน ($58.31) 5.5% · 5 วัน +2.1% · 1 เดือน -12.6%",
+      "confidence": 67,
+      "reasoning": "ราคา $61.08 อยู่เหนือค่าเฉลี่ย 20 วัน ($58.52) 4.4% · 5 วัน +2.8% · 1 เดือน -13.2%",
       "support": "$53.00",
       "resistance": "$63.20",
       "keyNews": "Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto",
@@ -1086,28 +1086,28 @@
     "symbol": "SOL-USD",
     "name": "Solana",
     "group": "crypto",
-    "price": 61.54,
-    "change24h": 4.05,
-    "changeAmount": 2.39,
-    "high24h": 61.56,
-    "low24h": 61.07,
-    "change5d": 2.09,
-    "change1m": -12.58,
-    "sma5": 59.71,
-    "sma20": 58.31,
+    "price": 61.08,
+    "change24h": -0.29,
+    "changeAmount": -0.18,
+    "high24h": 62.55,
+    "low24h": 60.79,
+    "change5d": 2.75,
+    "change1m": -13.23,
+    "sma5": 59.98,
+    "sma20": 58.52,
     "low20": 53,
     "high20": 63.2,
     "sparkline": [
-      57.69,
       60.28,
       59.44,
       58.01,
       60.41,
       59.15,
-      61.54
+      61.26,
+      61.08
     ],
-    "marketTime": "2026-12-25T02:46:23.000Z",
-    "updatedAt": "2026-12-25T02:46:31.471Z",
+    "marketTime": "2026-12-25T18:44:08.000Z",
+    "updatedAt": "2026-12-25T18:44:19.351Z",
     "news": [
       {
         "title": "Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto",
@@ -1131,8 +1131,8 @@
     "forecast": {
       "direction": "bullish",
       "signalLabel": "แนวโน้มขาขึ้น (Uptrend)",
-      "confidence": 70,
-      "reasoning": "ราคา $61.54 อยู่เหนือค่าเฉลี่ย 20 วัน ($58.31) 5.5% · 5 วัน +2.1% · 1 เดือน -12.6%",
+      "confidence": 67,
+      "reasoning": "ราคา $61.08 อยู่เหนือค่าเฉลี่ย 20 วัน ($58.52) 4.4% · 5 วัน +2.8% · 1 เดือน -13.2%",
       "support": "$53.00",
       "resistance": "$63.20",
       "keyNews": "Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto",
@@ -1164,25 +1164,25 @@
       3646.7
     ],
     "marketTime": "2026-12-24T18:44:57.000Z",
-    "updatedAt": "2026-12-25T02:46:31.658Z",
+    "updatedAt": "2026-12-25T18:44:19.599Z",
     "news": [
       {
-        "title": "A 62-Year-Old Retiree Lost $80,565 on $500,000 in Stocks and Bonds in 2022. The Same Retiree With 10% in Gold Lost $7,670 Less, and His Gold Has Nearly Doubled Since",
-        "link": "https://247wallst.com/personal-finance/2026/12/24/a-62-year-old-retiree-lost-80565-on-500000-in-stocks-and-bonds-in-2022-the-same-retiree-with-10-in-gold-lost-7670-less-and-his-gold-has-nearly-doubled-since/?.tsrc=rss",
+        "title": "Gold Is Heading for Its Worst Year Since 2013—2 Ways to Play It in 2027",
+        "link": "https://www.marketbeat.com/articles/gold-is-heading-for-its-worst-year-since-2013-2-ways-to-play-it-in-2027/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T23:53:00.000Z"
+        "publishedAt": "2026-12-25T15:20:00.000Z"
       },
       {
-        "title": "1911 Gold Enters Into US$10 Million Gold Stream With Auramet, Including a Buyback Option",
-        "link": "https://finance.yahoo.com/news/1911-gold-enters-us-10-223900564.html?.tsrc=rss",
+        "title": "A Grandparent’s Guide to Giving Gold: Coins, ETF Shares or Nothing at All",
+        "link": "https://247wallst.com/personal-finance/2026/12/25/a-grandparents-guide-to-giving-gold-coins-etf-shares-or-nothing-at-all/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T22:39:00.000Z"
+        "publishedAt": "2026-12-25T15:00:49.000Z"
       },
       {
-        "title": "BC-Gold-Silver",
-        "link": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-silver-200013324.html?.tsrc=rss",
+        "title": "Gold Is Below $4,000 per Ounce Heading Into 2027. Should You Buy the SPDR Gold ETF Right Now?",
+        "link": "https://www.fool.com/investing/2026/12/25/gold-below-usd4-000-per-ounce-heading-2027-should-you-buy-spdr-gold-etf-now/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T20:00:13.000Z"
+        "publishedAt": "2026-12-25T13:51:02.000Z"
       }
     ],
     "forecast": {
@@ -1192,8 +1192,8 @@
       "reasoning": "ราคา $3,647 อยู่ใต้ค่าเฉลี่ย 20 วัน ($3,701) 1.5% · 5 วัน -2.4% · 1 เดือน +3.1%",
       "support": "$3,550",
       "resistance": "$3,881",
-      "keyNews": "A 62-Year-Old Retiree Lost $80,565 on $500,000 in Stocks and Bonds in 2022. The Same Retiree With 10% in Gold Lost $7,670 Less, and His Gold Has Nearly Doubled Since",
-      "sourceUrl": "https://247wallst.com/personal-finance/2026/12/24/a-62-year-old-retiree-lost-80565-on-500000-in-stocks-and-bonds-in-2022-the-same-retiree-with-10-in-gold-lost-7670-less-and-his-gold-has-nearly-doubled-since/?.tsrc=rss"
+      "keyNews": "Gold Is Heading for Its Worst Year Since 2013—2 Ways to Play It in 2027",
+      "sourceUrl": "https://www.marketbeat.com/articles/gold-is-heading-for-its-worst-year-since-2013-2-ways-to-play-it-in-2027/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
     }
   },
   "GC": {
@@ -1221,25 +1221,25 @@
       3646.7
     ],
     "marketTime": "2026-12-24T18:44:57.000Z",
-    "updatedAt": "2026-12-25T02:46:31.658Z",
+    "updatedAt": "2026-12-25T18:44:19.599Z",
     "news": [
       {
-        "title": "A 62-Year-Old Retiree Lost $80,565 on $500,000 in Stocks and Bonds in 2022. The Same Retiree With 10% in Gold Lost $7,670 Less, and His Gold Has Nearly Doubled Since",
-        "link": "https://247wallst.com/personal-finance/2026/12/24/a-62-year-old-retiree-lost-80565-on-500000-in-stocks-and-bonds-in-2022-the-same-retiree-with-10-in-gold-lost-7670-less-and-his-gold-has-nearly-doubled-since/?.tsrc=rss",
+        "title": "Gold Is Heading for Its Worst Year Since 2013—2 Ways to Play It in 2027",
+        "link": "https://www.marketbeat.com/articles/gold-is-heading-for-its-worst-year-since-2013-2-ways-to-play-it-in-2027/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T23:53:00.000Z"
+        "publishedAt": "2026-12-25T15:20:00.000Z"
       },
       {
-        "title": "1911 Gold Enters Into US$10 Million Gold Stream With Auramet, Including a Buyback Option",
-        "link": "https://finance.yahoo.com/news/1911-gold-enters-us-10-223900564.html?.tsrc=rss",
+        "title": "A Grandparent’s Guide to Giving Gold: Coins, ETF Shares or Nothing at All",
+        "link": "https://247wallst.com/personal-finance/2026/12/25/a-grandparents-guide-to-giving-gold-coins-etf-shares-or-nothing-at-all/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T22:39:00.000Z"
+        "publishedAt": "2026-12-25T15:00:49.000Z"
       },
       {
-        "title": "BC-Gold-Silver",
-        "link": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-silver-200013324.html?.tsrc=rss",
+        "title": "Gold Is Below $4,000 per Ounce Heading Into 2027. Should You Buy the SPDR Gold ETF Right Now?",
+        "link": "https://www.fool.com/investing/2026/12/25/gold-below-usd4-000-per-ounce-heading-2027-should-you-buy-spdr-gold-etf-now/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-24T20:00:13.000Z"
+        "publishedAt": "2026-12-25T13:51:02.000Z"
       }
     ],
     "forecast": {
@@ -1249,8 +1249,8 @@
       "reasoning": "ราคา $3,647 อยู่ใต้ค่าเฉลี่ย 20 วัน ($3,701) 1.5% · 5 วัน -2.4% · 1 เดือน +3.1%",
       "support": "$3,550",
       "resistance": "$3,881",
-      "keyNews": "A 62-Year-Old Retiree Lost $80,565 on $500,000 in Stocks and Bonds in 2022. The Same Retiree With 10% in Gold Lost $7,670 Less, and His Gold Has Nearly Doubled Since",
-      "sourceUrl": "https://247wallst.com/personal-finance/2026/12/24/a-62-year-old-retiree-lost-80565-on-500000-in-stocks-and-bonds-in-2022-the-same-retiree-with-10-in-gold-lost-7670-less-and-his-gold-has-nearly-doubled-since/?.tsrc=rss"
+      "keyNews": "Gold Is Heading for Its Worst Year Since 2013—2 Ways to Play It in 2027",
+      "sourceUrl": "https://www.marketbeat.com/articles/gold-is-heading-for-its-worst-year-since-2013-2-ways-to-play-it-in-2027/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
     }
   },
   "BZ=F": {
@@ -1278,7 +1278,7 @@
       88.22
     ],
     "marketTime": "2026-12-24T18:43:37.000Z",
-    "updatedAt": "2026-12-25T02:46:31.870Z",
+    "updatedAt": "2026-12-25T18:44:19.858Z",
     "news": [],
     "forecast": {
       "direction": "neutral",
@@ -1316,7 +1316,7 @@
       88.22
     ],
     "marketTime": "2026-12-24T18:43:37.000Z",
-    "updatedAt": "2026-12-25T02:46:31.870Z",
+    "updatedAt": "2026-12-25T18:44:19.858Z",
     "news": [],
     "forecast": {
       "direction": "neutral",
@@ -1333,30 +1333,30 @@
     "symbol": "^SET.BK",
     "name": "SET Index",
     "group": "thai-index",
-    "price": 1464.37,
-    "change24h": 0.75,
-    "changeAmount": 10.94,
-    "high24h": 1464.37,
-    "low24h": 1454.21,
+    "price": 1467.69,
+    "change24h": 0.23,
+    "changeAmount": 3.32,
+    "high24h": 1470.65,
+    "low24h": 1463.1,
     "change5d": 0,
     "change1m": 0,
-    "sma5": 1464.37,
-    "sma20": 1464.37,
-    "low20": 1454.21,
-    "high20": 1464.37,
+    "sma5": 1467.69,
+    "sma20": 1467.69,
+    "low20": 1463.1,
+    "high20": 1470.65,
     "sparkline": [
-      1464.37
+      1467.69
     ],
-    "marketTime": "2026-12-24T09:53:08.000Z",
-    "updatedAt": "2026-12-25T02:46:32.072Z",
+    "marketTime": "2026-12-25T09:53:34.000Z",
+    "updatedAt": "2026-12-25T18:44:20.082Z",
     "news": [],
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
       "confidence": 45,
-      "reasoning": "ราคา 1,464.37 จุด อยู่เหนือค่าเฉลี่ย 20 วัน (1,464.37 จุด) 0.0% · 5 วัน +0.0% · 1 เดือน +0.0%",
-      "support": "1,454.21 จุด",
-      "resistance": "1,464.37 จุด",
+      "reasoning": "ราคา 1,467.69 จุด อยู่เหนือค่าเฉลี่ย 20 วัน (1,467.69 จุด) 0.0% · 5 วัน +0.0% · 1 เดือน +0.0%",
+      "support": "1,463.10 จุด",
+      "resistance": "1,470.65 จุด",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
       "sourceUrl": "https://finance.yahoo.com/quote/%5ESET.BK"
     }
@@ -1365,30 +1365,30 @@
     "symbol": "^SET.BK",
     "name": "SET Index",
     "group": "thai-index",
-    "price": 1464.37,
-    "change24h": 0.75,
-    "changeAmount": 10.94,
-    "high24h": 1464.37,
-    "low24h": 1454.21,
+    "price": 1467.69,
+    "change24h": 0.23,
+    "changeAmount": 3.32,
+    "high24h": 1470.65,
+    "low24h": 1463.1,
     "change5d": 0,
     "change1m": 0,
-    "sma5": 1464.37,
-    "sma20": 1464.37,
-    "low20": 1454.21,
-    "high20": 1464.37,
+    "sma5": 1467.69,
+    "sma20": 1467.69,
+    "low20": 1463.1,
+    "high20": 1470.65,
     "sparkline": [
-      1464.37
+      1467.69
     ],
-    "marketTime": "2026-12-24T09:53:08.000Z",
-    "updatedAt": "2026-12-25T02:46:32.072Z",
+    "marketTime": "2026-12-25T09:53:34.000Z",
+    "updatedAt": "2026-12-25T18:44:20.082Z",
     "news": [],
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
       "confidence": 45,
-      "reasoning": "ราคา 1,464.37 จุด อยู่เหนือค่าเฉลี่ย 20 วัน (1,464.37 จุด) 0.0% · 5 วัน +0.0% · 1 เดือน +0.0%",
-      "support": "1,454.21 จุด",
-      "resistance": "1,464.37 จุด",
+      "reasoning": "ราคา 1,467.69 จุด อยู่เหนือค่าเฉลี่ย 20 วัน (1,467.69 จุด) 0.0% · 5 วัน +0.0% · 1 เดือน +0.0%",
+      "support": "1,463.10 จุด",
+      "resistance": "1,470.65 จุด",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
       "sourceUrl": "https://finance.yahoo.com/quote/%5ESET.BK"
     }
@@ -1397,15 +1397,15 @@
     "symbol": "DELTA.BK",
     "name": "DELTA",
     "group": "thai",
-    "price": 183.5,
-    "change24h": 2.8,
-    "changeAmount": 5,
-    "high24h": 183.5,
-    "low24h": 178.5,
-    "change5d": 3.67,
-    "change1m": 3.67,
-    "sma5": 178.6,
-    "sma20": 177.05,
+    "price": 190,
+    "change24h": 6.44,
+    "changeAmount": 11.5,
+    "high24h": 190,
+    "low24h": 183.5,
+    "change5d": 7.34,
+    "change1m": 11.44,
+    "sma5": 179.9,
+    "sma20": 177.39,
     "low20": 167,
     "high20": 192.5,
     "sparkline": [
@@ -1415,16 +1415,16 @@
       180.5,
       177,
       178.5,
-      183.5
+      190
     ],
-    "marketTime": "2026-12-24T09:39:05.000Z",
-    "updatedAt": "2026-12-25T02:46:32.297Z",
+    "marketTime": "2026-12-25T09:38:59.000Z",
+    "updatedAt": "2026-12-25T18:44:20.321Z",
     "news": [],
     "forecast": {
       "direction": "bullish",
       "signalLabel": "แนวโน้มขาขึ้น (Uptrend)",
-      "confidence": 65,
-      "reasoning": "ราคา 183.50 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (177.05 บาท) 3.6% · 5 วัน +3.7% · 1 เดือน +3.7%",
+      "confidence": 84,
+      "reasoning": "ราคา 190.00 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (177.39 บาท) 7.1% · 5 วัน +7.3% · 1 เดือน +11.4%",
       "support": "167.00 บาท",
       "resistance": "192.50 บาท",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
@@ -1435,15 +1435,15 @@
     "symbol": "DELTA.BK",
     "name": "DELTA",
     "group": "thai",
-    "price": 183.5,
-    "change24h": 2.8,
-    "changeAmount": 5,
-    "high24h": 183.5,
-    "low24h": 178.5,
-    "change5d": 3.67,
-    "change1m": 3.67,
-    "sma5": 178.6,
-    "sma20": 177.05,
+    "price": 190,
+    "change24h": 6.44,
+    "changeAmount": 11.5,
+    "high24h": 190,
+    "low24h": 183.5,
+    "change5d": 7.34,
+    "change1m": 11.44,
+    "sma5": 179.9,
+    "sma20": 177.39,
     "low20": 167,
     "high20": 192.5,
     "sparkline": [
@@ -1453,16 +1453,16 @@
       180.5,
       177,
       178.5,
-      183.5
+      190
     ],
-    "marketTime": "2026-12-24T09:39:05.000Z",
-    "updatedAt": "2026-12-25T02:46:32.297Z",
+    "marketTime": "2026-12-25T09:38:59.000Z",
+    "updatedAt": "2026-12-25T18:44:20.321Z",
     "news": [],
     "forecast": {
       "direction": "bullish",
       "signalLabel": "แนวโน้มขาขึ้น (Uptrend)",
-      "confidence": 65,
-      "reasoning": "ราคา 183.50 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (177.05 บาท) 3.6% · 5 วัน +3.7% · 1 เดือน +3.7%",
+      "confidence": 84,
+      "reasoning": "ราคา 190.00 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (177.39 บาท) 7.1% · 5 วัน +7.3% · 1 เดือน +11.4%",
       "support": "167.00 บาท",
       "resistance": "192.50 บาท",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
@@ -1473,15 +1473,15 @@
     "symbol": "PTT.BK",
     "name": "PTT",
     "group": "thai",
-    "price": 38,
-    "change24h": -0.52,
-    "changeAmount": -0.2,
+    "price": 38.1,
+    "change24h": -0.26,
+    "changeAmount": -0.1,
     "high24h": 38.2,
-    "low24h": 38,
-    "change5d": 1.88,
-    "change1m": 1.88,
-    "sma5": 37.98,
-    "sma20": 37.84,
+    "low24h": 37.9,
+    "change5d": 2.14,
+    "change1m": 2.97,
+    "sma5": 38,
+    "sma20": 37.87,
     "low20": 37,
     "high20": 38.6,
     "sparkline": [
@@ -1491,16 +1491,16 @@
       37.9,
       38.2,
       38.2,
-      38
+      38.1
     ],
-    "marketTime": "2026-12-24T09:39:05.000Z",
-    "updatedAt": "2026-12-25T02:46:32.526Z",
+    "marketTime": "2026-12-25T09:38:59.000Z",
+    "updatedAt": "2026-12-25T18:44:20.566Z",
     "news": [],
     "forecast": {
       "direction": "bullish",
       "signalLabel": "แนวโน้มขาขึ้น (Uptrend)",
-      "confidence": 50,
-      "reasoning": "ราคา 38.00 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (37.84 บาท) 0.4% · 5 วัน +1.9% · 1 เดือน +1.9%",
+      "confidence": 51,
+      "reasoning": "ราคา 38.10 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (37.87 บาท) 0.6% · 5 วัน +2.1% · 1 เดือน +3.0%",
       "support": "37.00 บาท",
       "resistance": "38.60 บาท",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
@@ -1511,15 +1511,15 @@
     "symbol": "PTT.BK",
     "name": "PTT",
     "group": "thai",
-    "price": 38,
-    "change24h": -0.52,
-    "changeAmount": -0.2,
+    "price": 38.1,
+    "change24h": -0.26,
+    "changeAmount": -0.1,
     "high24h": 38.2,
-    "low24h": 38,
-    "change5d": 1.88,
-    "change1m": 1.88,
-    "sma5": 37.98,
-    "sma20": 37.84,
+    "low24h": 37.9,
+    "change5d": 2.14,
+    "change1m": 2.97,
+    "sma5": 38,
+    "sma20": 37.87,
     "low20": 37,
     "high20": 38.6,
     "sparkline": [
@@ -1529,16 +1529,16 @@
       37.9,
       38.2,
       38.2,
-      38
+      38.1
     ],
-    "marketTime": "2026-12-24T09:39:05.000Z",
-    "updatedAt": "2026-12-25T02:46:32.526Z",
+    "marketTime": "2026-12-25T09:38:59.000Z",
+    "updatedAt": "2026-12-25T18:44:20.566Z",
     "news": [],
     "forecast": {
       "direction": "bullish",
       "signalLabel": "แนวโน้มขาขึ้น (Uptrend)",
-      "confidence": 50,
-      "reasoning": "ราคา 38.00 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (37.84 บาท) 0.4% · 5 วัน +1.9% · 1 เดือน +1.9%",
+      "confidence": 51,
+      "reasoning": "ราคา 38.10 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (37.87 บาท) 0.6% · 5 วัน +2.1% · 1 เดือน +3.0%",
       "support": "37.00 บาท",
       "resistance": "38.60 บาท",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
@@ -1549,14 +1549,14 @@
     "symbol": "CPALL.BK",
     "name": "CPALL",
     "group": "thai",
-    "price": 51,
-    "change24h": 0.49,
-    "changeAmount": 0.25,
+    "price": 50.75,
+    "change24h": 0,
+    "changeAmount": 0,
     "high24h": 51,
-    "low24h": 50.25,
-    "change5d": 0.49,
-    "change1m": 0.99,
-    "sma5": 50.75,
+    "low24h": 50.5,
+    "change5d": 0,
+    "change1m": 0,
+    "sma5": 50.7,
     "sma20": 50.76,
     "low20": 49.3,
     "high20": 51.5,
@@ -1567,16 +1567,16 @@
       50.5,
       51,
       50.75,
-      51
+      50.75
     ],
-    "marketTime": "2026-12-24T09:39:05.000Z",
-    "updatedAt": "2026-12-25T02:46:32.744Z",
+    "marketTime": "2026-12-25T09:38:59.000Z",
+    "updatedAt": "2026-12-25T18:44:20.803Z",
     "news": [],
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
-      "confidence": 48,
-      "reasoning": "ราคา 51.00 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (50.76 บาท) 0.5% · 5 วัน +0.5% · 1 เดือน +1.0%",
+      "confidence": 45,
+      "reasoning": "ราคา 50.75 บาท อยู่ใต้ค่าเฉลี่ย 20 วัน (50.76 บาท) 0.0% · 5 วัน +0.0% · 1 เดือน +0.0%",
       "support": "49.30 บาท",
       "resistance": "51.50 บาท",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
@@ -1587,14 +1587,14 @@
     "symbol": "CPALL.BK",
     "name": "CPALL",
     "group": "thai",
-    "price": 51,
-    "change24h": 0.49,
-    "changeAmount": 0.25,
+    "price": 50.75,
+    "change24h": 0,
+    "changeAmount": 0,
     "high24h": 51,
-    "low24h": 50.25,
-    "change5d": 0.49,
-    "change1m": 0.99,
-    "sma5": 50.75,
+    "low24h": 50.5,
+    "change5d": 0,
+    "change1m": 0,
+    "sma5": 50.7,
     "sma20": 50.76,
     "low20": 49.3,
     "high20": 51.5,
@@ -1605,16 +1605,16 @@
       50.5,
       51,
       50.75,
-      51
+      50.75
     ],
-    "marketTime": "2026-12-24T09:39:05.000Z",
-    "updatedAt": "2026-12-25T02:46:32.744Z",
+    "marketTime": "2026-12-25T09:38:59.000Z",
+    "updatedAt": "2026-12-25T18:44:20.803Z",
     "news": [],
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
-      "confidence": 48,
-      "reasoning": "ราคา 51.00 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (50.76 บาท) 0.5% · 5 วัน +0.5% · 1 เดือน +1.0%",
+      "confidence": 45,
+      "reasoning": "ราคา 50.75 บาท อยู่ใต้ค่าเฉลี่ย 20 วัน (50.76 บาท) 0.0% · 5 วัน +0.0% · 1 เดือน +0.0%",
       "support": "49.30 บาท",
       "resistance": "51.50 บาท",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
@@ -1625,15 +1625,15 @@
     "symbol": "ADVANC.BK",
     "name": "ADVANC",
     "group": "thai",
-    "price": 342,
-    "change24h": 0.88,
-    "changeAmount": 3,
+    "price": 340,
+    "change24h": 0.29,
+    "changeAmount": 1,
     "high24h": 342,
     "low24h": 339,
-    "change5d": 3.32,
-    "change1m": 3.01,
-    "sma5": 337,
-    "sma20": 333.15,
+    "change5d": 2.72,
+    "change1m": 2.72,
+    "sma5": 336.6,
+    "sma20": 333.11,
     "low20": 324,
     "high20": 342,
     "sparkline": [
@@ -1643,16 +1643,16 @@
       336,
       338,
       339,
-      342
+      340
     ],
-    "marketTime": "2026-12-24T09:39:05.000Z",
-    "updatedAt": "2026-12-25T02:46:32.965Z",
+    "marketTime": "2026-12-25T09:38:59.000Z",
+    "updatedAt": "2026-12-25T18:44:21.043Z",
     "news": [],
     "forecast": {
       "direction": "bullish",
       "signalLabel": "แนวโน้มขาขึ้น (Uptrend)",
-      "confidence": 61,
-      "reasoning": "ราคา 342.00 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (333.15 บาท) 2.7% · 5 วัน +3.3% · 1 เดือน +3.0%",
+      "confidence": 57,
+      "reasoning": "ราคา 340.00 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (333.11 บาท) 2.1% · 5 วัน +2.7% · 1 เดือน +2.7%",
       "support": "324.00 บาท",
       "resistance": "342.00 บาท",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
@@ -1663,15 +1663,15 @@
     "symbol": "ADVANC.BK",
     "name": "ADVANC",
     "group": "thai",
-    "price": 342,
-    "change24h": 0.88,
-    "changeAmount": 3,
+    "price": 340,
+    "change24h": 0.29,
+    "changeAmount": 1,
     "high24h": 342,
     "low24h": 339,
-    "change5d": 3.32,
-    "change1m": 3.01,
-    "sma5": 337,
-    "sma20": 333.15,
+    "change5d": 2.72,
+    "change1m": 2.72,
+    "sma5": 336.6,
+    "sma20": 333.11,
     "low20": 324,
     "high20": 342,
     "sparkline": [
@@ -1681,16 +1681,16 @@
       336,
       338,
       339,
-      342
+      340
     ],
-    "marketTime": "2026-12-24T09:39:05.000Z",
-    "updatedAt": "2026-12-25T02:46:32.965Z",
+    "marketTime": "2026-12-25T09:38:59.000Z",
+    "updatedAt": "2026-12-25T18:44:21.043Z",
     "news": [],
     "forecast": {
       "direction": "bullish",
       "signalLabel": "แนวโน้มขาขึ้น (Uptrend)",
-      "confidence": 61,
-      "reasoning": "ราคา 342.00 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (333.15 บาท) 2.7% · 5 วัน +3.3% · 1 เดือน +3.0%",
+      "confidence": 57,
+      "reasoning": "ราคา 340.00 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (333.11 บาท) 2.1% · 5 วัน +2.7% · 1 เดือน +2.7%",
       "support": "324.00 บาท",
       "resistance": "342.00 บาท",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
@@ -1704,12 +1704,12 @@
     "price": 251,
     "change24h": 1.21,
     "changeAmount": 3,
-    "high24h": 252,
-    "low24h": 248,
+    "high24h": 251,
+    "low24h": 249,
     "change5d": 3.29,
-    "change1m": 0,
+    "change1m": 1.62,
     "sma5": 247,
-    "sma20": 248.55,
+    "sma20": 248.42,
     "low20": 239,
     "high20": 255,
     "sparkline": [
@@ -1721,14 +1721,14 @@
       248,
       251
     ],
-    "marketTime": "2026-12-24T09:39:05.000Z",
-    "updatedAt": "2026-12-25T02:46:33.188Z",
+    "marketTime": "2026-12-25T09:38:59.000Z",
+    "updatedAt": "2026-12-25T18:44:21.285Z",
     "news": [],
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
       "confidence": 54,
-      "reasoning": "ราคา 251.00 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (248.55 บาท) 1.0% · 5 วัน +3.3% · 1 เดือน +0.0%",
+      "reasoning": "ราคา 251.00 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (248.42 บาท) 1.0% · 5 วัน +3.3% · 1 เดือน +1.6%",
       "support": "239.00 บาท",
       "resistance": "255.00 บาท",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
@@ -1742,12 +1742,12 @@
     "price": 251,
     "change24h": 1.21,
     "changeAmount": 3,
-    "high24h": 252,
-    "low24h": 248,
+    "high24h": 251,
+    "low24h": 249,
     "change5d": 3.29,
-    "change1m": 0,
+    "change1m": 1.62,
     "sma5": 247,
-    "sma20": 248.55,
+    "sma20": 248.42,
     "low20": 239,
     "high20": 255,
     "sparkline": [
@@ -1759,14 +1759,14 @@
       248,
       251
     ],
-    "marketTime": "2026-12-24T09:39:05.000Z",
-    "updatedAt": "2026-12-25T02:46:33.188Z",
+    "marketTime": "2026-12-25T09:38:59.000Z",
+    "updatedAt": "2026-12-25T18:44:21.285Z",
     "news": [],
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
       "confidence": 54,
-      "reasoning": "ราคา 251.00 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (248.55 บาท) 1.0% · 5 วัน +3.3% · 1 เดือน +0.0%",
+      "reasoning": "ราคา 251.00 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (248.42 บาท) 1.0% · 5 วัน +3.3% · 1 เดือน +1.6%",
       "support": "239.00 บาท",
       "resistance": "255.00 บาท",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
@@ -1781,11 +1781,11 @@
     "change24h": 1.63,
     "changeAmount": 2.5,
     "high24h": 156.5,
-    "low24h": 154.5,
+    "low24h": 155,
     "change5d": 3.65,
-    "change1m": 1.3,
+    "change1m": 2.63,
     "sma5": 153.4,
-    "sma20": 153.57,
+    "sma20": 153.55,
     "low20": 149.5,
     "high20": 156.5,
     "sparkline": [
@@ -1797,14 +1797,14 @@
       153.5,
       156
     ],
-    "marketTime": "2026-12-24T09:39:05.000Z",
-    "updatedAt": "2026-12-25T02:46:33.395Z",
+    "marketTime": "2026-12-25T09:38:59.000Z",
+    "updatedAt": "2026-12-25T18:44:21.512Z",
     "news": [],
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
       "confidence": 57,
-      "reasoning": "ราคา 156.00 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (153.57 บาท) 1.6% · 5 วัน +3.6% · 1 เดือน +1.3%",
+      "reasoning": "ราคา 156.00 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (153.55 บาท) 1.6% · 5 วัน +3.6% · 1 เดือน +2.6%",
       "support": "149.50 บาท",
       "resistance": "156.50 บาท",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
@@ -1819,11 +1819,11 @@
     "change24h": 1.63,
     "changeAmount": 2.5,
     "high24h": 156.5,
-    "low24h": 154.5,
+    "low24h": 155,
     "change5d": 3.65,
-    "change1m": 1.3,
+    "change1m": 2.63,
     "sma5": 153.4,
-    "sma20": 153.57,
+    "sma20": 153.55,
     "low20": 149.5,
     "high20": 156.5,
     "sparkline": [
@@ -1835,14 +1835,14 @@
       153.5,
       156
     ],
-    "marketTime": "2026-12-24T09:39:05.000Z",
-    "updatedAt": "2026-12-25T02:46:33.395Z",
+    "marketTime": "2026-12-25T09:38:59.000Z",
+    "updatedAt": "2026-12-25T18:44:21.512Z",
     "news": [],
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
       "confidence": 57,
-      "reasoning": "ราคา 156.00 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (153.57 บาท) 1.6% · 5 วัน +3.6% · 1 เดือน +1.3%",
+      "reasoning": "ราคา 156.00 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (153.55 บาท) 1.6% · 5 วัน +3.6% · 1 เดือน +2.6%",
       "support": "149.50 บาท",
       "resistance": "156.50 บาท",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
@@ -1853,17 +1853,17 @@
     "symbol": "AOT.BK",
     "name": "AOT",
     "group": "thai",
-    "price": 54,
-    "change24h": 0.93,
-    "changeAmount": 0.5,
+    "price": 53.5,
+    "change24h": 0,
+    "changeAmount": 0,
     "high24h": 54.25,
-    "low24h": 53.5,
-    "change5d": 0.47,
-    "change1m": -6.09,
-    "sma5": 53.55,
-    "sma20": 54.64,
+    "low24h": 53.25,
+    "change5d": -0.47,
+    "change1m": -4.89,
+    "sma5": 53.45,
+    "sma20": 54.46,
     "low20": 51.75,
-    "high20": 60,
+    "high20": 58.25,
     "sparkline": [
       54,
       53.75,
@@ -1871,18 +1871,18 @@
       53,
       53.5,
       53.5,
-      54
+      53.5
     ],
-    "marketTime": "2026-12-24T09:39:05.000Z",
-    "updatedAt": "2026-12-25T02:46:33.613Z",
+    "marketTime": "2026-12-25T09:38:59.000Z",
+    "updatedAt": "2026-12-25T18:44:21.748Z",
     "news": [],
     "forecast": {
-      "direction": "neutral",
-      "signalLabel": "แกว่งในกรอบ (Sideways)",
-      "confidence": 50,
-      "reasoning": "ราคา 54.00 บาท อยู่ใต้ค่าเฉลี่ย 20 วัน (54.64 บาท) 1.2% · 5 วัน +0.5% · 1 เดือน -6.1%",
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 53,
+      "reasoning": "ราคา 53.50 บาท อยู่ใต้ค่าเฉลี่ย 20 วัน (54.46 บาท) 1.8% · 5 วัน -0.5% · 1 เดือน -4.9%",
       "support": "51.75 บาท",
-      "resistance": "60.00 บาท",
+      "resistance": "58.25 บาท",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
       "sourceUrl": "https://finance.yahoo.com/quote/AOT.BK"
     }
@@ -1891,17 +1891,17 @@
     "symbol": "AOT.BK",
     "name": "AOT",
     "group": "thai",
-    "price": 54,
-    "change24h": 0.93,
-    "changeAmount": 0.5,
+    "price": 53.5,
+    "change24h": 0,
+    "changeAmount": 0,
     "high24h": 54.25,
-    "low24h": 53.5,
-    "change5d": 0.47,
-    "change1m": -6.09,
-    "sma5": 53.55,
-    "sma20": 54.64,
+    "low24h": 53.25,
+    "change5d": -0.47,
+    "change1m": -4.89,
+    "sma5": 53.45,
+    "sma20": 54.46,
     "low20": 51.75,
-    "high20": 60,
+    "high20": 58.25,
     "sparkline": [
       54,
       53.75,
@@ -1909,18 +1909,18 @@
       53,
       53.5,
       53.5,
-      54
+      53.5
     ],
-    "marketTime": "2026-12-24T09:39:05.000Z",
-    "updatedAt": "2026-12-25T02:46:33.613Z",
+    "marketTime": "2026-12-25T09:38:59.000Z",
+    "updatedAt": "2026-12-25T18:44:21.748Z",
     "news": [],
     "forecast": {
-      "direction": "neutral",
-      "signalLabel": "แกว่งในกรอบ (Sideways)",
-      "confidence": 50,
-      "reasoning": "ราคา 54.00 บาท อยู่ใต้ค่าเฉลี่ย 20 วัน (54.64 บาท) 1.2% · 5 วัน +0.5% · 1 เดือน -6.1%",
+      "direction": "bearish",
+      "signalLabel": "แนวโน้มขาลง (Downtrend)",
+      "confidence": 53,
+      "reasoning": "ราคา 53.50 บาท อยู่ใต้ค่าเฉลี่ย 20 วัน (54.46 บาท) 1.8% · 5 วัน -0.5% · 1 เดือน -4.9%",
       "support": "51.75 บาท",
-      "resistance": "60.00 บาท",
+      "resistance": "58.25 บาท",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
       "sourceUrl": "https://finance.yahoo.com/quote/AOT.BK"
     }
@@ -1929,14 +1929,14 @@
     "symbol": "BDMS.BK",
     "name": "BDMS",
     "group": "thai",
-    "price": 20.25,
-    "change24h": -0.49,
-    "changeAmount": -0.1,
-    "high24h": 20.4,
-    "low24h": 20.2,
-    "change5d": -1.46,
-    "change1m": -2.64,
-    "sma5": 20.38,
+    "price": 20.35,
+    "change24h": 0,
+    "changeAmount": 0,
+    "high24h": 20.35,
+    "low24h": 20.25,
+    "change5d": -0.97,
+    "change1m": -1.69,
+    "sma5": 20.4,
     "sma20": 20.66,
     "low20": 20.1,
     "high20": 21.2,
@@ -1947,16 +1947,16 @@
       20.35,
       20.4,
       20.35,
-      20.25
+      20.35
     ],
-    "marketTime": "2026-12-24T09:39:05.000Z",
-    "updatedAt": "2026-12-25T02:46:33.840Z",
+    "marketTime": "2026-12-25T09:38:59.000Z",
+    "updatedAt": "2026-12-25T18:44:21.990Z",
     "news": [],
     "forecast": {
       "direction": "bearish",
       "signalLabel": "แนวโน้มขาลง (Downtrend)",
-      "confidence": 55,
-      "reasoning": "ราคา 20.25 บาท อยู่ใต้ค่าเฉลี่ย 20 วัน (20.66 บาท) 2.0% · 5 วัน -1.5% · 1 เดือน -2.6%",
+      "confidence": 52,
+      "reasoning": "ราคา 20.35 บาท อยู่ใต้ค่าเฉลี่ย 20 วัน (20.66 บาท) 1.5% · 5 วัน -1.0% · 1 เดือน -1.7%",
       "support": "20.10 บาท",
       "resistance": "21.20 บาท",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
@@ -1967,14 +1967,14 @@
     "symbol": "BDMS.BK",
     "name": "BDMS",
     "group": "thai",
-    "price": 20.25,
-    "change24h": -0.49,
-    "changeAmount": -0.1,
-    "high24h": 20.4,
-    "low24h": 20.2,
-    "change5d": -1.46,
-    "change1m": -2.64,
-    "sma5": 20.38,
+    "price": 20.35,
+    "change24h": 0,
+    "changeAmount": 0,
+    "high24h": 20.35,
+    "low24h": 20.25,
+    "change5d": -0.97,
+    "change1m": -1.69,
+    "sma5": 20.4,
     "sma20": 20.66,
     "low20": 20.1,
     "high20": 21.2,
@@ -1985,16 +1985,16 @@
       20.35,
       20.4,
       20.35,
-      20.25
+      20.35
     ],
-    "marketTime": "2026-12-24T09:39:05.000Z",
-    "updatedAt": "2026-12-25T02:46:33.840Z",
+    "marketTime": "2026-12-25T09:38:59.000Z",
+    "updatedAt": "2026-12-25T18:44:21.990Z",
     "news": [],
     "forecast": {
       "direction": "bearish",
       "signalLabel": "แนวโน้มขาลง (Downtrend)",
-      "confidence": 55,
-      "reasoning": "ราคา 20.25 บาท อยู่ใต้ค่าเฉลี่ย 20 วัน (20.66 บาท) 2.0% · 5 วัน -1.5% · 1 เดือน -2.6%",
+      "confidence": 52,
+      "reasoning": "ราคา 20.35 บาท อยู่ใต้ค่าเฉลี่ย 20 วัน (20.66 บาท) 1.5% · 5 วัน -1.0% · 1 เดือน -1.7%",
       "support": "20.10 บาท",
       "resistance": "21.20 บาท",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
@@ -2005,15 +2005,15 @@
     "symbol": "GULF.BK",
     "name": "GULF",
     "group": "thai",
-    "price": 59.75,
-    "change24h": 0.42,
-    "changeAmount": 0.25,
+    "price": 59.5,
+    "change24h": 0,
+    "changeAmount": 0,
     "high24h": 59.75,
-    "low24h": 59.25,
-    "change5d": 2.14,
-    "change1m": 0.42,
-    "sma5": 59.6,
-    "sma20": 59.24,
+    "low24h": 59,
+    "change5d": 1.71,
+    "change1m": 3.93,
+    "sma5": 59.55,
+    "sma20": 59.21,
     "low20": 56.25,
     "high20": 60.75,
     "sparkline": [
@@ -2023,16 +2023,16 @@
       59.5,
       59.75,
       59.5,
-      59.75
+      59.5
     ],
-    "marketTime": "2026-12-24T09:39:05.000Z",
-    "updatedAt": "2026-12-25T02:46:34.085Z",
+    "marketTime": "2026-12-25T09:38:59.000Z",
+    "updatedAt": "2026-12-25T18:44:22.215Z",
     "news": [],
     "forecast": {
       "direction": "bullish",
       "signalLabel": "แนวโน้มขาขึ้น (Uptrend)",
-      "confidence": 52,
-      "reasoning": "ราคา 59.75 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (59.24 บาท) 0.9% · 5 วัน +2.1% · 1 เดือน +0.4%",
+      "confidence": 50,
+      "reasoning": "ราคา 59.50 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (59.21 บาท) 0.5% · 5 วัน +1.7% · 1 เดือน +3.9%",
       "support": "56.25 บาท",
       "resistance": "60.75 บาท",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
@@ -2043,15 +2043,15 @@
     "symbol": "GULF.BK",
     "name": "GULF",
     "group": "thai",
-    "price": 59.75,
-    "change24h": 0.42,
-    "changeAmount": 0.25,
+    "price": 59.5,
+    "change24h": 0,
+    "changeAmount": 0,
     "high24h": 59.75,
-    "low24h": 59.25,
-    "change5d": 2.14,
-    "change1m": 0.42,
-    "sma5": 59.6,
-    "sma20": 59.24,
+    "low24h": 59,
+    "change5d": 1.71,
+    "change1m": 3.93,
+    "sma5": 59.55,
+    "sma20": 59.21,
     "low20": 56.25,
     "high20": 60.75,
     "sparkline": [
@@ -2061,16 +2061,16 @@
       59.5,
       59.75,
       59.5,
-      59.75
+      59.5
     ],
-    "marketTime": "2026-12-24T09:39:05.000Z",
-    "updatedAt": "2026-12-25T02:46:34.085Z",
+    "marketTime": "2026-12-25T09:38:59.000Z",
+    "updatedAt": "2026-12-25T18:44:22.215Z",
     "news": [],
     "forecast": {
       "direction": "bullish",
       "signalLabel": "แนวโน้มขาขึ้น (Uptrend)",
-      "confidence": 52,
-      "reasoning": "ราคา 59.75 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (59.24 บาท) 0.9% · 5 วัน +2.1% · 1 เดือน +0.4%",
+      "confidence": 50,
+      "reasoning": "ราคา 59.50 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (59.21 บาท) 0.5% · 5 วัน +1.7% · 1 เดือน +3.9%",
       "support": "56.25 บาท",
       "resistance": "60.75 บาท",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
@@ -2081,15 +2081,15 @@
     "symbol": "BBL.BK",
     "name": "BBL",
     "group": "thai",
-    "price": 187.5,
-    "change24h": 0.54,
-    "changeAmount": 1,
+    "price": 188.5,
+    "change24h": 1.07,
+    "changeAmount": 2,
     "high24h": 188.5,
-    "low24h": 186.5,
-    "change5d": 5.63,
-    "change1m": 3.88,
-    "sma5": 182.7,
-    "sma20": 180.72,
+    "low24h": 187,
+    "change5d": 6.2,
+    "change1m": 5.9,
+    "sma5": 182.9,
+    "sma20": 180.79,
     "low20": 176,
     "high20": 188.5,
     "sparkline": [
@@ -2099,16 +2099,16 @@
       178.5,
       183.5,
       186.5,
-      187.5
+      188.5
     ],
-    "marketTime": "2026-12-24T09:39:05.000Z",
-    "updatedAt": "2026-12-25T02:46:34.320Z",
+    "marketTime": "2026-12-25T09:38:59.000Z",
+    "updatedAt": "2026-12-25T18:44:22.468Z",
     "news": [],
     "forecast": {
       "direction": "bullish",
       "signalLabel": "แนวโน้มขาขึ้น (Uptrend)",
-      "confidence": 68,
-      "reasoning": "ราคา 187.50 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (180.72 บาท) 3.8% · 5 วัน +5.6% · 1 เดือน +3.9%",
+      "confidence": 71,
+      "reasoning": "ราคา 188.50 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (180.79 บาท) 4.3% · 5 วัน +6.2% · 1 เดือน +5.9%",
       "support": "176.00 บาท",
       "resistance": "188.50 บาท",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
@@ -2119,15 +2119,15 @@
     "symbol": "BBL.BK",
     "name": "BBL",
     "group": "thai",
-    "price": 187.5,
-    "change24h": 0.54,
-    "changeAmount": 1,
+    "price": 188.5,
+    "change24h": 1.07,
+    "changeAmount": 2,
     "high24h": 188.5,
-    "low24h": 186.5,
-    "change5d": 5.63,
-    "change1m": 3.88,
-    "sma5": 182.7,
-    "sma20": 180.72,
+    "low24h": 187,
+    "change5d": 6.2,
+    "change1m": 5.9,
+    "sma5": 182.9,
+    "sma20": 180.79,
     "low20": 176,
     "high20": 188.5,
     "sparkline": [
@@ -2137,16 +2137,16 @@
       178.5,
       183.5,
       186.5,
-      187.5
+      188.5
     ],
-    "marketTime": "2026-12-24T09:39:05.000Z",
-    "updatedAt": "2026-12-25T02:46:34.320Z",
+    "marketTime": "2026-12-25T09:38:59.000Z",
+    "updatedAt": "2026-12-25T18:44:22.468Z",
     "news": [],
     "forecast": {
       "direction": "bullish",
       "signalLabel": "แนวโน้มขาขึ้น (Uptrend)",
-      "confidence": 68,
-      "reasoning": "ราคา 187.50 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (180.72 บาท) 3.8% · 5 วัน +5.6% · 1 เดือน +3.9%",
+      "confidence": 71,
+      "reasoning": "ราคา 188.50 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (180.79 บาท) 4.3% · 5 วัน +6.2% · 1 เดือน +5.9%",
       "support": "176.00 บาท",
       "resistance": "188.50 บาท",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
@@ -2157,15 +2157,15 @@
     "symbol": "OR.BK",
     "name": "OR",
     "group": "thai",
-    "price": 12.35,
-    "change24h": 2.07,
-    "changeAmount": 0.25,
-    "high24h": 12.35,
-    "low24h": 12.1,
-    "change5d": 0.82,
-    "change1m": 0.41,
-    "sma5": 12.2,
-    "sma20": 12.33,
+    "price": 12.25,
+    "change24h": 1.24,
+    "changeAmount": 0.15,
+    "high24h": 12.4,
+    "low24h": 12.25,
+    "change5d": 0,
+    "change1m": 0,
+    "sma5": 12.18,
+    "sma20": 12.32,
     "low20": 12.05,
     "high20": 12.55,
     "sparkline": [
@@ -2175,16 +2175,16 @@
       12.2,
       12.1,
       12.1,
-      12.35
+      12.25
     ],
-    "marketTime": "2026-12-24T09:39:05.000Z",
-    "updatedAt": "2026-12-25T02:46:34.531Z",
+    "marketTime": "2026-12-25T09:38:59.000Z",
+    "updatedAt": "2026-12-25T18:44:22.694Z",
     "news": [],
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
       "confidence": 47,
-      "reasoning": "ราคา 12.35 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (12.33 บาท) 0.2% · 5 วัน +0.8% · 1 เดือน +0.4%",
+      "reasoning": "ราคา 12.25 บาท อยู่ใต้ค่าเฉลี่ย 20 วัน (12.32 บาท) 0.6% · 5 วัน +0.0% · 1 เดือน +0.0%",
       "support": "12.05 บาท",
       "resistance": "12.55 บาท",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
@@ -2195,15 +2195,15 @@
     "symbol": "OR.BK",
     "name": "OR",
     "group": "thai",
-    "price": 12.35,
-    "change24h": 2.07,
-    "changeAmount": 0.25,
-    "high24h": 12.35,
-    "low24h": 12.1,
-    "change5d": 0.82,
-    "change1m": 0.41,
-    "sma5": 12.2,
-    "sma20": 12.33,
+    "price": 12.25,
+    "change24h": 1.24,
+    "changeAmount": 0.15,
+    "high24h": 12.4,
+    "low24h": 12.25,
+    "change5d": 0,
+    "change1m": 0,
+    "sma5": 12.18,
+    "sma20": 12.32,
     "low20": 12.05,
     "high20": 12.55,
     "sparkline": [
@@ -2213,16 +2213,16 @@
       12.2,
       12.1,
       12.1,
-      12.35
+      12.25
     ],
-    "marketTime": "2026-12-24T09:39:05.000Z",
-    "updatedAt": "2026-12-25T02:46:34.531Z",
+    "marketTime": "2026-12-25T09:38:59.000Z",
+    "updatedAt": "2026-12-25T18:44:22.694Z",
     "news": [],
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
       "confidence": 47,
-      "reasoning": "ราคา 12.35 บาท อยู่เหนือค่าเฉลี่ย 20 วัน (12.33 บาท) 0.2% · 5 วัน +0.8% · 1 เดือน +0.4%",
+      "reasoning": "ราคา 12.25 บาท อยู่ใต้ค่าเฉลี่ย 20 วัน (12.32 บาท) 0.6% · 5 วัน +0.0% · 1 เดือน +0.0%",
       "support": "12.05 บาท",
       "resistance": "12.55 บาท",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
@@ -2254,7 +2254,7 @@
       7430.93
     ],
     "marketTime": "2026-12-24T18:41:06.000Z",
-    "updatedAt": "2026-12-25T02:46:34.733Z",
+    "updatedAt": "2026-12-25T18:44:22.920Z",
     "news": [],
     "forecast": {
       "direction": "bullish",
@@ -2292,7 +2292,7 @@
       7430.93
     ],
     "marketTime": "2026-12-24T18:41:06.000Z",
-    "updatedAt": "2026-12-25T02:46:34.733Z",
+    "updatedAt": "2026-12-25T18:44:22.920Z",
     "news": [],
     "forecast": {
       "direction": "bullish",
@@ -2330,7 +2330,7 @@
       25187.15
     ],
     "marketTime": "2026-12-24T19:15:59.000Z",
-    "updatedAt": "2026-12-25T02:46:34.897Z",
+    "updatedAt": "2026-12-25T18:44:23.143Z",
     "news": [],
     "forecast": {
       "direction": "bullish",
@@ -2368,7 +2368,7 @@
       25187.15
     ],
     "marketTime": "2026-12-24T19:15:59.000Z",
-    "updatedAt": "2026-12-25T02:46:34.897Z",
+    "updatedAt": "2026-12-25T18:44:23.143Z",
     "news": [],
     "forecast": {
       "direction": "bullish",
@@ -2388,10 +2388,10 @@
     "price": 14.82,
     "change24h": -5.48,
     "changeAmount": -0.86,
-    "high24h": 15.69,
-    "low24h": 14.69,
+    "high24h": 14.82,
+    "low24h": 14.82,
     "change5d": -27.28,
-    "change1m": -43.78,
+    "change1m": -47.61,
     "sma5": 16.45,
     "sma20": 20.76,
     "low20": 14.69,
@@ -2406,13 +2406,13 @@
       14.82
     ],
     "marketTime": "2026-12-24T18:15:00.000Z",
-    "updatedAt": "2026-12-25T02:46:35.113Z",
+    "updatedAt": "2026-12-25T18:44:23.365Z",
     "news": [],
     "forecast": {
       "direction": "bearish",
       "signalLabel": "แนวโน้มขาลง (Downtrend)",
       "confidence": 90,
-      "reasoning": "ราคา 14.82 จุด อยู่ใต้ค่าเฉลี่ย 20 วัน (20.76 จุด) 28.6% · 5 วัน -27.3% · 1 เดือน -43.8%",
+      "reasoning": "ราคา 14.82 จุด อยู่ใต้ค่าเฉลี่ย 20 วัน (20.76 จุด) 28.6% · 5 วัน -27.3% · 1 เดือน -47.6%",
       "support": "14.69 จุด",
       "resistance": "27.95 จุด",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
@@ -2426,10 +2426,10 @@
     "price": 14.82,
     "change24h": -5.48,
     "changeAmount": -0.86,
-    "high24h": 15.69,
-    "low24h": 14.69,
+    "high24h": 14.82,
+    "low24h": 14.82,
     "change5d": -27.28,
-    "change1m": -43.78,
+    "change1m": -47.61,
     "sma5": 16.45,
     "sma20": 20.76,
     "low20": 14.69,
@@ -2444,13 +2444,13 @@
       14.82
     ],
     "marketTime": "2026-12-24T18:15:00.000Z",
-    "updatedAt": "2026-12-25T02:46:35.113Z",
+    "updatedAt": "2026-12-25T18:44:23.365Z",
     "news": [],
     "forecast": {
       "direction": "bearish",
       "signalLabel": "แนวโน้มขาลง (Downtrend)",
       "confidence": 90,
-      "reasoning": "ราคา 14.82 จุด อยู่ใต้ค่าเฉลี่ย 20 วัน (20.76 จุด) 28.6% · 5 วัน -27.3% · 1 เดือน -43.8%",
+      "reasoning": "ราคา 14.82 จุด อยู่ใต้ค่าเฉลี่ย 20 วัน (20.76 จุด) 28.6% · 5 วัน -27.3% · 1 เดือน -47.6%",
       "support": "14.69 จุด",
       "resistance": "27.95 จุด",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
