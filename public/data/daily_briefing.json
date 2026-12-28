@@ -1,104 +1,121 @@
 {
-  "generatedAt": "วันอาทิตย์ที่ 27 ธันวาคม 2569 • 08:54 น.",
-  "generatedAtISO": "2026-12-27T01:54:45.175Z",
-  "headline": "ตลาดเช้านี้: S&P 500 ขยับขึ้น +0.71% | COIN +3.55% | Bitcoin $49,255 (-1.2%)",
+  "generatedAt": "วันจันทร์ที่ 28 ธันวาคม 2569 • 09:23 น.",
+  "generatedAtISO": "2026-12-28T02:23:58.588Z",
+  "headline": "ตลาดเช้านี้: S&P 500 ขยับขึ้น +0.71% | COIN +3.55% | Bitcoin $48,603 (-1.4%)",
   "readingTimeSeconds": 45,
   "sentiment": "Bullish",
-  "fearGreedIndex": 72,
+  "fearGreedIndex": 71,
   "fearGreedBasis": "คำนวณจาก VIX 40% · สัดส่วนสินทรัพย์ที่ปรับขึ้น 30% · S&P 500 เทียบค่าเฉลี่ย 20 วัน 30%",
-  "marketStatusSummary": "Wall Street ปิดบวก S&P 500 +0.71% ที่ 7,430.93 จุด, Nasdaq +0.63% · ดัชนีความกลัว VIX อยู่ที่ 14.8 (ตลาดผ่อนคลาย) · SET +0.23% ที่ 1,467.69 จุด · Bitcoin 1 เดือน -17.7%",
+  "marketStatusSummary": "Wall Street ปิดบวก S&P 500 +0.71% ที่ 7,430.93 จุด, Nasdaq +0.63% · ดัชนีความกลัว VIX อยู่ที่ 14.8 (ตลาดผ่อนคลาย) · SET +0.23% ที่ 1,467.69 จุด · Bitcoin 1 เดือน -18.1%",
   "executiveSummary": [
     "หุ้นสหรัฐฯ: S&P 500 ขยับขึ้น +0.71% · ตัวนำ COIN +3.55% · ตัวถ่วง INTC -1.60%",
-    "คริปโต: Bitcoin ปรับลง -1.21% ที่ $49,255 (7 วัน +9.5%, 1 เดือน -17.7%) · ETH $1,580 -0.50%",
+    "คริปโต: Bitcoin ปรับลง -1.41% ที่ $48,603 (7 วัน +1.3%, 1 เดือน -18.1%) · ETH $1,562 -1.02%",
     "หุ้นไทย: SET ขยับขึ้น +0.23% ที่ 1,467.69 จุด · บวกเด่น DELTA +3.54% · ลบเด่น AOT -0.93%",
-    "ทองคำ ขยับขึ้น +0.78% ที่ $3,647/oz · น้ำมันเบรนท์ $87.94 -2.99%"
+    "ทองคำ อ่อนตัว -0.61% ที่ $3,624/oz · น้ำมันเบรนท์ $87.76 -3.35%"
   ],
   "detailedArticles": [
     {
       "id": "art-1",
       "title": "ตลาดหุ้นสหรัฐฯ",
       "summary": "หุ้นสหรัฐฯ: S&P 500 ขยับขึ้น +0.71% · ตัวนำ COIN +3.55% · ตัวถ่วง INTC -1.60%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 6,885.91 จุด – สูงสุด 7,436.59 จุด · 5 วัน +3.3% · 1 เดือน +3.5%\n\nข่าวล่าสุด:\n• สิ่งที่วอลล์สตรีทกลัวที่สุดในปี 2027 (Vietnam.vn)\n• ‘ดาวโจนส์’ พุ่งเกือบ 400 จุด รับสหรัฐ-จีนขยายเวลาพักรบการค้า หนุนแรงซื้อหุ้นเทคโนโลยี | The Bangkok Insight (LINE TODAY)\n• Dragon Capital: หุ้นหลายตัวมีราคาถูกกว่าช่วงการระบาดของโควิด-19 เสียอีก (Vietnam.vn)",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTVDNDdEtNb2F5bkFxU2VldkZ5VFdiX3I1M25wQjBKdkE4VjQwVzMwMi1hUXc1MU1ZNWFxamR0enl3TmFTdm5ZdnR3T3N0OFBNamFyaTZxMzZVclFiZHZOZzJPS3FUeWIwaWhYT0Q2blE?oc=5"
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 6,885.91 จุด – สูงสุด 7,436.59 จุด · 5 วัน +3.3% · 1 เดือน +3.5%\n\nข่าวล่าสุด:\n• ฟิวเจอร์สหุ้นสหรัฐลดลง กังวลสหรัฐควบคุมการส่งออกชิป AI (bangkokbiznews)\n• สิ่งที่วอลล์สตรีทกลัวที่สุดในปี 2027 (Vietnam.vn)\n• กรุงเทพธุรกิจ. . กระแส AI แผ่ว ทุนโลกเข้า 'หุ้นญี่ปุ่น' นิวไฮ 1.68 ล้านล้านบาท | Highlights กรุงเทพธุรกิจ INSIGHT\n.\nทุนโลกไหลเข้าญี่ปุ่นแรงสุดตั้งแต่ยุค “อาเบะโนมิกส์” ซื้อสุทธิหุ้นญี่ปุ่นต่อเนื่องเป็นปีที่ 4 ราว 1.68 ล้านล้านบาท จากแรงหนุนแผนใช้จ่ายภาครัฐสูงสุดเป็นประวัติศาสตร์ และกระแสหุ้น AI ทั่วโลกเริ่มแผ่ว ทำให้กลับมาโฟกัสการปฏิรูปธรรมาภิบาลและการฟื้นตัวของเงินเฟ้อในญี่ปุ่นมากขึ้น\n.\nAnnouncer | กานต์ชนก พรรัตนวิสัย และ ไอลดา พิศสุวรรณ\n.\n#หุ้นญี่ปุ่น #นักลงทุนต่างชาติ #ซานาเอะทาคาอิจิ #กรุงเทพธุรกิจINSIGHT #กรุงเทพธุรกิจ #InsightforOpportunities (Facebook)",
+      "sourceName": "bangkokbiznews",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CNjRoTzRQcWQ2M0FIb3FhejhsNHppLVBkQnppY2lIMGppbU96cnVnWHdveHN4aHlkZlIyWDVyMW5KNDVjVkVpRkE0Z0RnR3VCSnlpVHdEREJ5eGVhMFhhM2ln?oc=5"
     },
     {
       "id": "art-2",
       "title": "ตลาดคริปโต",
-      "summary": "คริปโต: Bitcoin ปรับลง -1.21% ที่ $49,255 (7 วัน +9.5%, 1 เดือน -17.7%) · ETH $1,580 -0.50%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $42,478 – สูงสุด $51,023 · 5 วัน +9.5% · 1 เดือน -17.7%\n\nข่าวล่าสุด:\n• ราคาบิตคอยน์วันนี้ (27 ธ.ค. 69) ปรับลง 1.18% อยู่ที่ 49,279 เหรียญสหรัฐ (ประชาชาติธุรกิจ)\n• Bitcoin ETF สหรัฐจ่อเงินไหลออกสุทธิเป็นปีแรก ราว 7,450 ล้านดอลลาร์ เหลือลุ้นอีก 4 วันซื้อขาย โดย Bitcoinaddict (Investing.com)\n• 10,000 ดอลลาร์ถึง 1.33 ล้านดอลลาร์: คาดการณ์ราคาบิตคอยน์สุดช็อกปี 2026 (Bitcoin News)",
-      "sourceName": "ประชาชาติธุรกิจ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PSHdVVldBcUJSdUloX0VmVVVZQU9wVno2eThCXzdQM0ZkZksyUkRFY1pHcE5vd3lHa1F5ZE4wRDJ4blEyMGIyUnhjdlJuMkZFZjJOdF9aRm1aVzQ?oc=5"
+      "summary": "คริปโต: Bitcoin ปรับลง -1.41% ที่ $48,603 (7 วัน +1.3%, 1 เดือน -18.1%) · ETH $1,562 -1.02%",
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $42,478 – สูงสุด $51,023 · 5 วัน +1.3% · 1 เดือน -18.1%\n\nข่าวล่าสุด:\n• สรุปข่าวคริปโต 28 ธ.ค. BTC หลุด $50,000 เซย์เลอร์ตั้งเป้ากวาดบิตคอยน์ที่เหลือ 9 แสน BTC (efinanceThai)\n• Bitcoin ร่วงกว่า 2% เหลือราว $48,700 ต่ำกว่าจุดสูงสุดต้นปีเกือบครึ่ง (Siam Blockchain)\n• เอลซัลวาดอร์จ่อยกเลิกสัญชาติ Bitcoin หรือคริปโต 1 ล้านดอลลาร์ หลังออกพาสปอร์ตไม่ถึง 10 เล่ม (Siam Blockchain)",
+      "sourceName": "efinanceThai",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOV1NOZzR3WGFuTkprbUgzM2E5a3h4bXl3N0FyMWdIRVdSV0xXYlNZOWZSZF9hYjNQN1BKOEJsTy1JU0pMR044X0I5WnVhMVpFeWJfakE2T2lyYWR0Wl9TbnlMMzJ2bHpJVkRBeVVhUkZ6T0lCRVJYUWQxUHoxYWVLbkYzcw?oc=5"
     },
     {
       "id": "art-3",
       "title": "ตลาดหุ้นไทย",
       "summary": "หุ้นไทย: SET ขยับขึ้น +0.23% ที่ 1,467.69 จุด · บวกเด่น DELTA +3.54% · ลบเด่น AOT -0.93%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 1,463.10 จุด – สูงสุด 1,470.65 จุด · 5 วัน +0.0% · 1 เดือน +0.0%\n\nข่าวล่าสุด:\n• หุ้นไทยภาคเช้า ปิดบวก 2.33 จุด วอลุ่มบางรับคริสต์มาส หุ้นชิ้นส่วนอิเล็กทรอนิกส์ช่วยพยุง แม้ไร้ปัจจัยใหม่ | การเงินธนาคาร (LINE TODAY)\n• กสิกรไทยให้กรอบ SET สัปดาห์สิ้นปีที่ 1,435-1,500 จุด ลุ้น Window Dressing จับตา Fund Flow-สถานการณ์ตอ.กลาง (สำนักข่าวอินโฟเควสท์)\n• เปิดโผหุ้นเด็ดปี 70 โบรก 7 รายเคาะเป้าหมายดัชนี 1,500-1,760 จุด\n\nอ่านรายละเอียด คลิก https://thunhoon.com/broker-set-index-toppick-26122026\n\n#หุ้นไทย #โบรกเกอร์ #ดัชนี #หุ้นแนะนำ #Thunhoon #ทันหุ้น #ทันหุ้นออนไลน์ (Facebook)",
-      "sourceName": "LINE TODAY",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zQThmQ0MtRTcyN0NxeUNpRm1RX2FFV3NQTTN3YU8yYS1qVzJKVFBia2dPMzUzWFlQSkZCbGpEZFZnS240QktxR19LM3lQX1lxVjllZnZn?oc=5"
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 1,463.10 จุด – สูงสุด 1,470.65 จุด · 5 วัน +0.0% · 1 เดือน +0.0%\n\nข่าวล่าสุด:\n• Gossip Station by..เจ๊จิ๋ม 28-12-2569 โค้งสุดท้ายตลาดหุ้นไทย ของขวัญปีใหม่จะมาไหมนะ! Window Dressing ลุ้นดัน SET แตะ 1,500 จุด (Share2Trade)\n• หุ้นไทยวันนี้ ไซด์เวย์กรอบ 1,450-1,485 จุด จับตาสหรัฐคุมส่งออกชิป AI กังวลจีนตอบโต้ (วารสารการเงินธนาคาร)\n• ภาวะตลาดหุ้นไทย แนวโน้มดัชนีเช้าแกว่งไซด์เวย์ในกรอบวอลุ่มบาง ลุ้น Window dressing ส่งท้ายปี (RYT9)",
+      "sourceName": "Share2Trade",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingdBVV95cUxNdkI3XzlBSlV4dUtMNWNwUmZFRWZHVWRsbHlEcW9kMnJrNVlXc3MxOWxQdUdXd05zTDFpeXZ3RjcxVUFSTFo0VVl5ZGNsWjRjdkNkTkU3ODJFelpZUTI4SmFWbnVsb2NSUGlfYWQwOVBINUctbzlTVG02cVVqdy1vVnNSbGxxY2QyVXZsN0h4QkNwYnMzOWVvUEtxbnI4Z0hFY2xzazVjZktVN1dnenJrUUFnb1YyTjFHa0YtQm9CUWdld0tzZHMwMzU4eUFXUjdDc1lURjRmMWtzUTEyMnM0MXU0MkhEVHZib0p0SklsY2FzX0Qzc01xdXJjYlpuS3k0NGVmTDhtY3pELUhPOGsxeV9fcldlbzUtLTJnX182VExxd3NKQmF4VmZDN0R5SVJtdDFMQmlNWlZKYks4N3dseGlWTXVlc1hpSVRKYVRya1JaLW1tWnVpWFlkVG5oZmdTOVZqa2YtdExuLTF4WDFNMkZnUU9RSGhZS2tRSTNRMHRtemx4SWVJT0dHeFJRb0Jrb2FhbjVjdFp5OEVxeDYzbWZGbU9UaXRGV1RkZTJSSm5nS3VpTEhSc2ZFRExwbjdMeW9tald6MFBpUHZKd3RkRWlxTW9QQ2xzTW1aWWVSOTlHZVdmT2VLSHFJZU4waU9GOVBaZzVJaVRxTXNXWUs3U18telVkYWt6Vy00cWVGVVFjUGRKelJWNWQ4b2hZYVVlcGQ0OXVTVms1MUdLMkh6bEhEQlRId1NMaDF5XzRQQlJHNzlmUUpCWXBSWHd2Z3g3empjQWxxWWJUdGJKQnVha2UzNXJZX3NrQTZaQU5Fb2J5ZmV0Z25yY3RpQ2IyLUVOYTFvd1RYQTk1c0puMkdxTkp6WV9xUW53MlJnbWpZeXNLdWhFZDJCN1pEMnJKaVBZWGZ0OEt6c21EMEkwNTJJVk11ZnJCamdsbE4tNXhHWWY5M1pYWXpNak5pb0hSR2oxSDZ4aUNFMnVUTEZLRGl3bGdrOG1aclM1c3pNUnNvZmN2RExlWnFpbjJZWUV5ZmpmczRZNEtSLTdEWjg4Q1BjcXkweVJnbGJkYlFxaTJwWmNPdmdhLVM0NDBWVGJnVjJIZHhLeUwxV29CaWlDVTNLY3RVZkhmZ1Rrc2F1OWlTUFVMdVlCY2FVUzBJdTNERXFjNEUyZlFreEFuMEVidldyckdQaVpXeTlaU1JoS3NFY2k3Z2FZS0RzaHBLQnQwdw?oc=5"
     },
     {
       "id": "art-4",
       "title": "ทองคำ & น้ำมัน",
-      "summary": "ทองคำ ขยับขึ้น +0.78% ที่ $3,647/oz · น้ำมันเบรนท์ $87.94 -2.99%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $3,550 – สูงสุด $3,881 · 5 วัน -2.4% · 1 เดือน +3.1%\n\nข่าวล่าสุด:\n• ราคาทองคำวันนี้ 27 ธันวาคม 2026: รอติดตามความผันผวนในช่วงสัปดาห์สุดท้ายของปี (Vietnam.vn)\n• เช็กที่นี่!!! ราคาน้ำมันวันนี้ (27 ธ.ค. 69) ล่าสุด ดีเซล เบนซิน แก๊สโซฮอล์ | The Better (LINE TODAY)\n• ส่งออกไทยทำสถิติโต 29.7% สูงสุดรอบ 65 เดือน รับกระแสลงทุน AI ดันอิเล็กทรอนิก | The Better (LINE TODAY)",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMHVpZzZVdk5ZZHU3OXB5aWZiWGFOZXczRHUwd1E0NEVRWVYzc3ZudUtDUFJiOGZGa1llOWJYNmR4bWNlQjl5MTVTZ3FQRXFHM2M0a0lOcmxqTVU1TXllaHg2bk16Ti00SE4zM3RYNzdDMW93UHE3Qi1VQ3FsY0ZhYzNMYWVHamtCYU5SREdnRVg?oc=5"
+      "summary": "ทองคำ อ่อนตัว -0.61% ที่ $3,624/oz · น้ำมันเบรนท์ $87.76 -3.35%",
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $3,582 – สูงสุด $3,881 · 5 วัน -1.5% · 1 เดือน -0.4%\n\nข่าวล่าสุด:\n• ทองคำเคลื่อนไหวในกรอบท่ามกลางการซื้อขายเบาบาง จับตารายงาน FOMC (ราคาทองคําวันนี้)\n• ราคาน้ำมันวันนี้ 28 ธันวาคม: ราคาน้ำมันโลกปรับตัวลดลง ขณะที่ราคาน้ำมันเบนซิน E10 ยังคงอยู่ในระดับต่ำ (Vietnam.vn)\n• TTB คาดค่าเงินบาทเช้านี้ 33.99 THB/USD แข็งค่าเมื่อเทียบกับราคาเมื่อวันศุกร์ที่ 34.06 THB/USD (มิติหุ้น)",
+      "sourceName": "ราคาทองคําวันนี้",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi8wVBVV95cUxPalM3NUkxZFlJSWtEU0ZSZnI4UU5YeHdFMlhCUHpBVmxTVDA0YTJiTkhIeS16X3EyVENIVERiWXluYkpfNVpMYjU2T0JqR3hLZXRCZGF1RkZnOXhjVWh1T3FOcmp2ZWZZSFI0S25IYzhfYk9od2R2clRIN3hZUlVzYkV4eHV3bm1mRzNiblFZR0xGUFZ3Y3pYWldKQ2NhenRJQk54a1didm5HeFBBd3pDWVpOa2R2VktvZ1I4cWhjeWJHT2czZkJwTXZ2aVJZbDVtaklkRU5qQkxkbHRRNXdJVXdwZ2NnZ2h0dHN6c1dxZjc5MGExUHNzTHA0MHNXbi0yd0p0TkNLT1hyT2hkTHdJNlRDV3N3b2J0WlBGRVFnZXAxR3BBc1ZHR1EyS29Nb1VKa2RoUzNiQzIyTjlvTWd0QmxJdlNHMENVcXR6cmVndEoySUg2MEt3Q3V4Tk5ObkpKRnFNelJSczU0ckpuYzhNbU1FSWFPSUkxRkxvOXFLd2VJTnhvb2lheVluUkdTbnZsZEw4SkxFMUdNRTRWR0U5Q3ZxOTN6ZFg5VllXbzZrb3VpZHJUSG9faks3Rzc3S2taeFJRYl8wSlJfTms4UkN0dGVCaDE1c1FmNm9HNGV0RmxwdG5WX2JEUFpxM1VWY3liREZfMjlKdW5xYWw0TGxwdDdDLVpRMWFpdTlJeXY2SDdJZnpwR2hsd2N0S0dfc1RtTERMLS0zMVBsLVpDWGxhaFJQVUtmcWROTXJhWDJsTWliWXZxbmFJa084Ym9VZWloaFYydVpIVUpGaGlKemJUSWtDN2dOVnZvM080aEdxdWZ6SDlLNUh3QmZxMVZLcUxPT3owODAyVXM1N1RFZmRUZmhLa1BmWGZNeHFtUXQza01ZREdxM0lPRFVQRUE0NGdGOWQ1Y1U1cVNYRTRQa3d0YVliemNjekV4M2IyQW5RZVJpYVNVbE5fd2U1OUpQSS0talpZeUNxVzd1VU9PVU42SkZKRQ?oc=5"
     }
   ],
   "keyCatalysts": [
     {
       "id": "cat-1",
-      "title": "ราคาบิตคอยน์วันนี้ (27 ธ.ค. 69) ปรับลง 1.18% อยู่ที่ 49,279 เหรียญสหรัฐ",
+      "title": "สรุปข่าวคริปโต 28 ธ.ค. BTC หลุด $50,000 เซย์เลอร์ตั้งเป้ากวาดบิตคอยน์ที่เหลือ 9 แสน BTC",
       "impact": "Medium",
-      "sentiment": "negative",
-      "description": "ประชาชาติธุรกิจ · ตลาดที่เกี่ยวข้องเคลื่อนไหว -1.21% ใน 24 ชม.",
+      "sentiment": "neutral",
+      "description": "efinanceThai · ตลาดที่เกี่ยวข้องเคลื่อนไหว -1.41% ใน 24 ชม.",
       "category": "คริปโต",
       "fullDetail": {
-        "overview": "ราคาบิตคอยน์วันนี้ (27 ธ.ค. 69) ปรับลง 1.18% อยู่ที่ 49,279 เหรียญสหรัฐ\n\nที่มา: ประชาชาติธุรกิจ · 27 ธ.ค. 2569 07:03 น.",
-        "marketImpact": "คริปโต เคลื่อนไหว -1.21% ใน 24 ชม.",
+        "overview": "สรุปข่าวคริปโต 28 ธ.ค. BTC หลุด $50,000 เซย์เลอร์ตั้งเป้ากวาดบิตคอยน์ที่เหลือ 9 แสน BTC\n\nที่มา: efinanceThai · 28 ธ.ค. 2569 09:16 น.",
+        "marketImpact": "คริปโต เคลื่อนไหว -1.41% ใน 24 ชม.",
         "outlook": "อ่านข่าวต้นฉบับเพื่อดูรายละเอียดก่อนตัดสินใจ",
-        "sourceName": "ประชาชาติธุรกิจ",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PSHdVVldBcUJSdUloX0VmVVVZQU9wVno2eThCXzdQM0ZkZksyUkRFY1pHcE5vd3lHa1F5ZE4wRDJ4blEyMGIyUnhjdlJuMkZFZjJOdF9aRm1aVzQ?oc=5"
+        "sourceName": "efinanceThai",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOV1NOZzR3WGFuTkprbUgzM2E5a3h4bXl3N0FyMWdIRVdSV0xXYlNZOWZSZF9hYjNQN1BKOEJsTy1JU0pMR044X0I5WnVhMVpFeWJfakE2T2lyYWR0Wl9TbnlMMzJ2bHpJVkRBeVVhUkZ6T0lCRVJYUWQxUHoxYWVLbkYzcw?oc=5"
       }
     },
     {
       "id": "cat-2",
-      "title": "ราคาทองคำวันนี้ 27 ธันวาคม 2026: รอติดตามความผันผวนในช่วงสัปดาห์สุดท้ายของปี",
+      "title": "ฟิวเจอร์สหุ้นสหรัฐลดลง กังวลสหรัฐควบคุมการส่งออกชิป AI",
       "impact": "Medium",
-      "sentiment": "neutral",
-      "description": "Vietnam.vn · ตลาดที่เกี่ยวข้องเคลื่อนไหว +0.78% ใน 24 ชม.",
-      "category": "ทองคำ & น้ำมัน",
+      "sentiment": "negative",
+      "description": "bangkokbiznews · ตลาดที่เกี่ยวข้องเคลื่อนไหว +0.71% ใน 24 ชม.",
+      "category": "หุ้นสหรัฐฯ",
       "fullDetail": {
-        "overview": "ราคาทองคำวันนี้ 27 ธันวาคม 2026: รอติดตามความผันผวนในช่วงสัปดาห์สุดท้ายของปี\n\nที่มา: Vietnam.vn · 27 ธ.ค. 2569 07:25 น.",
-        "marketImpact": "ทองคำ & น้ำมัน เคลื่อนไหว +0.78% ใน 24 ชม.",
+        "overview": "ฟิวเจอร์สหุ้นสหรัฐลดลง กังวลสหรัฐควบคุมการส่งออกชิป AI\n\nที่มา: bangkokbiznews · 28 ธ.ค. 2569 09:05 น.",
+        "marketImpact": "หุ้นสหรัฐฯ เคลื่อนไหว +0.71% ใน 24 ชม.",
         "outlook": "อ่านข่าวต้นฉบับเพื่อดูรายละเอียดก่อนตัดสินใจ",
-        "sourceName": "Vietnam.vn",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMHVpZzZVdk5ZZHU3OXB5aWZiWGFOZXczRHUwd1E0NEVRWVYzc3ZudUtDUFJiOGZGa1llOWJYNmR4bWNlQjl5MTVTZ3FQRXFHM2M0a0lOcmxqTVU1TXllaHg2bk16Ti00SE4zM3RYNzdDMW93UHE3Qi1VQ3FsY0ZhYzNMYWVHamtCYU5SREdnRVg?oc=5"
+        "sourceName": "bangkokbiznews",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CNjRoTzRQcWQ2M0FIb3FhejhsNHppLVBkQnppY2lIMGppbU96cnVnWHdveHN4aHlkZlIyWDVyMW5KNDVjVkVpRkE0Z0RnR3VCSnlpVHdEREJ5eGVhMFhhM2ln?oc=5"
       }
     },
     {
       "id": "cat-3",
-      "title": "สิ่งที่วอลล์สตรีทกลัวที่สุดในปี 2027",
+      "title": "ทองคำเคลื่อนไหวในกรอบท่ามกลางการซื้อขายเบาบาง จับตารายงาน FOMC",
       "impact": "Medium",
       "sentiment": "neutral",
-      "description": "Vietnam.vn · ตลาดที่เกี่ยวข้องเคลื่อนไหว +0.71% ใน 24 ชม.",
-      "category": "หุ้นสหรัฐฯ",
+      "description": "ราคาทองคําวันนี้ · ตลาดที่เกี่ยวข้องเคลื่อนไหว -0.61% ใน 24 ชม.",
+      "category": "ทองคำ & น้ำมัน",
       "fullDetail": {
-        "overview": "สิ่งที่วอลล์สตรีทกลัวที่สุดในปี 2027\n\nที่มา: Vietnam.vn · 27 ธ.ค. 2569 05:18 น.",
-        "marketImpact": "หุ้นสหรัฐฯ เคลื่อนไหว +0.71% ใน 24 ชม.",
+        "overview": "ทองคำเคลื่อนไหวในกรอบท่ามกลางการซื้อขายเบาบาง จับตารายงาน FOMC\n\nที่มา: ราคาทองคําวันนี้ · 28 ธ.ค. 2569 08:38 น.",
+        "marketImpact": "ทองคำ & น้ำมัน เคลื่อนไหว -0.61% ใน 24 ชม.",
         "outlook": "อ่านข่าวต้นฉบับเพื่อดูรายละเอียดก่อนตัดสินใจ",
-        "sourceName": "Vietnam.vn",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTVDNDdEtNb2F5bkFxU2VldkZ5VFdiX3I1M25wQjBKdkE4VjQwVzMwMi1hUXc1MU1ZNWFxamR0enl3TmFTdm5ZdnR3T3N0OFBNamFyaTZxMzZVclFiZHZOZzJPS3FUeWIwaWhYT0Q2blE?oc=5"
+        "sourceName": "ราคาทองคําวันนี้",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi8wVBVV95cUxPalM3NUkxZFlJSWtEU0ZSZnI4UU5YeHdFMlhCUHpBVmxTVDA0YTJiTkhIeS16X3EyVENIVERiWXluYkpfNVpMYjU2T0JqR3hLZXRCZGF1RkZnOXhjVWh1T3FOcmp2ZWZZSFI0S25IYzhfYk9od2R2clRIN3hZUlVzYkV4eHV3bm1mRzNiblFZR0xGUFZ3Y3pYWldKQ2NhenRJQk54a1didm5HeFBBd3pDWVpOa2R2VktvZ1I4cWhjeWJHT2czZkJwTXZ2aVJZbDVtaklkRU5qQkxkbHRRNXdJVXdwZ2NnZ2h0dHN6c1dxZjc5MGExUHNzTHA0MHNXbi0yd0p0TkNLT1hyT2hkTHdJNlRDV3N3b2J0WlBGRVFnZXAxR3BBc1ZHR1EyS29Nb1VKa2RoUzNiQzIyTjlvTWd0QmxJdlNHMENVcXR6cmVndEoySUg2MEt3Q3V4Tk5ObkpKRnFNelJSczU0ckpuYzhNbU1FSWFPSUkxRkxvOXFLd2VJTnhvb2lheVluUkdTbnZsZEw4SkxFMUdNRTRWR0U5Q3ZxOTN6ZFg5VllXbzZrb3VpZHJUSG9faks3Rzc3S2taeFJRYl8wSlJfTms4UkN0dGVCaDE1c1FmNm9HNGV0RmxwdG5WX2JEUFpxM1VWY3liREZfMjlKdW5xYWw0TGxwdDdDLVpRMWFpdTlJeXY2SDdJZnpwR2hsd2N0S0dfc1RtTERMLS0zMVBsLVpDWGxhaFJQVUtmcWROTXJhWDJsTWliWXZxbmFJa084Ym9VZWloaFYydVpIVUpGaGlKemJUSWtDN2dOVnZvM080aEdxdWZ6SDlLNUh3QmZxMVZLcUxPT3owODAyVXM1N1RFZmRUZmhLa1BmWGZNeHFtUXQza01ZREdxM0lPRFVQRUE0NGdGOWQ1Y1U1cVNYRTRQa3d0YVliemNjekV4M2IyQW5RZVJpYVNVbE5fd2U1OUpQSS0talpZeUNxVzd1VU9PVU42SkZKRQ?oc=5"
       }
     }
   ],
   "watchItemsToday": [
     {
-      "time": "ทั้งวัน",
-      "event": "ตลาดหุ้นไทยและสหรัฐฯ ปิดทำการวันหยุดสุดสัปดาห์ (คริปโตยังเปิด 24 ชม.)",
+      "time": "10:00 น.",
+      "event": "ตลาดหุ้นไทย (SET) เปิดภาคเช้า",
+      "impact": "Medium",
+      "forecast": "SET ปิดล่าสุด 1,467.69 จุด (+0.23%)"
+    },
+    {
+      "time": "16:30 น.",
+      "event": "ตลาดหุ้นไทยปิดภาคบ่าย",
       "impact": "Low"
+    },
+    {
+      "time": "21:30 น.",
+      "event": "ตลาดหุ้นสหรัฐฯ เปิด",
+      "impact": "High",
+      "forecast": "S&P 500 ล่าสุด 7,430.93 (+0.71%) · VIX 14.8"
+    },
+    {
+      "time": "04:00 น.",
+      "event": "ตลาดหุ้นสหรัฐฯ ปิด (เช้าวันถัดไปตามเวลาไทย)",
+      "impact": "Medium"
     }
   ],
   "topGainers": [
@@ -118,15 +135,15 @@
   "topLosers": [
     {
       "symbol": "BZ",
-      "change": -2.99
-    },
-    {
-      "symbol": "SOL",
-      "change": -2.54
+      "change": -3.35
     },
     {
       "symbol": "INTC",
       "change": -1.6
+    },
+    {
+      "symbol": "ARM",
+      "change": -1.5
     }
   ],
   "dataStats": {
