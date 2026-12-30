@@ -1,96 +1,96 @@
 {
-  "generatedAt": "วันพุธที่ 30 ธันวาคม 2569 • 02:58 น.",
-  "generatedAtISO": "2026-12-29T19:58:30.264Z",
-  "headline": "ตลาดเช้านี้: S&P 500 อ่อนตัว -0.40% | ARM -3.84% | Bitcoin $47,791 (-2.4%)",
+  "generatedAt": "วันพุธที่ 30 ธันวาคม 2569 • 10:00 น.",
+  "generatedAtISO": "2026-12-30T03:00:08.336Z",
+  "headline": "ตลาดเช้านี้: S&P 500 อ่อนตัว -0.34% | ARM -3.92% | Bitcoin $48,173 (-1.6%)",
   "readingTimeSeconds": 45,
   "sentiment": "Bearish",
-  "fearGreedIndex": 66,
+  "fearGreedIndex": 67,
   "fearGreedBasis": "คำนวณจาก VIX 40% · สัดส่วนสินทรัพย์ที่ปรับขึ้น 30% · S&P 500 เทียบค่าเฉลี่ย 20 วัน 30%",
-  "marketStatusSummary": "Wall Street ปิดลบ S&P 500 -0.40% ที่ 7,389.48 จุด, Nasdaq -0.71% · ดัชนีความกลัว VIX อยู่ที่ 15.7 · SET +1.15% ที่ 1,485.83 จุด · Bitcoin 1 เดือน -20.3%",
+  "marketStatusSummary": "Wall Street ปิดลบ S&P 500 -0.34% ที่ 7,393.40 จุด, Nasdaq -0.61% · ดัชนีความกลัว VIX อยู่ที่ 15.6 · SET +1.15% ที่ 1,485.83 จุด · Bitcoin 1 เดือน -19.1%",
   "executiveSummary": [
-    "หุ้นสหรัฐฯ: S&P 500 อ่อนตัว -0.40% · ตัวนำ PLTR +0.22% · ตัวถ่วง ARM -3.84%",
-    "คริปโต: Bitcoin ปรับลง -2.40% ที่ $47,791 (7 วัน -2.8%, 1 เดือน -20.3%) · ETH $1,530 -2.74%",
-    "หุ้นไทย: SET ปรับขึ้น +1.15% ที่ 1,485.83 จุด · บวกเด่น CPALL +1.97% · ลบเด่น GULF +0.42%",
-    "ทองคำ ปรับลง -1.34% ที่ $3,555/oz · น้ำมันเบรนท์ $87.12 -3.36%"
+    "หุ้นสหรัฐฯ: S&P 500 อ่อนตัว -0.34% · ตัวนำ PLTR +0.83% · ตัวถ่วง ARM -3.92%",
+    "คริปโต: Bitcoin ปรับลง -1.62% ที่ $48,173 (7 วัน -2.1%, 1 เดือน -19.1%) · ETH $1,544 -1.86%",
+    "หุ้นไทย: SET ปรับขึ้น +1.15% ที่ 1,485.83 จุด · บวกเด่น CPALL +1.97% · ลบเด่น DELTA +0.52%",
+    "ทองคำ ทรงตัว -0.08% ที่ $3,562/oz · น้ำมันเบรนท์ $86.49 -3.22%"
   ],
   "detailedArticles": [
     {
       "id": "art-1",
       "title": "ตลาดหุ้นสหรัฐฯ",
-      "summary": "หุ้นสหรัฐฯ: S&P 500 อ่อนตัว -0.40% · ตัวนำ PLTR +0.22% · ตัวถ่วง ARM -3.84%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 6,885.91 จุด – สูงสุด 7,436.59 จุด · 5 วัน +0.6% · 1 เดือน +0.6%\n\nข่าวล่าสุด:\n• ดาวโจนส์ฟิวเจอร์ลบ ส่งสัญญาณวอลล์สตรีทร่วง ต่อเนื่องวานนี้ (RYT9)\n• วอลล์สตรีทเผชิญภัยคุกคามหลัก 3 ประการก่อนการซื้อขายปี 2027 (IDNFinancials)\n• ตลาดหุ้นวอลล์สตรีทเริ่มทรงตัว ขณะที่โลหะมีค่าฟื้นตัวหลังแรงเทขาย วันที่ (XTB.com)",
-      "sourceName": "RYT9",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9pN2dLX29PaVVORHNlTUtIb1hWM1BHSXJ3Nzh0NVFwVTdldjZzUXdGMk9mVWRoTmJrbW5KQzBMcUNsTEZIWklCb0pB?oc=5"
+      "summary": "หุ้นสหรัฐฯ: S&P 500 อ่อนตัว -0.34% · ตัวนำ PLTR +0.83% · ตัวถ่วง ARM -3.92%",
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 6,885.91 จุด – สูงสุด 7,436.59 จุด · 5 วัน +0.6% · 1 เดือน +0.7%\n\nข่าวล่าสุด:\n• สรุปสินทรัพย์โลก 2026 ปีที่ ‘หุ้น ทอง น้ำมัน’ ผันผวนสุดเหวี่ยง (bangkokbiznews)\n• \"หุ้นเอเชีย\" เปิดลบตามวอลล์สตรีท เซ่นแรงขายหุ้นเทคฯ จับตารายงานประชุมเฟด (ข่าวหุ้นธุรกิจออนไลน์)\n• 📊 หุ้นยุโรปปรับตัวขึ้น แต่ Bond Yields ที่สูงขึ้นกดดันบรรยากาศการลงทุนใน Wall Street (XTB.com)",
+      "sourceName": "bangkokbiznews",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xTXZUSE1ZazQwVEJrVVRDN2o2UXdSYkJ2OE5yZHBIZnFnY2V0N0p3OEg5aVpxQjQ1WTRqR3Bqb0pyNWhUSDBlUDFPUTNiZnVkLXJkN2NBb04wby1tN1pwdG5PeU0?oc=5"
     },
     {
       "id": "art-2",
       "title": "ตลาดคริปโต",
-      "summary": "คริปโต: Bitcoin ปรับลง -2.40% ที่ $47,791 (7 วัน -2.8%, 1 เดือน -20.3%) · ETH $1,530 -2.74%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $42,478 – สูงสุด $50,651 · 5 วัน -2.8% · 1 เดือน -20.3%\n\nข่าวล่าสุด:\n• Live Until 2027 ราคา: 2027/USD กราฟราคา มูลค่าตลาด และข่าวสารวันนี้ (Coingecko)\n• Solana ปี 2026: Alpenglow, บุกวอลล์สตรีท และปีที่ยากลำบากของ SOL (Bitcoin News)\n• รูเบนสไตน์แห่งคาร์ไลล์เตือน สหรัฐฯ อาจใช้เงินเฟ้อลดหนี้ 41T ดอลลาร์ (Bitcoin News)",
-      "sourceName": "Coingecko",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10ZlZjeGNzWW05eGEtYWNLT3pMbnQ1S1NpZkV6UVJjZjduQWRjZDFMeTNYbjZRdm1pOWtOYmtFTy00WjQyZFBobDc2Q1JqZkpLaEd2ZG1EajBOTEQ1Tmc?oc=5"
+      "summary": "คริปโต: Bitcoin ปรับลง -1.62% ที่ $48,173 (7 วัน -2.1%, 1 เดือน -19.1%) · ETH $1,544 -1.86%",
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $42,478 – สูงสุด $50,651 · 5 วัน -2.1% · 1 เดือน -19.1%\n\nข่าวล่าสุด:\n• สรุปข่าวคริปโต 30 ธ.ค. Bitcoin ย่อกลับใกล้ 48,000 ดอลลาร์ , 21Shares ปิด 9 ETF (efin.finance)\n• กรุงเทพธุรกิจ. . เปิดสถิติ 15 ปี บิตคอยน์ เดือนไหนรุ่ง! เดือนไหนร่วง? | Money Teller\n.\nBloomberg เผยสถิติ January Effect ของบิตคอยน์ ช่วงปี 2011–2025 พบว่าเดือนมกราคม บวกเฉลี่ยถึง 10.6% ขณะที่เดือนที่บิตคอยน์โดดเด่นที่สุด คือ พฤศจิกายน (+35.5%) และเดือนที่อ่อนตัวที่สุด คือ กันยายน (-4%) ซึ่งตัวเลขสถิตินี้ ทาง Coinbase ออกมาเตือนแล้วว่า อาจไม่การันตีกำไรเสมอไป ยังต้องติดตามสภาพคล่อง เงินทุนไหลเข้า-ออก และเศรษฐกิจมหภาคควบคู่ไปด้วย\n.\n.\n#Bitcoin #BTC #JanuaryEffect #MoneyTeller #กรุงเทพธุรกิจ (Facebook)\n• ราคาบิตคอยน์วันนี้ (30 ธ.ค. 69) ปรับลง 2.02% อยู่ที่ 48,018 เหรียญสหรัฐ (ประชาชาติธุรกิจ)",
+      "sourceName": "efin.finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRnUwWXV1YWJHOHJBelhFTzFDU3BEQW45MFQ1Tl9zVFJKdzVwRUgzM0R6RUFfSXVsZHRINVVLYl9fdlJPbnhlQUk5ZG9UNWFwRExLRDVEeV9hMnl6b3JUQlI4VHZnQ01meEpTaXY4bW5sTlM0NDlqd19LUEoycDdNWG10cmFoR1ZuZWpZ?oc=5"
     },
     {
       "id": "art-3",
       "title": "ตลาดหุ้นไทย",
-      "summary": "หุ้นไทย: SET ปรับขึ้น +1.15% ที่ 1,485.83 จุด · บวกเด่น CPALL +1.97% · ลบเด่น GULF +0.42%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 1,474.42 จุด – สูงสุด 1,489.21 จุด · 5 วัน +0.0% · 1 เดือน +0.0%\n\nข่าวล่าสุด:\n• “กองทุน-พร็อพ-ต่างชาติ” เคาะซื้อหุ้นไทย 8.5 พันล้าน ดัน SET ปิดบวก 17 จุด | ข่าวหุ้นธุรกิจ (LINE TODAY)\n• หุ้นไทย ปิดบวก 16.89 จุด รับเม็ดเงินกองทุน-Window Dressing จับตาปิดตลาดสิ้นปี | การเงินธนาคาร (LINE TODAY)\n• SET ปิดพุ่ง 17 จุด รับแรงซื้อกองทุน-Window Dressing ลุ้น THISA หนุนตลาด (ข่าวหุ้นธุรกิจออนไลน์)",
-      "sourceName": "LINE TODAY",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9PTXRDYllGNnJUZGNldmVJaGNDOXhyVDZJbkJPR3AwZURUZXlLT1VyaVR4NG9TNFJKOXp5ZFhjUTNhR25sbjk2V2xidUhUQVRYOWRydFFkb0RjUHVKNXptZnNHUWNCdmNtVm9NTHFsdWxSWWZEZWd3?oc=5"
+      "summary": "หุ้นไทย: SET ปรับขึ้น +1.15% ที่ 1,485.83 จุด · บวกเด่น CPALL +1.97% · ลบเด่น DELTA +0.52%",
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 1,474.42 จุด – สูงสุด 1,489.21 จุด · 5 วัน +0.0% · 1 เดือน +0.0%\n\nข่าวล่าสุด:\n• CGSI คาด SET ปรับฐานส่งท้ายปี เซ่น 3 ปัจจัยลบ ชู BDMS-CPALL หุ้นเด่น (ข่าวหุ้นธุรกิจออนไลน์)\n• แนวโน้ม SET ไซด์เวย์ส่งท้ายปี ชะลอลงทุนก่อนหยุดยาว บอนด์ยีลด์พุ่งกดดัน (ข่าวหุ้นธุรกิจออนไลน์)\n• Pi เคาะเป้า SET ปี 70 แตะ 1,630 จุด คัด 9 หุ้นเด่นน่าลงทุน (ข่าวหุ้นธุรกิจออนไลน์)",
+      "sourceName": "ข่าวหุ้นธุรกิจออนไลน์",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1XQTVjWkZmVHF0ZzF2cUV5Qm5HOFRUTXNFRThXSXFuVzk3SlNzYUJkVDFqY0duSkNoR0JidTNvaF9sWVpHVzdpNUtFRQ?oc=5"
     },
     {
       "id": "art-4",
       "title": "ทองคำ & น้ำมัน",
-      "summary": "ทองคำ ปรับลง -1.34% ที่ $3,555/oz · น้ำมันเบรนท์ $87.12 -3.36%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $3,550 – สูงสุด $3,881 · 5 วัน -2.2% · 1 เดือน -3.0%\n\nข่าวล่าสุด:\n• เปิดราศีต่อไปนี้ ดวงพลิกฟื้นใหญ่ ร่ำรวย หมดเคราะห์ (มุมข่าว)\n• ปิดตลาด!! สรุปราคาทองวันนี้ 29 ธ.ค. 69 (มุมข่าว)\n• จีนจะปรับอัตราภาษีนำเข้าสินค้ากว่า 900 รายการ โดยเริ่มตั้งแต่ปี 2027 (Vietnam.vn)",
+      "summary": "ทองคำ ทรงตัว -0.08% ที่ $3,562/oz · น้ำมันเบรนท์ $86.49 -3.22%",
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $3,541 – สูงสุด $3,881 · 5 วัน -1.3% · 1 เดือน -2.9%\n\nข่าวล่าสุด:\n• ถึงกับตกใจ! ราคาทองวันนี้ 30 ธ.ค.69 (มุมข่าว)\n• สรุปสินทรัพย์โลก 2026 ปีที่ ‘หุ้น ทอง น้ำมัน’ ผันผวนสุดเหวี่ยง (bangkokbiznews)\n• ประกาศแจ้ง! ราคาน้ำมันวันนี้ 30 ธ.ค. 69 (มุมข่าว)",
       "sourceName": "มุมข่าว",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xS3B1S3B2RUFfQlRfTzdQUkwxTW4zcGtkdUtTMFgtcmZwWGUyVG5nMEdFbmUyVUpYU3ZOYnVQNmRFRVdmYzE4N3lKSTBUNzh2a0RYdnBNRDRDVlEyWUE?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHRExSMnl4WFB3TDdkYWFOQ2ZTTENaUUplTXFhZDgwQ1hVeWplZ3pwNGVtRXMtaDZTYzl2WTBhUXBLRnU4QThSV0x4ZTVMQk83WWhtQg?oc=5"
     }
   ],
   "keyCatalysts": [
     {
       "id": "cat-1",
-      "title": "Live Until 2027 ราคา: 2027/USD กราฟราคา มูลค่าตลาด และข่าวสารวันนี้",
+      "title": "สรุปข่าวคริปโต 30 ธ.ค. Bitcoin ย่อกลับใกล้ 48,000 ดอลลาร์ , 21Shares ปิด 9 ETF",
       "impact": "High",
       "sentiment": "neutral",
-      "description": "Coingecko · ตลาดที่เกี่ยวข้องเคลื่อนไหว -2.40% ใน 24 ชม.",
+      "description": "efin.finance · ตลาดที่เกี่ยวข้องเคลื่อนไหว -1.62% ใน 24 ชม.",
       "category": "คริปโต",
       "fullDetail": {
-        "overview": "Live Until 2027 ราคา: 2027/USD กราฟราคา มูลค่าตลาด และข่าวสารวันนี้\n\nที่มา: Coingecko · 30 ธ.ค. 2569 02:39 น.",
-        "marketImpact": "คริปโต เคลื่อนไหว -2.40% ใน 24 ชม.",
+        "overview": "สรุปข่าวคริปโต 30 ธ.ค. Bitcoin ย่อกลับใกล้ 48,000 ดอลลาร์ , 21Shares ปิด 9 ETF\n\nที่มา: efin.finance · 30 ธ.ค. 2569 08:36 น.",
+        "marketImpact": "คริปโต เคลื่อนไหว -1.62% ใน 24 ชม.",
         "outlook": "อ่านข่าวต้นฉบับเพื่อดูรายละเอียดก่อนตัดสินใจ",
-        "sourceName": "Coingecko",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10ZlZjeGNzWW05eGEtYWNLT3pMbnQ1S1NpZkV6UVJjZjduQWRjZDFMeTNYbjZRdm1pOWtOYmtFTy00WjQyZFBobDc2Q1JqZkpLaEd2ZG1EajBOTEQ1Tmc?oc=5"
+        "sourceName": "efin.finance",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRnUwWXV1YWJHOHJBelhFTzFDU3BEQW45MFQ1Tl9zVFJKdzVwRUgzM0R6RUFfSXVsZHRINVVLYl9fdlJPbnhlQUk5ZG9UNWFwRExLRDVEeV9hMnl6b3JUQlI4VHZnQ01meEpTaXY4bW5sTlM0NDlqd19LUEoycDdNWG10cmFoR1ZuZWpZ?oc=5"
       }
     },
     {
       "id": "cat-2",
-      "title": "เปิดราศีต่อไปนี้ ดวงพลิกฟื้นใหญ่ ร่ำรวย หมดเคราะห์",
+      "title": "CGSI คาด SET ปรับฐานส่งท้ายปี เซ่น 3 ปัจจัยลบ ชู BDMS-CPALL หุ้นเด่น",
       "impact": "Medium",
-      "sentiment": "positive",
-      "description": "มุมข่าว · ตลาดที่เกี่ยวข้องเคลื่อนไหว -1.34% ใน 24 ชม.",
-      "category": "ทองคำ & น้ำมัน",
+      "sentiment": "negative",
+      "description": "ข่าวหุ้นธุรกิจออนไลน์ · ตลาดที่เกี่ยวข้องเคลื่อนไหว +1.15% ใน 24 ชม.",
+      "category": "หุ้นไทย",
       "fullDetail": {
-        "overview": "เปิดราศีต่อไปนี้ ดวงพลิกฟื้นใหญ่ ร่ำรวย หมดเคราะห์\n\nที่มา: มุมข่าว · 29 ธ.ค. 2569 20:50 น.",
-        "marketImpact": "ทองคำ & น้ำมัน เคลื่อนไหว -1.34% ใน 24 ชม.",
+        "overview": "CGSI คาด SET ปรับฐานส่งท้ายปี เซ่น 3 ปัจจัยลบ ชู BDMS-CPALL หุ้นเด่น\n\nที่มา: ข่าวหุ้นธุรกิจออนไลน์ · 30 ธ.ค. 2569 09:33 น.",
+        "marketImpact": "หุ้นไทย เคลื่อนไหว +1.15% ใน 24 ชม.",
         "outlook": "อ่านข่าวต้นฉบับเพื่อดูรายละเอียดก่อนตัดสินใจ",
-        "sourceName": "มุมข่าว",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xS3B1S3B2RUFfQlRfTzdQUkwxTW4zcGtkdUtTMFgtcmZwWGUyVG5nMEdFbmUyVUpYU3ZOYnVQNmRFRVdmYzE4N3lKSTBUNzh2a0RYdnBNRDRDVlEyWUE?oc=5"
+        "sourceName": "ข่าวหุ้นธุรกิจออนไลน์",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1XQTVjWkZmVHF0ZzF2cUV5Qm5HOFRUTXNFRThXSXFuVzk3SlNzYUJkVDFqY0duSkNoR0JidTNvaF9sWVpHVzdpNUtFRQ?oc=5"
       }
     },
     {
       "id": "cat-3",
-      "title": "“กองทุน-พร็อพ-ต่างชาติ” เคาะซื้อหุ้นไทย 8.5 พันล้าน ดัน SET ปิดบวก 17 จุด | ข่าวหุ้นธุรกิจ",
-      "impact": "Medium",
-      "sentiment": "positive",
-      "description": "LINE TODAY · ตลาดที่เกี่ยวข้องเคลื่อนไหว +1.15% ใน 24 ชม.",
-      "category": "หุ้นไทย",
+      "title": "สรุปสินทรัพย์โลก 2026 ปีที่ ‘หุ้น ทอง น้ำมัน’ ผันผวนสุดเหวี่ยง",
+      "impact": "Low",
+      "sentiment": "neutral",
+      "description": "bangkokbiznews · ตลาดที่เกี่ยวข้องเคลื่อนไหว -0.34% ใน 24 ชม.",
+      "category": "หุ้นสหรัฐฯ",
       "fullDetail": {
-        "overview": "“กองทุน-พร็อพ-ต่างชาติ” เคาะซื้อหุ้นไทย 8.5 พันล้าน ดัน SET ปิดบวก 17 จุด | ข่าวหุ้นธุรกิจ\n\nที่มา: LINE TODAY · 29 ธ.ค. 2569 20:38 น.",
-        "marketImpact": "หุ้นไทย เคลื่อนไหว +1.15% ใน 24 ชม.",
+        "overview": "สรุปสินทรัพย์โลก 2026 ปีที่ ‘หุ้น ทอง น้ำมัน’ ผันผวนสุดเหวี่ยง\n\nที่มา: bangkokbiznews · 30 ธ.ค. 2569 09:25 น.",
+        "marketImpact": "หุ้นสหรัฐฯ เคลื่อนไหว -0.34% ใน 24 ชม.",
         "outlook": "อ่านข่าวต้นฉบับเพื่อดูรายละเอียดก่อนตัดสินใจ",
-        "sourceName": "LINE TODAY",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9PTXRDYllGNnJUZGNldmVJaGNDOXhyVDZJbkJPR3AwZURUZXlLT1VyaVR4NG9TNFJKOXp5ZFhjUTNhR25sbjk2V2xidUhUQVRYOWRydFFkb0RjUHVKNXptZnNHUWNCdmNtVm9NTHFsdWxSWWZEZWd3?oc=5"
+        "sourceName": "bangkokbiznews",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xTXZUSE1ZazQwVEJrVVRDN2o2UXdSYkJ2OE5yZHBIZnFnY2V0N0p3OEg5aVpxQjQ1WTRqR3Bqb0pyNWhUSDBlUDFPUTNiZnVkLXJkN2NBb04wby1tN1pwdG5PeU0?oc=5"
       }
     }
   ],
@@ -110,7 +110,7 @@
       "time": "21:30 น.",
       "event": "ตลาดหุ้นสหรัฐฯ เปิด",
       "impact": "High",
-      "forecast": "S&P 500 ล่าสุด 7,389.48 (-0.40%) · VIX 15.7"
+      "forecast": "S&P 500 ล่าสุด 7,393.40 (-0.34%) · VIX 15.6"
     },
     {
       "time": "04:00 น.",
@@ -124,26 +124,26 @@
       "change": 1.97
     },
     {
-      "symbol": "BBL",
-      "change": 1.86
+      "symbol": "KBANK",
+      "change": 1.61
     },
     {
-      "symbol": "PTT",
-      "change": 1.84
+      "symbol": "BBL",
+      "change": 1.59
     }
   ],
   "topLosers": [
     {
       "symbol": "ARM",
-      "change": -3.84
+      "change": -3.92
     },
     {
       "symbol": "BZ",
-      "change": -3.36
+      "change": -3.22
     },
     {
-      "symbol": "ETH",
-      "change": -2.74
+      "symbol": "NFLX",
+      "change": -2.43
     }
   ],
   "dataStats": {
