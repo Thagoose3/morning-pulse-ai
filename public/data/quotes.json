@@ -3,15 +3,15 @@
     "symbol": "NVDA",
     "name": "NVIDIA",
     "group": "us",
-    "price": 134.23,
-    "change24h": -1.79,
-    "changeAmount": -2.44,
+    "price": 134.85,
+    "change24h": -1.33,
+    "changeAmount": -1.82,
     "high24h": 136.64,
     "low24h": 133.91,
-    "change5d": -4.67,
-    "change1m": -12.01,
-    "sma5": 138.94,
-    "sma20": 134.65,
+    "change5d": -4.23,
+    "change1m": -13.93,
+    "sma5": 139.06,
+    "sma20": 134.68,
     "low20": 118.25,
     "high20": 152.33,
     "sparkline": [
@@ -21,54 +21,54 @@
       141.85,
       140.11,
       136.67,
-      134.23
+      134.85
     ],
-    "marketTime": "2026-12-31T19:51:15.000Z",
-    "updatedAt": "2026-12-31T19:51:18.561Z",
+    "marketTime": "2026-12-31T21:00:00.000Z",
+    "updatedAt": "2027-01-01T03:14:19.883Z",
     "news": [
       {
-        "title": "The Stock Market Repeats a Pattern Not Seen in 27 Years. History Says This Could Come Next.",
-        "link": "https://www.fool.com/investing/2026/12/31/the-stock-market-repeats-a-pattern-not-seen-in-27-years-history-says-this-could-come-next/?.tsrc=rss",
+        "title": "Michael Burry Thinks AI’s Biggest Boom Is Already Over — Nvidia Is at the Center of His Warning",
+        "link": "https://finance.yahoo.com/technology/ai/articles/michael-burry-thinks-ai-biggest-013004675.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T19:07:01.000Z"
+        "publishedAt": "2027-01-01T01:30:04.000Z"
       },
       {
-        "title": "Wall Street veteran warns Anthropic stock investors about Nvidia",
-        "link": "https://www.thestreet.com/investing/stocks/wall-street-veteran-warns-anthropic-stock-investors-about-nvidia?.tsrc=rss",
+        "title": "This Is the Biggest Lesson for Investors After a Month of Stock Market Volatility",
+        "link": "https://www.fool.com/investing/2026/12/31/biggest-lesson-for-investors-after-month-of-stock-market-volatility/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T19:03:00.000Z"
+        "publishedAt": "2027-01-01T00:50:02.000Z"
       },
       {
-        "title": "Prediction: The 1 Energy Stock That SpaceX's AI Spending Will Make a Winner By 2030.",
-        "link": "https://www.fool.com/investing/2026/12/31/prediction-the-1-energy-stock-that-spacexs-ai-spending-will-make-a-winner-by-2030/?.tsrc=rss",
+        "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
+        "link": "https://www.fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T18:55:02.000Z"
+        "publishedAt": "2027-01-01T00:05:01.000Z"
       }
     ],
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
-      "confidence": 53,
-      "reasoning": "ราคา $134.23 อยู่ใต้ค่าเฉลี่ย 20 วัน ($134.65) 0.3% · 5 วัน -4.7% · 1 เดือน -12.0%",
+      "confidence": 52,
+      "reasoning": "ราคา $134.85 อยู่เหนือค่าเฉลี่ย 20 วัน ($134.68) 0.1% · 5 วัน -4.2% · 1 เดือน -13.9%",
       "support": "$118.25",
       "resistance": "$152.33",
-      "keyNews": "The Stock Market Repeats a Pattern Not Seen in 27 Years. History Says This Could Come Next.",
-      "sourceUrl": "https://www.fool.com/investing/2026/12/31/the-stock-market-repeats-a-pattern-not-seen-in-27-years-history-says-this-could-come-next/?.tsrc=rss"
+      "keyNews": "Michael Burry Thinks AI’s Biggest Boom Is Already Over — Nvidia Is at the Center of His Warning",
+      "sourceUrl": "https://finance.yahoo.com/technology/ai/articles/michael-burry-thinks-ai-biggest-013004675.html?.tsrc=rss"
     }
   },
   "TSLA": {
     "symbol": "TSLA",
     "name": "Tesla",
     "group": "us",
-    "price": 388.76,
-    "change24h": 0.31,
-    "changeAmount": 1.22,
-    "high24h": 391.66,
+    "price": 389.99,
+    "change24h": 0.63,
+    "changeAmount": 2.45,
+    "high24h": 393.19,
     "low24h": 383.6,
-    "change5d": -1.34,
-    "change1m": -6.04,
-    "sma5": 387.98,
-    "sma20": 379.68,
+    "change5d": -1.02,
+    "change1m": -8.12,
+    "sma5": 388.22,
+    "sma20": 379.74,
     "low20": 343.6,
     "high20": 430.5,
     "sparkline": [
@@ -78,10 +78,10 @@
       385.83,
       384.24,
       387.54,
-      388.76
+      389.99
     ],
-    "marketTime": "2026-12-31T19:51:17.000Z",
-    "updatedAt": "2026-12-31T19:51:18.783Z",
+    "marketTime": "2026-12-31T21:00:01.000Z",
+    "updatedAt": "2027-01-01T03:14:20.087Z",
     "news": [
       {
         "title": "Tesla debuts Optimus V3 in action",
@@ -96,17 +96,17 @@
         "publishedAt": "2026-12-31T17:58:13.000Z"
       },
       {
-        "title": "Musk Calls Cybercab “a Gamechanger.” Gary Marcus’s No Highways and 50 MPH Cap Say It’s Still Early",
-        "link": "https://www.tikr.com/blog/musk-calls-cybercab-a-gamechanger-gary-marcuss-no-highways-and-50-mph-cap-say-its-still-early?ref=yahoofinance&tlnk=yf-261231-g632g7g7&.tsrc=rss",
+        "title": "Tesla’s Robotaxi Fleet Passes 20 Million Autonomous Miles. So When Do the Miles Show Up in Revenue?",
+        "link": "https://www.tikr.com/blog/teslas-robotaxi-fleet-passes-20-million-autonomous-miles-so-when-do-the-miles-show-up-in-revenue?ref=yahoofinance&tlnk=yf-261231-jhx96934&.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T18:20:04.000Z"
+        "publishedAt": "2026-12-31T20:26:08.000Z"
       }
     ],
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
       "confidence": 57,
-      "reasoning": "ราคา $388.76 อยู่เหนือค่าเฉลี่ย 20 วัน ($379.68) 2.4% · 5 วัน -1.3% · 1 เดือน -6.0%",
+      "reasoning": "ราคา $389.99 อยู่เหนือค่าเฉลี่ย 20 วัน ($379.74) 2.7% · 5 วัน -1.0% · 1 เดือน -8.1%",
       "support": "$343.60",
       "resistance": "$430.50",
       "keyNews": "Tesla debuts Optimus V3 in action",
@@ -117,15 +117,15 @@
     "symbol": "AAPL",
     "name": "Apple",
     "group": "us",
-    "price": 336.52,
-    "change24h": -1.02,
-    "changeAmount": -3.46,
+    "price": 337.33,
+    "change24h": -0.78,
+    "changeAmount": -2.65,
     "high24h": 340.22,
     "low24h": 335.1,
-    "change5d": -1.73,
-    "change1m": -4.94,
-    "sma5": 341.87,
-    "sma20": 340.87,
+    "change5d": -1.49,
+    "change1m": -3.95,
+    "sma5": 342.03,
+    "sma20": 340.91,
     "low20": 323.2,
     "high20": 354.7,
     "sparkline": [
@@ -135,10 +135,10 @@
       343.76,
       343.4,
       339.98,
-      336.52
+      337.33
     ],
-    "marketTime": "2026-12-31T19:51:18.000Z",
-    "updatedAt": "2026-12-31T19:51:19.050Z",
+    "marketTime": "2026-12-31T21:00:01.000Z",
+    "updatedAt": "2027-01-01T03:14:20.319Z",
     "news": [
       {
         "title": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
@@ -153,17 +153,17 @@
         "publishedAt": "2026-12-31T14:00:00.000Z"
       },
       {
-        "title": "Apple Will Reportedly Pay Samsung About 30% More for Phone DRAM. So Much for Cheap Chinese Memory Rescuing Apple",
-        "link": "https://www.tikr.com/blog/apple-will-reportedly-pay-samsung-about-30-more-for-phone-dram-so-much-for-cheap-chinese-memory-rescuing-apple?ref=yahoofinance&tlnk=yf-261231-m44pfm6w&.tsrc=rss",
+        "title": "Apple’s $249 AirPods may be causing an unexpected iPhone problem",
+        "link": "https://www.thestreet.com/investing/apple-airpods-pro3-may-cause-unexpected-iphone-storage-problem?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T17:07:21.000Z"
+        "publishedAt": "2026-12-31T20:47:00.000Z"
       }
     ],
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
-      "confidence": 53,
-      "reasoning": "ราคา $336.52 อยู่ใต้ค่าเฉลี่ย 20 วัน ($340.87) 1.3% · 5 วัน -1.7% · 1 เดือน -4.9%",
+      "confidence": 51,
+      "reasoning": "ราคา $337.33 อยู่ใต้ค่าเฉลี่ย 20 วัน ($340.91) 1.1% · 5 วัน -1.5% · 1 เดือน -4.0%",
       "support": "$323.20",
       "resistance": "$354.70",
       "keyNews": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
@@ -174,15 +174,15 @@
     "symbol": "MSFT",
     "name": "Microsoft",
     "group": "us",
-    "price": 455.35,
-    "change24h": -1.48,
-    "changeAmount": -6.83,
+    "price": 457.31,
+    "change24h": -1.05,
+    "changeAmount": -4.86,
     "high24h": 462.6,
     "low24h": 452.99,
-    "change5d": -1.06,
-    "change1m": -6.54,
-    "sma5": 461.94,
-    "sma20": 452.18,
+    "change5d": -0.63,
+    "change1m": -3.82,
+    "sma5": 462.34,
+    "sma20": 452.28,
     "low20": 418.67,
     "high20": 477.83,
     "sparkline": [
@@ -192,11 +192,17 @@
       463.73,
       461.84,
       462.17,
-      455.35
+      457.31
     ],
-    "marketTime": "2026-12-31T19:51:15.000Z",
-    "updatedAt": "2026-12-31T19:51:19.286Z",
+    "marketTime": "2026-12-31T21:00:01.000Z",
+    "updatedAt": "2027-01-01T03:14:20.544Z",
     "news": [
+      {
+        "title": "Microsoft (MSFT) Declines More Than Market: Some Information for Investors",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-declines-more-market-214503765.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-31T21:45:03.000Z"
+      },
       {
         "title": "NexusTek Earns Microsoft Secure AI Productivity Advanced Specialization",
         "link": "https://finance.yahoo.com/technology/ai/articles/nexustek-earns-microsoft-secure-ai-192300307.html?.tsrc=rss",
@@ -208,38 +214,32 @@
         "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-corporation-msft-beats-expectations-175837091.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "publishedAt": "2026-12-31T17:58:37.000Z"
-      },
-      {
-        "title": "Microsoft’s AI Chief Is “Deeply Shaken by What We’re Seeing.” That Adds Regulatory Risk to Microsoft’s AI Spending",
-        "link": "https://www.tikr.com/blog/microsofts-ai-chief-is-deeply-shaken-by-what-were-seeing-that-adds-regulatory-risk-to-microsofts-ai-spending?ref=yahoofinance&tlnk=yf-261231-97v8c6pc&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T17:42:43.000Z"
       }
     ],
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
-      "confidence": 49,
-      "reasoning": "ราคา $455.35 อยู่เหนือค่าเฉลี่ย 20 วัน ($452.18) 0.7% · 5 วัน -1.1% · 1 เดือน -6.5%",
+      "confidence": 50,
+      "reasoning": "ราคา $457.31 อยู่เหนือค่าเฉลี่ย 20 วัน ($452.28) 1.1% · 5 วัน -0.6% · 1 เดือน -3.8%",
       "support": "$418.67",
       "resistance": "$477.83",
-      "keyNews": "NexusTek Earns Microsoft Secure AI Productivity Advanced Specialization",
-      "sourceUrl": "https://finance.yahoo.com/technology/ai/articles/nexustek-earns-microsoft-secure-ai-192300307.html?.tsrc=rss"
+      "keyNews": "Microsoft (MSFT) Declines More Than Market: Some Information for Investors",
+      "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-declines-more-market-214503765.html?.tsrc=rss"
     }
   },
   "PLTR": {
     "symbol": "PLTR",
     "name": "Palantir",
     "group": "us",
-    "price": 209.39,
-    "change24h": -1.66,
-    "changeAmount": -3.53,
+    "price": 210.54,
+    "change24h": -1.12,
+    "changeAmount": -2.38,
     "high24h": 215.2,
     "low24h": 207.15,
-    "change5d": 0.75,
-    "change1m": 24.35,
-    "sma5": 209.16,
-    "sma20": 193.65,
+    "change5d": 1.3,
+    "change1m": 16.61,
+    "sma5": 209.39,
+    "sma20": 193.71,
     "low20": 173.11,
     "high20": 216.19,
     "sparkline": [
@@ -249,10 +249,10 @@
       206.82,
       208.53,
       212.92,
-      209.39
+      210.54
     ],
-    "marketTime": "2026-12-31T19:51:18.000Z",
-    "updatedAt": "2026-12-31T19:51:19.508Z",
+    "marketTime": "2026-12-31T21:00:01.000Z",
+    "updatedAt": "2027-01-01T03:14:20.744Z",
     "news": [
       {
         "title": "Palantir stock closes at a record high, up 20% this year",
@@ -267,17 +267,17 @@
         "publishedAt": "2026-12-31T13:36:36.000Z"
       },
       {
-        "title": "Palantir Stock Just Hit a Record High. Here's the Big Software Stock I Think Has an Easier 2027 Ahead.",
-        "link": "https://www.fool.com/investing/2026/12/31/palantir-stock-just-hit-a-record-high-here-s-the-big-software-stock-i-think-has-an-easier-2027-ahead/?.tsrc=rss",
+        "title": "Palantir Stock at a Record High: Strong Business, Steep Price",
+        "link": "https://www.fool.com/investing/2026/12/31/palantir-stock-at-a-record-high-strong-business-steep-price/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T19:07:01.000Z"
+        "publishedAt": "2026-12-31T20:47:39.000Z"
       }
     ],
     "forecast": {
       "direction": "bullish",
       "signalLabel": "แนวโน้มขาขึ้น (Uptrend)",
-      "confidence": 79,
-      "reasoning": "ราคา $209.39 อยู่เหนือค่าเฉลี่ย 20 วัน ($193.65) 8.1% · 5 วัน +0.8% · 1 เดือน +24.4%",
+      "confidence": 82,
+      "reasoning": "ราคา $210.54 อยู่เหนือค่าเฉลี่ย 20 วัน ($193.71) 8.7% · 5 วัน +1.3% · 1 เดือน +16.6%",
       "support": "$173.11",
       "resistance": "$216.19",
       "keyNews": "Palantir stock closes at a record high, up 20% this year",
@@ -288,15 +288,15 @@
     "symbol": "AMD",
     "name": "AMD",
     "group": "us",
-    "price": 462.42,
-    "change24h": -2.25,
-    "changeAmount": -10.63,
+    "price": 466.37,
+    "change24h": -1.41,
+    "changeAmount": -6.68,
     "high24h": 473.74,
     "low24h": 459.07,
-    "change5d": -5.17,
-    "change1m": 8.1,
-    "sma5": 475.53,
-    "sma20": 459.97,
+    "change5d": -4.36,
+    "change1m": 0.58,
+    "sma5": 476.32,
+    "sma20": 460.17,
     "low20": 402.69,
     "high20": 515.64,
     "sparkline": [
@@ -306,54 +306,54 @@
       484.13,
       476.95,
       473.05,
-      462.42
+      466.37
     ],
-    "marketTime": "2026-12-31T19:51:15.000Z",
-    "updatedAt": "2026-12-31T19:51:19.684Z",
+    "marketTime": "2026-12-31T21:00:01.000Z",
+    "updatedAt": "2027-01-01T03:14:20.947Z",
     "news": [
       {
-        "title": "CBRS Hyperscaler Deals Lift Demand Visibility: Can It Beat AMD & INTC?",
-        "link": "https://finance.yahoo.com/technology/articles/cbrs-hyperscaler-deals-lift-demand-141000657.html?.tsrc=rss",
+        "title": "Intel Stock Is Up About 50% in 2026, and AMD's Has More Than Doubled. My Choice Between Them for 2027 Comes Down to Price.",
+        "link": "https://www.fool.com/investing/2026/12/31/intel-stock-is-up-about-50-in-2026-and-amd-s-has-more-than-doubled-my-choice-between-them-for-2027-comes-down-to-price/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T14:10:00.000Z"
+        "publishedAt": "2027-01-01T00:56:02.000Z"
       },
       {
-        "title": "‘AMD Venice Will Blow the Rest of the Market Out of the Water,’ Says SemiAnalysis’ Sagar Kumathe. AMD Is Up 118% This Year as AI Agents Lift CPU Demand",
-        "link": "https://247wallst.com/investing/2026/12/31/amd-venice-will-blow-the-rest-of-the-market-out-of-the-water-says-semianalysis-sagar-kumathe-amd-is-up-118-this-year-as-ai-agents-lift-cpu-demand/?.tsrc=rss",
+        "title": "Is Advanced Micro Devices (AMD) Undervalued After AI Demand Surged?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-undervalued-210747090.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T14:05:46.000Z"
+        "publishedAt": "2026-12-31T21:07:47.000Z"
       },
       {
-        "title": "Advanced Micro Devices vs. Taiwan Semiconductor Manufacturing: Which Stock Is a Better Buy for 2027?",
-        "link": "https://www.fool.com/coverage/better-buy/2026/12/31/advanced-micro-devices-vs-taiwan-semiconductor-manufacturing-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+        "title": "AMD vs. Intel: Here’s the 1 I’d Buy Heading Into 2027",
+        "link": "https://www.fool.com/investing/2026/12/31/amd-vs-intel-here-s-the-1-i-d-buy-heading-into-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T12:34:02.000Z"
+        "publishedAt": "2026-12-31T20:44:02.000Z"
       }
     ],
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
-      "confidence": 55,
-      "reasoning": "ราคา $462.42 อยู่เหนือค่าเฉลี่ย 20 วัน ($459.97) 0.5% · 5 วัน -5.2% · 1 เดือน +8.1%",
+      "confidence": 57,
+      "reasoning": "ราคา $466.37 อยู่เหนือค่าเฉลี่ย 20 วัน ($460.17) 1.3% · 5 วัน -4.4% · 1 เดือน +0.6%",
       "support": "$402.69",
       "resistance": "$515.64",
-      "keyNews": "CBRS Hyperscaler Deals Lift Demand Visibility: Can It Beat AMD & INTC?",
-      "sourceUrl": "https://finance.yahoo.com/technology/articles/cbrs-hyperscaler-deals-lift-demand-141000657.html?.tsrc=rss"
+      "keyNews": "Intel Stock Is Up About 50% in 2026, and AMD's Has More Than Doubled. My Choice Between Them for 2027 Comes Down to Price.",
+      "sourceUrl": "https://www.fool.com/investing/2026/12/31/intel-stock-is-up-about-50-in-2026-and-amd-s-has-more-than-doubled-my-choice-between-them-for-2027-comes-down-to-price/?.tsrc=rss"
     }
   },
   "META": {
     "symbol": "META",
     "name": "Meta",
     "group": "us",
-    "price": 698.34,
-    "change24h": -0.97,
-    "changeAmount": -6.86,
+    "price": 703.13,
+    "change24h": -0.29,
+    "changeAmount": -2.06,
     "high24h": 705,
     "low24h": 693.25,
-    "change5d": -4.37,
-    "change1m": 10.24,
-    "sma5": 718.32,
-    "sma20": 686.98,
+    "change5d": -3.71,
+    "change1m": 8.51,
+    "sma5": 719.28,
+    "sma20": 687.22,
     "low20": 622.45,
     "high20": 744.64,
     "sparkline": [
@@ -363,11 +363,17 @@
       729.11,
       722.07,
       705.19,
-      698.34
+      703.13
     ],
-    "marketTime": "2026-12-31T19:51:18.000Z",
-    "updatedAt": "2026-12-31T19:51:19.922Z",
+    "marketTime": "2026-12-31T21:00:01.000Z",
+    "updatedAt": "2027-01-01T03:14:21.213Z",
     "news": [
+      {
+        "title": "The 2027 AI trade: Buy intelligence, question infrastructure",
+        "link": "https://finance.yahoo.com/video/the-2027-ai-trade-buy-intelligence-question-infrastructure-212812917.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-31T21:28:12.000Z"
+      },
       {
         "title": "Markets wrap up trading year, restaurant bankruptcies surge in 2026",
         "link": "https://finance.yahoo.com/video/markets-wrap-up-trading-year-restaurant-bankruptcies-surge-in-2026-150521008.html?.tsrc=rss",
@@ -375,42 +381,36 @@
         "publishedAt": "2026-12-31T15:05:21.000Z"
       },
       {
-        "title": "Meta Platforms’ (META) New AI Agent Muse Is Reinforcing Investor Confidence in Its AI Strategy",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-ai-agent-180220372.html?.tsrc=rss",
+        "title": "Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/corning-glw-undervalued-ai-data-231331540.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T18:02:20.000Z"
-      },
-      {
-        "title": "If You Bought $1,000 of Facebook Stock in 2016 and Never Sold, Here’s What You’d Have Today",
-        "link": "https://247wallst.com/investing/2026/12/31/if-you-bought-1000-of-facebook-stock-in-2016-and-never-sold-heres-what-youd-have-today/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T17:47:53.000Z"
+        "publishedAt": "2026-12-31T23:13:31.000Z"
       }
     ],
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
-      "confidence": 58,
-      "reasoning": "ราคา $698.34 อยู่เหนือค่าเฉลี่ย 20 วัน ($686.98) 1.7% · 5 วัน -4.4% · 1 เดือน +10.2%",
+      "confidence": 60,
+      "reasoning": "ราคา $703.13 อยู่เหนือค่าเฉลี่ย 20 วัน ($687.22) 2.3% · 5 วัน -3.7% · 1 เดือน +8.5%",
       "support": "$622.45",
       "resistance": "$744.64",
-      "keyNews": "Markets wrap up trading year, restaurant bankruptcies surge in 2026",
-      "sourceUrl": "https://finance.yahoo.com/video/markets-wrap-up-trading-year-restaurant-bankruptcies-surge-in-2026-150521008.html?.tsrc=rss"
+      "keyNews": "The 2027 AI trade: Buy intelligence, question infrastructure",
+      "sourceUrl": "https://finance.yahoo.com/video/the-2027-ai-trade-buy-intelligence-question-infrastructure-212812917.html?.tsrc=rss"
     }
   },
   "GOOGL": {
     "symbol": "GOOGL",
     "name": "Alphabet",
     "group": "us",
-    "price": 280.01,
-    "change24h": -0.72,
-    "changeAmount": -2.04,
+    "price": 281.25,
+    "change24h": -0.28,
+    "changeAmount": -0.8,
     "high24h": 281.88,
     "low24h": 277.95,
-    "change5d": -3.25,
-    "change1m": -5.13,
-    "sma5": 286.14,
-    "sma20": 281.53,
+    "change5d": -2.82,
+    "change1m": -6.24,
+    "sma5": 286.38,
+    "sma20": 281.59,
     "low20": 259,
     "high20": 296.69,
     "sparkline": [
@@ -420,54 +420,54 @@
       290.16,
       285.55,
       282.05,
-      280.01
+      281.25
     ],
-    "marketTime": "2026-12-31T19:51:18.000Z",
-    "updatedAt": "2026-12-31T19:51:20.154Z",
+    "marketTime": "2026-12-31T21:00:00.000Z",
+    "updatedAt": "2027-01-01T03:14:21.416Z",
     "news": [
       {
-        "title": "What Moved BlackBerry Stock On Wednesday?",
-        "link": "https://www.trefis.com/stock/bb/articles/640807/what-moved-blackberry-stock-on-wednesday/2026-12-31?.tsrc=rss",
+        "title": "Musk on Google’s Gemini: “We Probably Need the 3.6T to Match Neon 2.” That’s a Win for Alphabet",
+        "link": "https://www.tikr.com/blog/musk-on-googles-gemini-we-probably-need-the-3-6t-to-match-neon-2-thats-a-win-for-alphabet?ref=yahoofinance&tlnk=yf-261231-chm4p4m8&.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T19:25:02.000Z"
+        "publishedAt": "2027-01-01T00:20:24.000Z"
       },
       {
-        "title": "Datadog stock hit after a reported breach, as hackers come for the cybersecurity watchdogs",
-        "link": "https://finance.yahoo.com/markets/article/datadog-stock-hit-after-a-reported-breach-as-hackers-come-for-the-cybersecurity-watchdogs-190936936.html?.tsrc=rss",
+        "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
+        "link": "https://www.fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T19:09:36.000Z"
+        "publishedAt": "2027-01-01T00:05:01.000Z"
       },
       {
-        "title": "Big Tech’s $1.2 Trillion Spending Bill for 2027 Beats the Rest of the S&P 500 Put Together",
-        "link": "https://247wallst.com/investing/2026/12/31/big-techs-1-2-trillion-spending-bill-for-2027-beats-the-rest-of-the-sp-500-put-together/?.tsrc=rss",
+        "title": "Bill Ackman Warns of “a Massive Global Cyber Security Problem.” That’s Great News for Palo Alto",
+        "link": "https://www.tikr.com/blog/bill-ackman-warns-of-a-massive-global-cyber-security-problem-thats-great-news-for-palo-alto?ref=yahoofinance&tlnk=yf-261231-mgrj722c&.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T19:02:05.000Z"
+        "publishedAt": "2026-12-31T22:59:46.000Z"
       }
     ],
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
-      "confidence": 52,
-      "reasoning": "ราคา $280.01 อยู่ใต้ค่าเฉลี่ย 20 วัน ($281.53) 0.5% · 5 วัน -3.3% · 1 เดือน -5.1%",
+      "confidence": 50,
+      "reasoning": "ราคา $281.25 อยู่ใต้ค่าเฉลี่ย 20 วัน ($281.59) 0.1% · 5 วัน -2.8% · 1 เดือน -6.2%",
       "support": "$259.00",
       "resistance": "$296.69",
-      "keyNews": "What Moved BlackBerry Stock On Wednesday?",
-      "sourceUrl": "https://www.trefis.com/stock/bb/articles/640807/what-moved-blackberry-stock-on-wednesday/2026-12-31?.tsrc=rss"
+      "keyNews": "Musk on Google’s Gemini: “We Probably Need the 3.6T to Match Neon 2.” That’s a Win for Alphabet",
+      "sourceUrl": "https://www.tikr.com/blog/musk-on-googles-gemini-we-probably-need-the-3-6t-to-match-neon-2-thats-a-win-for-alphabet?ref=yahoofinance&tlnk=yf-261231-chm4p4m8&.tsrc=rss"
     }
   },
   "AMZN": {
     "symbol": "AMZN",
     "name": "Amazon",
     "group": "us",
-    "price": 269.47,
-    "change24h": -0.87,
-    "changeAmount": -2.37,
+    "price": 270.02,
+    "change24h": -0.67,
+    "changeAmount": -1.82,
     "high24h": 271.97,
     "low24h": 267.48,
-    "change5d": -1.38,
-    "change1m": 4.15,
-    "sma5": 272.71,
-    "sma20": 262.27,
+    "change5d": -1.18,
+    "change1m": 2.87,
+    "sma5": 272.82,
+    "sma20": 262.29,
     "low20": 245.56,
     "high20": 275.6,
     "sparkline": [
@@ -477,54 +477,54 @@
       274.04,
       273.99,
       271.84,
-      269.47
+      270.02
     ],
-    "marketTime": "2026-12-31T19:51:18.000Z",
-    "updatedAt": "2026-12-31T19:51:20.376Z",
+    "marketTime": "2026-12-31T21:00:01.000Z",
+    "updatedAt": "2027-01-01T03:14:21.656Z",
     "news": [
       {
-        "title": "Markets wrap up trading year, restaurant bankruptcies surge in 2026",
-        "link": "https://finance.yahoo.com/video/markets-wrap-up-trading-year-restaurant-bankruptcies-surge-in-2026-150521008.html?.tsrc=rss",
+        "title": "Amazon.com (AMZN) Starts Delivery Robot Trials In Austin",
+        "link": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-starts-delivery-001018241.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T15:05:21.000Z"
+        "publishedAt": "2027-01-01T00:10:18.000Z"
       },
       {
-        "title": "Amazon is outperforming its hyperscaler rivals: 3 things to watch in 2027",
-        "link": "https://finance.yahoo.com/video/amazon-is-outperforming-its-hyperscaler-rivals-3-things-to-watch-in-2027-145848266.html?.tsrc=rss",
+        "title": "Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/corning-glw-undervalued-ai-data-231331540.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T14:58:48.000Z"
+        "publishedAt": "2026-12-31T23:13:31.000Z"
       },
       {
-        "title": "Tom Lee Has a New Favorite Magnificent 7 Stock for 2027 and It’s Not Tesla",
-        "link": "https://247wallst.com/investing/2026/12/31/tom-lee-has-a-new-favorite-magnificent-7-stock-for-2027-and-its-not-tesla/?.tsrc=rss",
+        "title": "3 Tech Giants to Buy in January and Hold for 20 Years",
+        "link": "https://www.fool.com/investing/2026/12/31/3-tech-giants-to-buy-in-january-and-hold-for-20-years/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T18:17:04.000Z"
+        "publishedAt": "2026-12-31T22:36:02.000Z"
       }
     ],
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
-      "confidence": 58,
-      "reasoning": "ราคา $269.47 อยู่เหนือค่าเฉลี่ย 20 วัน ($262.27) 2.7% · 5 วัน -1.4% · 1 เดือน +4.2%",
+      "confidence": 59,
+      "reasoning": "ราคา $270.02 อยู่เหนือค่าเฉลี่ย 20 วัน ($262.29) 2.9% · 5 วัน -1.2% · 1 เดือน +2.9%",
       "support": "$245.56",
       "resistance": "$275.60",
-      "keyNews": "Markets wrap up trading year, restaurant bankruptcies surge in 2026",
-      "sourceUrl": "https://finance.yahoo.com/video/markets-wrap-up-trading-year-restaurant-bankruptcies-surge-in-2026-150521008.html?.tsrc=rss"
+      "keyNews": "Amazon.com (AMZN) Starts Delivery Robot Trials In Austin",
+      "sourceUrl": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-starts-delivery-001018241.html?.tsrc=rss"
     }
   },
   "COIN": {
     "symbol": "COIN",
     "name": "Coinbase",
     "group": "us",
-    "price": 93.79,
-    "change24h": 0.53,
-    "changeAmount": 0.49,
+    "price": 94.46,
+    "change24h": 1.24,
+    "changeAmount": 1.16,
     "high24h": 98.71,
     "low24h": 93.32,
-    "change5d": -4.52,
-    "change1m": -9.74,
-    "sma5": 96.66,
-    "sma20": 96.25,
+    "change5d": -3.84,
+    "change1m": -13.81,
+    "sma5": 96.79,
+    "sma20": 96.28,
     "low20": 84.7,
     "high20": 111.72,
     "sparkline": [
@@ -534,11 +534,17 @@
       98.08,
       96.4,
       93.3,
-      93.79
+      94.46
     ],
-    "marketTime": "2026-12-31T19:51:16.000Z",
-    "updatedAt": "2026-12-31T19:51:20.595Z",
+    "marketTime": "2026-12-31T21:00:00.000Z",
+    "updatedAt": "2027-01-01T03:14:21.856Z",
     "news": [
+      {
+        "title": "Security Breach Could Be A Game Changer For Coinbase Stock (COIN)",
+        "link": "https://finance.yahoo.com/markets/crypto/articles/security-breach-could-game-changer-020933012.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2027-01-01T02:09:33.000Z"
+      },
       {
         "title": "A Judge Halts Stock Perpetuals, Finding Trump’s CFTC Likely Overstepped. That’s a Setback for Coinbase",
         "link": "https://www.tikr.com/blog/a-judge-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-thats-a-setback-for-coinbase?ref=yahoofinance&tlnk=yf-261231-682qcxrf&.tsrc=rss",
@@ -550,38 +556,32 @@
         "link": "https://www.trefis.com/stock/coin/articles/640641/how-much-more-could-you-lose-in-coinbase-stock/2026-12-31?.tsrc=rss",
         "source": "Yahoo Finance",
         "publishedAt": "2026-12-31T11:55:16.000Z"
-      },
-      {
-        "title": "Bitcoin Climbs Back Above $51,000 Hours After Fed Minutes Point to More Rate Hikes",
-        "link": "https://unchainedcrypto.com/bitcoin-climbs-back-above-51000-hours-after-fed-minutes-point-to-more-rate-hikes/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T10:45:15.000Z"
       }
     ],
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
-      "confidence": 62,
-      "reasoning": "ราคา $93.79 อยู่ใต้ค่าเฉลี่ย 20 วัน ($96.25) 2.6% · 5 วัน -4.5% · 1 เดือน -9.7%",
+      "confidence": 58,
+      "reasoning": "ราคา $94.46 อยู่ใต้ค่าเฉลี่ย 20 วัน ($96.28) 1.9% · 5 วัน -3.8% · 1 เดือน -13.8%",
       "support": "$84.70",
       "resistance": "$111.72",
-      "keyNews": "A Judge Halts Stock Perpetuals, Finding Trump’s CFTC Likely Overstepped. That’s a Setback for Coinbase",
-      "sourceUrl": "https://www.tikr.com/blog/a-judge-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-thats-a-setback-for-coinbase?ref=yahoofinance&tlnk=yf-261231-682qcxrf&.tsrc=rss"
+      "keyNews": "Security Breach Could Be A Game Changer For Coinbase Stock (COIN)",
+      "sourceUrl": "https://finance.yahoo.com/markets/crypto/articles/security-breach-could-game-changer-020933012.html?.tsrc=rss"
     }
   },
   "ARM": {
     "symbol": "ARM",
     "name": "Arm",
     "group": "us",
-    "price": 170.06,
-    "change24h": -3.04,
-    "changeAmount": -5.34,
+    "price": 171.56,
+    "change24h": -2.19,
+    "changeAmount": -3.84,
     "high24h": 174.82,
-    "low24h": 169.75,
-    "change5d": -9.35,
-    "change1m": -0.74,
-    "sma5": 179.43,
-    "sma20": 172.73,
+    "low24h": 169.65,
+    "change5d": -8.55,
+    "change1m": -4.41,
+    "sma5": 179.73,
+    "sma20": 172.8,
     "low20": 148.69,
     "high20": 199.69,
     "sparkline": [
@@ -591,10 +591,10 @@
       187.12,
       179.79,
       175.4,
-      170.06
+      171.56
     ],
-    "marketTime": "2026-12-31T19:51:15.000Z",
-    "updatedAt": "2026-12-31T19:51:20.840Z",
+    "marketTime": "2026-12-31T21:00:00.000Z",
+    "updatedAt": "2027-01-01T03:14:22.059Z",
     "news": [
       {
         "title": "Navitas Semiconductor Is Down 18% in 2026 While Arm Is Up 56%: Which Is the Better Buy?",
@@ -612,8 +612,8 @@
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
-      "confidence": 65,
-      "reasoning": "ราคา $170.06 อยู่ใต้ค่าเฉลี่ย 20 วัน ($172.73) 1.5% · 5 วัน -9.3% · 1 เดือน -0.7%",
+      "confidence": 61,
+      "reasoning": "ราคา $171.56 อยู่ใต้ค่าเฉลี่ย 20 วัน ($172.80) 0.7% · 5 วัน -8.6% · 1 เดือน -4.4%",
       "support": "$148.69",
       "resistance": "$199.69",
       "keyNews": "Navitas Semiconductor Is Down 18% in 2026 While Arm Is Up 56%: Which Is the Better Buy?",
@@ -624,15 +624,15 @@
     "symbol": "INTC",
     "name": "Intel",
     "group": "us",
-    "price": 54.95,
-    "change24h": -2.86,
-    "changeAmount": -1.62,
+    "price": 55.52,
+    "change24h": -1.86,
+    "changeAmount": -1.05,
     "high24h": 56.77,
-    "low24h": 54.8,
-    "change5d": -5.26,
-    "change1m": -7.18,
-    "sma5": 56.91,
-    "sma20": 56.54,
+    "low24h": 54.79,
+    "change5d": -4.28,
+    "change1m": -11.22,
+    "sma5": 57.02,
+    "sma20": 56.57,
     "low20": 51.28,
     "high20": 63.92,
     "sparkline": [
@@ -642,54 +642,54 @@
       58.44,
       57.5,
       56.57,
-      54.95
+      55.52
     ],
-    "marketTime": "2026-12-31T19:51:19.000Z",
-    "updatedAt": "2026-12-31T19:51:21.130Z",
+    "marketTime": "2026-12-31T21:00:00.000Z",
+    "updatedAt": "2027-01-01T03:14:22.278Z",
     "news": [
       {
-        "title": "CBRS Hyperscaler Deals Lift Demand Visibility: Can It Beat AMD & INTC?",
-        "link": "https://finance.yahoo.com/technology/articles/cbrs-hyperscaler-deals-lift-demand-141000657.html?.tsrc=rss",
+        "title": "Intel Stock Is Up About 50% in 2026, and AMD's Has More Than Doubled. My Choice Between Them for 2027 Comes Down to Price.",
+        "link": "https://www.fool.com/investing/2026/12/31/intel-stock-is-up-about-50-in-2026-and-amd-s-has-more-than-doubled-my-choice-between-them-for-2027-comes-down-to-price/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T14:10:00.000Z"
+        "publishedAt": "2027-01-01T00:56:02.000Z"
       },
       {
-        "title": "Server Supply, Not PCs, Could Lift Intel Stock",
-        "link": "https://www.trefis.com/stock/intc/articles/640708/server-supply-not-pcs-could-lift-intel-stock/2026-12-31?.tsrc=rss",
+        "title": "Intel (INTC) Stock Could Be Cheap Even With China Cash Flow Risk",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-stock-could-cheap-220550086.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T14:00:31.000Z"
+        "publishedAt": "2026-12-31T22:05:50.000Z"
       },
       {
-        "title": "Astera Labs and Intel Are Down 55%+ From Their Highs: Which Is the Better Buy?",
-        "link": "https://www.tikr.com/blog/astera-labs-and-intel-are-down-55-from-their-highs-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261231-7338ppc6&.tsrc=rss",
+        "title": "AMD vs. Intel: Here’s the 1 I’d Buy Heading Into 2027",
+        "link": "https://www.fool.com/investing/2026/12/31/amd-vs-intel-here-s-the-1-i-d-buy-heading-into-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T12:37:08.000Z"
+        "publishedAt": "2026-12-31T20:44:02.000Z"
       }
     ],
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
-      "confidence": 64,
-      "reasoning": "ราคา $54.95 อยู่ใต้ค่าเฉลี่ย 20 วัน ($56.54) 2.8% · 5 วัน -5.3% · 1 เดือน -7.2%",
+      "confidence": 59,
+      "reasoning": "ราคา $55.52 อยู่ใต้ค่าเฉลี่ย 20 วัน ($56.57) 1.9% · 5 วัน -4.3% · 1 เดือน -11.2%",
       "support": "$51.28",
       "resistance": "$63.92",
-      "keyNews": "CBRS Hyperscaler Deals Lift Demand Visibility: Can It Beat AMD & INTC?",
-      "sourceUrl": "https://finance.yahoo.com/technology/articles/cbrs-hyperscaler-deals-lift-demand-141000657.html?.tsrc=rss"
+      "keyNews": "Intel Stock Is Up About 50% in 2026, and AMD's Has More Than Doubled. My Choice Between Them for 2027 Comes Down to Price.",
+      "sourceUrl": "https://www.fool.com/investing/2026/12/31/intel-stock-is-up-about-50-in-2026-and-amd-s-has-more-than-doubled-my-choice-between-them-for-2027-comes-down-to-price/?.tsrc=rss"
     }
   },
   "NFLX": {
     "symbol": "NFLX",
     "name": "Netflix",
     "group": "us",
-    "price": 62.02,
-    "change24h": -0.41,
-    "changeAmount": -0.25,
-    "high24h": 62.2,
+    "price": 62.34,
+    "change24h": 0.1,
+    "changeAmount": 0.06,
+    "high24h": 62.41,
     "low24h": 61.47,
-    "change5d": -4.21,
-    "change1m": 0.72,
-    "sma5": 63.5,
-    "sma20": 61.31,
+    "change5d": -3.72,
+    "change1m": 2.16,
+    "sma5": 63.57,
+    "sma20": 61.32,
     "low20": 57.93,
     "high20": 65.75,
     "sparkline": [
@@ -699,10 +699,10 @@
       64.6,
       63.03,
       62.28,
-      62.02
+      62.34
     ],
-    "marketTime": "2026-12-31T19:51:19.000Z",
-    "updatedAt": "2026-12-31T19:51:21.350Z",
+    "marketTime": "2026-12-31T21:00:00.000Z",
+    "updatedAt": "2027-01-01T03:14:22.479Z",
     "news": [
       {
         "title": "Netflix Stock At Half Off Was Never The Bottom",
@@ -711,23 +711,23 @@
         "publishedAt": "2026-12-31T19:10:02.000Z"
       },
       {
+        "title": "Michael Burry Is Worried About Growth at Netflix, But Its Fundamentals Remain Solid",
+        "link": "https://www.barchart.com/story/news/9493638/michael-burry-is-worried-about-growth-at-netflix-but-its-fundamentals-remain-solid?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-31T14:00:04.000Z"
+      },
+      {
         "title": "Netflix Smashes 37-Year NFL Record, but Michael Burry Sees Trouble",
         "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-smashes-37-nfl-record-132827035.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "publishedAt": "2026-12-31T13:28:27.000Z"
-      },
-      {
-        "title": "Michael Burry Warns Netflix Despite Record 36 Million NFL Viewers",
-        "link": "https://finance.yahoo.com/media-advertising/articles/michael-burry-warns-netflix-despite-111809727.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T11:18:09.000Z"
       }
     ],
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
-      "confidence": 56,
-      "reasoning": "ราคา $62.02 อยู่เหนือค่าเฉลี่ย 20 วัน ($61.31) 1.2% · 5 วัน -4.2% · 1 เดือน +0.7%",
+      "confidence": 57,
+      "reasoning": "ราคา $62.34 อยู่เหนือค่าเฉลี่ย 20 วัน ($61.32) 1.7% · 5 วัน -3.7% · 1 เดือน +2.2%",
       "support": "$57.93",
       "resistance": "$65.75",
       "keyNews": "Netflix Stock At Half Off Was Never The Bottom",
@@ -738,15 +738,15 @@
     "symbol": "TSM",
     "name": "TSMC",
     "group": "us",
-    "price": 337.72,
-    "change24h": -1.07,
-    "changeAmount": -3.66,
+    "price": 339.09,
+    "change24h": -0.67,
+    "changeAmount": -2.29,
     "high24h": 343.03,
     "low24h": 336.69,
-    "change5d": -3.47,
-    "change1m": -7.57,
-    "sma5": 343.57,
-    "sma20": 343.43,
+    "change5d": -3.08,
+    "change1m": -10.37,
+    "sma5": 343.84,
+    "sma20": 343.49,
     "low20": 317.3,
     "high20": 381.87,
     "sparkline": [
@@ -756,10 +756,10 @@
       348.03,
       342.59,
       341.38,
-      337.72
+      339.09
     ],
-    "marketTime": "2026-12-31T19:51:20.000Z",
-    "updatedAt": "2026-12-31T19:51:21.580Z",
+    "marketTime": "2026-12-31T21:00:02.000Z",
+    "updatedAt": "2027-01-01T03:14:22.694Z",
     "news": [
       {
         "title": "Montaka Exited Taiwan Semiconductor Manufacturing Company Limited (TSM) Following Strong Gain",
@@ -783,8 +783,8 @@
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
-      "confidence": 57,
-      "reasoning": "ราคา $337.72 อยู่ใต้ค่าเฉลี่ย 20 วัน ($343.43) 1.7% · 5 วัน -3.5% · 1 เดือน -7.6%",
+      "confidence": 55,
+      "reasoning": "ราคา $339.09 อยู่ใต้ค่าเฉลี่ย 20 วัน ($343.49) 1.3% · 5 วัน -3.1% · 1 เดือน -10.4%",
       "support": "$317.30",
       "resistance": "$381.87",
       "keyNews": "Montaka Exited Taiwan Semiconductor Manufacturing Company Limited (TSM) Following Strong Gain",
@@ -795,17 +795,17 @@
     "symbol": "BTC-USD",
     "name": "Bitcoin",
     "group": "crypto",
-    "price": 49261.45,
-    "change24h": -1.36,
-    "changeAmount": -676.75,
-    "high24h": 51566.57,
-    "low24h": 49022.46,
-    "change5d": -0.07,
-    "change1m": -17.26,
-    "sma5": 49086.95,
-    "sma20": 47338.93,
+    "price": 49272,
+    "change24h": -1.33,
+    "changeAmount": -666.2,
+    "high24h": 49405.07,
+    "low24h": 49080.52,
+    "change5d": -0.05,
+    "change1m": -17.36,
+    "sma5": 49089.06,
+    "sma20": 47339.46,
     "low20": 42477.93,
-    "high20": 51566.57,
+    "high20": 50651.16,
     "sparkline": [
       49856.13,
       49297.64,
@@ -813,56 +813,56 @@
       48965.03,
       48033.08,
       49938.2,
-      49261.45
+      49272
     ],
-    "marketTime": "2026-12-31T19:51:20.000Z",
-    "updatedAt": "2026-12-31T19:51:21.801Z",
+    "marketTime": "2027-01-01T03:14:18.000Z",
+    "updatedAt": "2027-01-01T03:14:22.894Z",
     "news": [
       {
-        "title": "CryptoQuant Sees $99,000 Bitcoin in 2027, but Key Factors Could Shape Its Path",
-        "link": "https://www.cryptoprowl.com/releases/cryptoquant-sees-99000-bitcoin-in-2027-but-key-factors-could-shape-its-path-8591?.tsrc=rss",
+        "title": "Peter Schiff Tells Bitcoin Holders to Stop Hoping but His Own Pick Fell Just as Far",
+        "link": "https://beincrypto.com/peter-schiff-bitcoin-silver-crash/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T19:19:00.000Z"
+        "publishedAt": "2027-01-01T03:00:00.000Z"
       },
       {
-        "title": "Bitcoin Plunged 42% In 2026. Then Crypto Thieves Stole A Record $10 Billion, And AI Could Make Things Worse In 2027.",
-        "link": "https://www.ibtimes.com/crypto-hacks-binance-theft-losses-2026-3811467?.tsrc=rss",
+        "title": "What Riot Platforms (RIOT) Doubters Overlooked",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/riot-platforms-riot-doubters-overlooked-020807711.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T18:43:01.000Z"
+        "publishedAt": "2027-01-01T02:08:07.000Z"
       },
       {
-        "title": "Sector Update: Financial Stocks Fall in Afternoon Trading",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-fall-afternoon-184053148.html?.tsrc=rss",
+        "title": "MicroStrategy's New Financial Experiment Puts MSTR Stock on the Line",
+        "link": "https://beincrypto.com/microstrategy-daily-dividends-2027-mstr-stock/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T18:40:53.000Z"
+        "publishedAt": "2027-01-01T01:25:52.000Z"
       }
     ],
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
       "confidence": 61,
-      "reasoning": "ราคา $49,261 อยู่เหนือค่าเฉลี่ย 20 วัน ($47,339) 4.1% · 5 วัน -0.1% · 1 เดือน -17.3%",
+      "reasoning": "ราคา $49,272 อยู่เหนือค่าเฉลี่ย 20 วัน ($47,339) 4.1% · 5 วัน -0.1% · 1 เดือน -17.4%",
       "support": "$42,478",
-      "resistance": "$51,567",
-      "keyNews": "CryptoQuant Sees $99,000 Bitcoin in 2027, but Key Factors Could Shape Its Path",
-      "sourceUrl": "https://www.cryptoprowl.com/releases/cryptoquant-sees-99000-bitcoin-in-2027-but-key-factors-could-shape-its-path-8591?.tsrc=rss"
+      "resistance": "$50,651",
+      "keyNews": "Peter Schiff Tells Bitcoin Holders to Stop Hoping but His Own Pick Fell Just as Far",
+      "sourceUrl": "https://beincrypto.com/peter-schiff-bitcoin-silver-crash/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
     }
   },
   "BTC": {
     "symbol": "BTC-USD",
     "name": "Bitcoin",
     "group": "crypto",
-    "price": 49261.45,
-    "change24h": -1.36,
-    "changeAmount": -676.75,
-    "high24h": 51566.57,
-    "low24h": 49022.46,
-    "change5d": -0.07,
-    "change1m": -17.26,
-    "sma5": 49086.95,
-    "sma20": 47338.93,
+    "price": 49272,
+    "change24h": -1.33,
+    "changeAmount": -666.2,
+    "high24h": 49405.07,
+    "low24h": 49080.52,
+    "change5d": -0.05,
+    "change1m": -17.36,
+    "sma5": 49089.06,
+    "sma20": 47339.46,
     "low20": 42477.93,
-    "high20": 51566.57,
+    "high20": 50651.16,
     "sparkline": [
       49856.13,
       49297.64,
@@ -870,56 +870,56 @@
       48965.03,
       48033.08,
       49938.2,
-      49261.45
+      49272
     ],
-    "marketTime": "2026-12-31T19:51:20.000Z",
-    "updatedAt": "2026-12-31T19:51:21.801Z",
+    "marketTime": "2027-01-01T03:14:18.000Z",
+    "updatedAt": "2027-01-01T03:14:22.894Z",
     "news": [
       {
-        "title": "CryptoQuant Sees $99,000 Bitcoin in 2027, but Key Factors Could Shape Its Path",
-        "link": "https://www.cryptoprowl.com/releases/cryptoquant-sees-99000-bitcoin-in-2027-but-key-factors-could-shape-its-path-8591?.tsrc=rss",
+        "title": "Peter Schiff Tells Bitcoin Holders to Stop Hoping but His Own Pick Fell Just as Far",
+        "link": "https://beincrypto.com/peter-schiff-bitcoin-silver-crash/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T19:19:00.000Z"
+        "publishedAt": "2027-01-01T03:00:00.000Z"
       },
       {
-        "title": "Bitcoin Plunged 42% In 2026. Then Crypto Thieves Stole A Record $10 Billion, And AI Could Make Things Worse In 2027.",
-        "link": "https://www.ibtimes.com/crypto-hacks-binance-theft-losses-2026-3811467?.tsrc=rss",
+        "title": "What Riot Platforms (RIOT) Doubters Overlooked",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/riot-platforms-riot-doubters-overlooked-020807711.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T18:43:01.000Z"
+        "publishedAt": "2027-01-01T02:08:07.000Z"
       },
       {
-        "title": "Sector Update: Financial Stocks Fall in Afternoon Trading",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-fall-afternoon-184053148.html?.tsrc=rss",
+        "title": "MicroStrategy's New Financial Experiment Puts MSTR Stock on the Line",
+        "link": "https://beincrypto.com/microstrategy-daily-dividends-2027-mstr-stock/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T18:40:53.000Z"
+        "publishedAt": "2027-01-01T01:25:52.000Z"
       }
     ],
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
       "confidence": 61,
-      "reasoning": "ราคา $49,261 อยู่เหนือค่าเฉลี่ย 20 วัน ($47,339) 4.1% · 5 วัน -0.1% · 1 เดือน -17.3%",
+      "reasoning": "ราคา $49,272 อยู่เหนือค่าเฉลี่ย 20 วัน ($47,339) 4.1% · 5 วัน -0.1% · 1 เดือน -17.4%",
       "support": "$42,478",
-      "resistance": "$51,567",
-      "keyNews": "CryptoQuant Sees $99,000 Bitcoin in 2027, but Key Factors Could Shape Its Path",
-      "sourceUrl": "https://www.cryptoprowl.com/releases/cryptoquant-sees-99000-bitcoin-in-2027-but-key-factors-could-shape-its-path-8591?.tsrc=rss"
+      "resistance": "$50,651",
+      "keyNews": "Peter Schiff Tells Bitcoin Holders to Stop Hoping but His Own Pick Fell Just as Far",
+      "sourceUrl": "https://beincrypto.com/peter-schiff-bitcoin-silver-crash/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
     }
   },
   "ETH-USD": {
     "symbol": "ETH-USD",
     "name": "Ethereum",
     "group": "crypto",
-    "price": 1586.96,
-    "change24h": -0.48,
-    "changeAmount": -7.6,
-    "high24h": 1654.23,
-    "low24h": 1578.61,
-    "change5d": 0.56,
-    "change1m": -4.58,
-    "sma5": 1573.64,
-    "sma20": 1512.58,
+    "price": 1592.08,
+    "change24h": -0.16,
+    "changeAmount": -2.48,
+    "high24h": 1601.71,
+    "low24h": 1584.84,
+    "change5d": 0.89,
+    "change1m": -4.19,
+    "sma5": 1574.66,
+    "sma20": 1512.83,
     "low20": 1303.34,
-    "high20": 1654.23,
+    "high20": 1623.67,
     "sparkline": [
       1587.82,
       1578.08,
@@ -927,56 +927,56 @@
       1572.89,
       1536.23,
       1594.56,
-      1586.96
+      1592.08
     ],
-    "marketTime": "2026-12-31T19:51:19.000Z",
-    "updatedAt": "2026-12-31T19:51:22.016Z",
+    "marketTime": "2027-01-01T03:14:18.000Z",
+    "updatedAt": "2027-01-01T03:14:23.096Z",
     "news": [
       {
-        "title": "Could New US Stablecoin Rules Change XRP’s Role in Ripple Payments?",
-        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/31/could-new-us-stablecoin-rules-change-xrps-role-in-ripple-payments/?.tsrc=rss",
+        "title": "Security Breach Could Be A Game Changer For Coinbase Stock (COIN)",
+        "link": "https://finance.yahoo.com/markets/crypto/articles/security-breach-could-game-changer-020933012.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T18:16:58.000Z"
+        "publishedAt": "2027-01-01T02:09:33.000Z"
       },
       {
-        "title": "Trading Stocks for Gold or Crypto? Watch for These 3 Tax Surprises",
-        "link": "https://moneylion.com/trending/money/trading-stocks-gold-crypto-tax-surprises?.tsrc=rss",
+        "title": "Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000. Can Crypto Rebound in 2027?",
+        "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/crypto-market-today-dec-31-bitcoin-s-rally-fizzles-as-prices-slip-below-usd50-000-can-crypto-rebound-in-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T17:00:38.000Z"
+        "publishedAt": "2026-12-31T22:14:04.000Z"
       },
       {
-        "title": "Can Bitcoin Hold Above $50,000 Going Into 2027?",
-        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/31/can-bitcoin-hold-above-50000-going-into-2027/?.tsrc=rss",
+        "title": "Ethereum Researcher Warns $500M in Crypto Privacy Pools Could Be at Risk",
+        "link": "https://www.cryptoprowl.com/releases/ethereum-researcher-warns-500m-in-crypto-privacy-pools-could-be-at-risk-8593?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T16:38:15.000Z"
+        "publishedAt": "2026-12-31T19:08:00.000Z"
       }
     ],
     "forecast": {
       "direction": "bullish",
       "signalLabel": "แนวโน้มขาขึ้น (Uptrend)",
-      "confidence": 66,
-      "reasoning": "ราคา $1,587 อยู่เหนือค่าเฉลี่ย 20 วัน ($1,513) 4.9% · 5 วัน +0.6% · 1 เดือน -4.6%",
+      "confidence": 67,
+      "reasoning": "ราคา $1,592 อยู่เหนือค่าเฉลี่ย 20 วัน ($1,513) 5.2% · 5 วัน +0.9% · 1 เดือน -4.2%",
       "support": "$1,303",
-      "resistance": "$1,654",
-      "keyNews": "Could New US Stablecoin Rules Change XRP’s Role in Ripple Payments?",
-      "sourceUrl": "https://247wallst.com/investing/cryptocurrency/2026/12/31/could-new-us-stablecoin-rules-change-xrps-role-in-ripple-payments/?.tsrc=rss"
+      "resistance": "$1,624",
+      "keyNews": "Security Breach Could Be A Game Changer For Coinbase Stock (COIN)",
+      "sourceUrl": "https://finance.yahoo.com/markets/crypto/articles/security-breach-could-game-changer-020933012.html?.tsrc=rss"
     }
   },
   "ETH": {
     "symbol": "ETH-USD",
     "name": "Ethereum",
     "group": "crypto",
-    "price": 1586.96,
-    "change24h": -0.48,
-    "changeAmount": -7.6,
-    "high24h": 1654.23,
-    "low24h": 1578.61,
-    "change5d": 0.56,
-    "change1m": -4.58,
-    "sma5": 1573.64,
-    "sma20": 1512.58,
+    "price": 1592.08,
+    "change24h": -0.16,
+    "changeAmount": -2.48,
+    "high24h": 1601.71,
+    "low24h": 1584.84,
+    "change5d": 0.89,
+    "change1m": -4.19,
+    "sma5": 1574.66,
+    "sma20": 1512.83,
     "low20": 1303.34,
-    "high20": 1654.23,
+    "high20": 1623.67,
     "sparkline": [
       1587.82,
       1578.08,
@@ -984,22 +984,79 @@
       1572.89,
       1536.23,
       1594.56,
-      1586.96
+      1592.08
     ],
-    "marketTime": "2026-12-31T19:51:19.000Z",
-    "updatedAt": "2026-12-31T19:51:22.016Z",
+    "marketTime": "2027-01-01T03:14:18.000Z",
+    "updatedAt": "2027-01-01T03:14:23.096Z",
     "news": [
       {
-        "title": "Could New US Stablecoin Rules Change XRP’s Role in Ripple Payments?",
-        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/31/could-new-us-stablecoin-rules-change-xrps-role-in-ripple-payments/?.tsrc=rss",
+        "title": "Security Breach Could Be A Game Changer For Coinbase Stock (COIN)",
+        "link": "https://finance.yahoo.com/markets/crypto/articles/security-breach-could-game-changer-020933012.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T18:16:58.000Z"
+        "publishedAt": "2027-01-01T02:09:33.000Z"
       },
       {
-        "title": "Trading Stocks for Gold or Crypto? Watch for These 3 Tax Surprises",
-        "link": "https://moneylion.com/trending/money/trading-stocks-gold-crypto-tax-surprises?.tsrc=rss",
+        "title": "Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000. Can Crypto Rebound in 2027?",
+        "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/crypto-market-today-dec-31-bitcoin-s-rally-fizzles-as-prices-slip-below-usd50-000-can-crypto-rebound-in-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T17:00:38.000Z"
+        "publishedAt": "2026-12-31T22:14:04.000Z"
+      },
+      {
+        "title": "Ethereum Researcher Warns $500M in Crypto Privacy Pools Could Be at Risk",
+        "link": "https://www.cryptoprowl.com/releases/ethereum-researcher-warns-500m-in-crypto-privacy-pools-could-be-at-risk-8593?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-31T19:08:00.000Z"
+      }
+    ],
+    "forecast": {
+      "direction": "bullish",
+      "signalLabel": "แนวโน้มขาขึ้น (Uptrend)",
+      "confidence": 67,
+      "reasoning": "ราคา $1,592 อยู่เหนือค่าเฉลี่ย 20 วัน ($1,513) 5.2% · 5 วัน +0.9% · 1 เดือน -4.2%",
+      "support": "$1,303",
+      "resistance": "$1,624",
+      "keyNews": "Security Breach Could Be A Game Changer For Coinbase Stock (COIN)",
+      "sourceUrl": "https://finance.yahoo.com/markets/crypto/articles/security-breach-could-game-changer-020933012.html?.tsrc=rss"
+    }
+  },
+  "SOL-USD": {
+    "symbol": "SOL-USD",
+    "name": "Solana",
+    "group": "crypto",
+    "price": 60.02,
+    "change24h": -0.57,
+    "changeAmount": -0.35,
+    "high24h": 60.11,
+    "low24h": 59.46,
+    "change5d": 0.15,
+    "change1m": -17.11,
+    "sma5": 59.88,
+    "sma20": 58.62,
+    "low20": 53,
+    "high20": 62.58,
+    "sparkline": [
+      61.36,
+      59.93,
+      59.75,
+      60.01,
+      59.28,
+      60.37,
+      60.02
+    ],
+    "marketTime": "2027-01-01T03:14:15.000Z",
+    "updatedAt": "2027-01-01T03:14:23.295Z",
+    "news": [
+      {
+        "title": "Security Breach Could Be A Game Changer For Coinbase Stock (COIN)",
+        "link": "https://finance.yahoo.com/markets/crypto/articles/security-breach-could-game-changer-020933012.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2027-01-01T02:09:33.000Z"
+      },
+      {
+        "title": "Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000. Can Crypto Rebound in 2027?",
+        "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/crypto-market-today-dec-31-bitcoin-s-rally-fizzles-as-prices-slip-below-usd50-000-can-crypto-rebound-in-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-31T22:14:04.000Z"
       },
       {
         "title": "Can Bitcoin Hold Above $50,000 Going Into 2027?",
@@ -1011,86 +1068,29 @@
     "forecast": {
       "direction": "bullish",
       "signalLabel": "แนวโน้มขาขึ้น (Uptrend)",
-      "confidence": 66,
-      "reasoning": "ราคา $1,587 อยู่เหนือค่าเฉลี่ย 20 วัน ($1,513) 4.9% · 5 วัน +0.6% · 1 เดือน -4.6%",
-      "support": "$1,303",
-      "resistance": "$1,654",
-      "keyNews": "Could New US Stablecoin Rules Change XRP’s Role in Ripple Payments?",
-      "sourceUrl": "https://247wallst.com/investing/cryptocurrency/2026/12/31/could-new-us-stablecoin-rules-change-xrps-role-in-ripple-payments/?.tsrc=rss"
-    }
-  },
-  "SOL-USD": {
-    "symbol": "SOL-USD",
-    "name": "Solana",
-    "group": "crypto",
-    "price": 59.34,
-    "change24h": -1.7,
-    "changeAmount": -1.03,
-    "high24h": 62.66,
-    "low24h": 59.1,
-    "change5d": -0.98,
-    "change1m": -18.12,
-    "sma5": 59.75,
-    "sma20": 58.58,
-    "low20": 53,
-    "high20": 62.66,
-    "sparkline": [
-      61.36,
-      59.93,
-      59.75,
-      60.01,
-      59.28,
-      60.37,
-      59.34
-    ],
-    "marketTime": "2026-12-31T19:51:19.000Z",
-    "updatedAt": "2026-12-31T19:51:22.236Z",
-    "news": [
-      {
-        "title": "Can Bitcoin Hold Above $50,000 Going Into 2027?",
-        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/31/can-bitcoin-hold-above-50000-going-into-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T16:38:15.000Z"
-      },
-      {
-        "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
-        "link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T16:01:03.000Z"
-      },
-      {
-        "title": "Better Buy in 2027: XRP, Solana, or Bitcoin?",
-        "link": "https://www.fool.com/investing/2026/12/31/better-buy-in-2027-xrp-solana-or-bitcoin/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T11:22:02.000Z"
-      }
-    ],
-    "forecast": {
-      "direction": "neutral",
-      "signalLabel": "แกว่งในกรอบ (Sideways)",
-      "confidence": 52,
-      "reasoning": "ราคา $59.34 อยู่เหนือค่าเฉลี่ย 20 วัน ($58.58) 1.3% · 5 วัน -1.0% · 1 เดือน -18.1%",
+      "confidence": 55,
+      "reasoning": "ราคา $60.02 อยู่เหนือค่าเฉลี่ย 20 วัน ($58.62) 2.4% · 5 วัน +0.1% · 1 เดือน -17.1%",
       "support": "$53.00",
-      "resistance": "$62.66",
-      "keyNews": "Can Bitcoin Hold Above $50,000 Going Into 2027?",
-      "sourceUrl": "https://247wallst.com/investing/cryptocurrency/2026/12/31/can-bitcoin-hold-above-50000-going-into-2027/?.tsrc=rss"
+      "resistance": "$62.58",
+      "keyNews": "Security Breach Could Be A Game Changer For Coinbase Stock (COIN)",
+      "sourceUrl": "https://finance.yahoo.com/markets/crypto/articles/security-breach-could-game-changer-020933012.html?.tsrc=rss"
     }
   },
   "SOL": {
     "symbol": "SOL-USD",
     "name": "Solana",
     "group": "crypto",
-    "price": 59.34,
-    "change24h": -1.7,
-    "changeAmount": -1.03,
-    "high24h": 62.66,
-    "low24h": 59.1,
-    "change5d": -0.98,
-    "change1m": -18.12,
-    "sma5": 59.75,
-    "sma20": 58.58,
+    "price": 60.02,
+    "change24h": -0.57,
+    "changeAmount": -0.35,
+    "high24h": 60.11,
+    "low24h": 59.46,
+    "change5d": 0.15,
+    "change1m": -17.11,
+    "sma5": 59.88,
+    "sma20": 58.62,
     "low20": 53,
-    "high20": 62.66,
+    "high20": 62.58,
     "sparkline": [
       61.36,
       59.93,
@@ -1098,54 +1098,54 @@
       60.01,
       59.28,
       60.37,
-      59.34
+      60.02
     ],
-    "marketTime": "2026-12-31T19:51:19.000Z",
-    "updatedAt": "2026-12-31T19:51:22.236Z",
+    "marketTime": "2027-01-01T03:14:15.000Z",
+    "updatedAt": "2027-01-01T03:14:23.295Z",
     "news": [
+      {
+        "title": "Security Breach Could Be A Game Changer For Coinbase Stock (COIN)",
+        "link": "https://finance.yahoo.com/markets/crypto/articles/security-breach-could-game-changer-020933012.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2027-01-01T02:09:33.000Z"
+      },
+      {
+        "title": "Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000. Can Crypto Rebound in 2027?",
+        "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/crypto-market-today-dec-31-bitcoin-s-rally-fizzles-as-prices-slip-below-usd50-000-can-crypto-rebound-in-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-31T22:14:04.000Z"
+      },
       {
         "title": "Can Bitcoin Hold Above $50,000 Going Into 2027?",
         "link": "https://247wallst.com/investing/cryptocurrency/2026/12/31/can-bitcoin-hold-above-50000-going-into-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
         "publishedAt": "2026-12-31T16:38:15.000Z"
-      },
-      {
-        "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
-        "link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T16:01:03.000Z"
-      },
-      {
-        "title": "Better Buy in 2027: XRP, Solana, or Bitcoin?",
-        "link": "https://www.fool.com/investing/2026/12/31/better-buy-in-2027-xrp-solana-or-bitcoin/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T11:22:02.000Z"
       }
     ],
     "forecast": {
-      "direction": "neutral",
-      "signalLabel": "แกว่งในกรอบ (Sideways)",
-      "confidence": 52,
-      "reasoning": "ราคา $59.34 อยู่เหนือค่าเฉลี่ย 20 วัน ($58.58) 1.3% · 5 วัน -1.0% · 1 เดือน -18.1%",
+      "direction": "bullish",
+      "signalLabel": "แนวโน้มขาขึ้น (Uptrend)",
+      "confidence": 55,
+      "reasoning": "ราคา $60.02 อยู่เหนือค่าเฉลี่ย 20 วัน ($58.62) 2.4% · 5 วัน +0.1% · 1 เดือน -17.1%",
       "support": "$53.00",
-      "resistance": "$62.66",
-      "keyNews": "Can Bitcoin Hold Above $50,000 Going Into 2027?",
-      "sourceUrl": "https://247wallst.com/investing/cryptocurrency/2026/12/31/can-bitcoin-hold-above-50000-going-into-2027/?.tsrc=rss"
+      "resistance": "$62.58",
+      "keyNews": "Security Breach Could Be A Game Changer For Coinbase Stock (COIN)",
+      "sourceUrl": "https://finance.yahoo.com/markets/crypto/articles/security-breach-could-game-changer-020933012.html?.tsrc=rss"
     }
   },
   "GC=F": {
     "symbol": "GC=F",
     "name": "ทองคำ",
     "group": "commodity",
-    "price": 3590.3,
-    "change24h": 1.6,
-    "changeAmount": 56.7,
+    "price": 3588.9,
+    "change24h": 1.56,
+    "changeAmount": 55.3,
     "high24h": 0,
     "low24h": 0,
-    "change5d": -0.78,
-    "change1m": -2.06,
-    "sma5": 3587.58,
-    "sma20": 3685.31,
+    "change5d": -0.82,
+    "change1m": -2.1,
+    "sma5": 3587.3,
+    "sma20": 3685.24,
     "low20": 0,
     "high20": 3881.2,
     "sparkline": [
@@ -1155,54 +1155,54 @@
       3603.1,
       3564.2,
       3533.6,
-      3590.3
+      3588.9
     ],
-    "marketTime": "2026-12-31T19:04:54.000Z",
-    "updatedAt": "2026-12-31T19:51:22.472Z",
+    "marketTime": "2026-12-31T21:59:55.000Z",
+    "updatedAt": "2027-01-01T03:14:23.502Z",
     "news": [
       {
-        "title": "Gold's Record Rally Turns Into Its Worst Year Since 2013",
-        "link": "https://finance.yahoo.com/markets/commodities/articles/golds-record-rally-turns-worst-193228246.html?.tsrc=rss",
+        "title": "A 53-Year-Old Bought $80,000 of a Gold Stock in 2013 That Paid Her $1,414 a Year. Now 66, After 13 Raises in a Row, She Collects $3,456 a Year, and Her Shares Are Worth About $503,800",
+        "link": "https://247wallst.com/personal-finance/2026/12/31/a-53-year-old-bought-80000-of-a-gold-stock-in-2013-that-paid-her-1414-a-year-now-66-after-13-raises-in-a-row-she-collects-3456-a-year-and-her-shares-are-worth-about-503800/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T19:32:28.000Z"
+        "publishedAt": "2026-12-31T23:39:00.000Z"
       },
       {
-        "title": "For About 30 Years, He Picked Cans and Bottles Out of the Trash in Sweden and Read the Business Papers at the Library for Free. When He Died at 60, He Left $1.4 Million, Including 124 Gold Bars",
-        "link": "https://247wallst.com/personal-finance/2026/12/31/for-about-30-years-he-picked-cans-and-bottles-out-of-the-trash-in-sweden-and-read-the-business-papers-at-the-library-for-free-when-he-died-at-60-he-left-1-4-million-including-124-gold-bars/?.tsrc=rss",
+        "title": "AI Boom Or Bust? Plan $1 Million For Both",
+        "link": "https://www.trefis.com/stock/spy/articles/638767/when-tech-stocks-fell-in-2022-stocks-vs-a-mix-with-treasuries-and-gold/2026-12-31?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T17:49:02.000Z"
+        "publishedAt": "2026-12-31T20:10:24.000Z"
       },
       {
-        "title": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
-        "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/?.tsrc=rss",
+        "title": "BC-Gold-Silver",
+        "link": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-silver-200015477.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T17:39:25.000Z"
+        "publishedAt": "2026-12-31T20:00:15.000Z"
       }
     ],
     "forecast": {
       "direction": "bearish",
       "signalLabel": "แนวโน้มขาลง (Downtrend)",
-      "confidence": 56,
-      "reasoning": "ราคา $3,590 อยู่ใต้ค่าเฉลี่ย 20 วัน ($3,685) 2.6% · 5 วัน -0.8% · 1 เดือน -2.1%",
+      "confidence": 57,
+      "reasoning": "ราคา $3,589 อยู่ใต้ค่าเฉลี่ย 20 วัน ($3,685) 2.6% · 5 วัน -0.8% · 1 เดือน -2.1%",
       "support": "$0.00",
       "resistance": "$3,881",
-      "keyNews": "Gold's Record Rally Turns Into Its Worst Year Since 2013",
-      "sourceUrl": "https://finance.yahoo.com/markets/commodities/articles/golds-record-rally-turns-worst-193228246.html?.tsrc=rss"
+      "keyNews": "A 53-Year-Old Bought $80,000 of a Gold Stock in 2013 That Paid Her $1,414 a Year. Now 66, After 13 Raises in a Row, She Collects $3,456 a Year, and Her Shares Are Worth About $503,800",
+      "sourceUrl": "https://247wallst.com/personal-finance/2026/12/31/a-53-year-old-bought-80000-of-a-gold-stock-in-2013-that-paid-her-1414-a-year-now-66-after-13-raises-in-a-row-she-collects-3456-a-year-and-her-shares-are-worth-about-503800/?.tsrc=rss"
     }
   },
   "GC": {
     "symbol": "GC=F",
     "name": "ทองคำ",
     "group": "commodity",
-    "price": 3590.3,
-    "change24h": 1.6,
-    "changeAmount": 56.7,
+    "price": 3588.9,
+    "change24h": 1.56,
+    "changeAmount": 55.3,
     "high24h": 0,
     "low24h": 0,
-    "change5d": -0.78,
-    "change1m": -2.06,
-    "sma5": 3587.58,
-    "sma20": 3685.31,
+    "change5d": -0.82,
+    "change1m": -2.1,
+    "sma5": 3587.3,
+    "sma20": 3685.24,
     "low20": 0,
     "high20": 3881.2,
     "sparkline": [
@@ -1212,52 +1212,52 @@
       3603.1,
       3564.2,
       3533.6,
-      3590.3
+      3588.9
     ],
-    "marketTime": "2026-12-31T19:04:54.000Z",
-    "updatedAt": "2026-12-31T19:51:22.472Z",
+    "marketTime": "2026-12-31T21:59:55.000Z",
+    "updatedAt": "2027-01-01T03:14:23.502Z",
     "news": [
       {
-        "title": "Gold's Record Rally Turns Into Its Worst Year Since 2013",
-        "link": "https://finance.yahoo.com/markets/commodities/articles/golds-record-rally-turns-worst-193228246.html?.tsrc=rss",
+        "title": "A 53-Year-Old Bought $80,000 of a Gold Stock in 2013 That Paid Her $1,414 a Year. Now 66, After 13 Raises in a Row, She Collects $3,456 a Year, and Her Shares Are Worth About $503,800",
+        "link": "https://247wallst.com/personal-finance/2026/12/31/a-53-year-old-bought-80000-of-a-gold-stock-in-2013-that-paid-her-1414-a-year-now-66-after-13-raises-in-a-row-she-collects-3456-a-year-and-her-shares-are-worth-about-503800/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T19:32:28.000Z"
+        "publishedAt": "2026-12-31T23:39:00.000Z"
       },
       {
-        "title": "For About 30 Years, He Picked Cans and Bottles Out of the Trash in Sweden and Read the Business Papers at the Library for Free. When He Died at 60, He Left $1.4 Million, Including 124 Gold Bars",
-        "link": "https://247wallst.com/personal-finance/2026/12/31/for-about-30-years-he-picked-cans-and-bottles-out-of-the-trash-in-sweden-and-read-the-business-papers-at-the-library-for-free-when-he-died-at-60-he-left-1-4-million-including-124-gold-bars/?.tsrc=rss",
+        "title": "AI Boom Or Bust? Plan $1 Million For Both",
+        "link": "https://www.trefis.com/stock/spy/articles/638767/when-tech-stocks-fell-in-2022-stocks-vs-a-mix-with-treasuries-and-gold/2026-12-31?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T17:49:02.000Z"
+        "publishedAt": "2026-12-31T20:10:24.000Z"
       },
       {
-        "title": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
-        "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/?.tsrc=rss",
+        "title": "BC-Gold-Silver",
+        "link": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-silver-200015477.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-31T17:39:25.000Z"
+        "publishedAt": "2026-12-31T20:00:15.000Z"
       }
     ],
     "forecast": {
       "direction": "bearish",
       "signalLabel": "แนวโน้มขาลง (Downtrend)",
-      "confidence": 56,
-      "reasoning": "ราคา $3,590 อยู่ใต้ค่าเฉลี่ย 20 วัน ($3,685) 2.6% · 5 วัน -0.8% · 1 เดือน -2.1%",
+      "confidence": 57,
+      "reasoning": "ราคา $3,589 อยู่ใต้ค่าเฉลี่ย 20 วัน ($3,685) 2.6% · 5 วัน -0.8% · 1 เดือน -2.1%",
       "support": "$0.00",
       "resistance": "$3,881",
-      "keyNews": "Gold's Record Rally Turns Into Its Worst Year Since 2013",
-      "sourceUrl": "https://finance.yahoo.com/markets/commodities/articles/golds-record-rally-turns-worst-193228246.html?.tsrc=rss"
+      "keyNews": "A 53-Year-Old Bought $80,000 of a Gold Stock in 2013 That Paid Her $1,414 a Year. Now 66, After 13 Raises in a Row, She Collects $3,456 a Year, and Her Shares Are Worth About $503,800",
+      "sourceUrl": "https://247wallst.com/personal-finance/2026/12/31/a-53-year-old-bought-80000-of-a-gold-stock-in-2013-that-paid-her-1414-a-year-now-66-after-13-raises-in-a-row-she-collects-3456-a-year-and-her-shares-are-worth-about-503800/?.tsrc=rss"
     }
   },
   "BZ=F": {
     "symbol": "BZ=F",
     "name": "น้ำมันดิบเบรนท์",
     "group": "commodity",
-    "price": 90.25,
-    "change24h": 3.7,
-    "changeAmount": 3.22,
+    "price": 90.26,
+    "change24h": 3.71,
+    "changeAmount": 3.23,
     "high24h": 0,
     "low24h": 0,
-    "change5d": -0.44,
-    "change1m": -5.66,
+    "change5d": -0.43,
+    "change1m": -5.64,
     "sma5": 89.52,
     "sma20": 89.32,
     "low20": 0,
@@ -1269,16 +1269,16 @@
       90.15,
       89.37,
       87.03,
-      90.25
+      90.26
     ],
-    "marketTime": "2026-12-31T19:04:54.000Z",
-    "updatedAt": "2026-12-31T19:51:22.692Z",
+    "marketTime": "2026-12-31T21:59:50.000Z",
+    "updatedAt": "2027-01-01T03:14:23.699Z",
     "news": [],
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
       "confidence": 50,
-      "reasoning": "ราคา $90.25 อยู่เหนือค่าเฉลี่ย 20 วัน ($89.32) 1.0% · 5 วัน -0.4% · 1 เดือน -5.7%",
+      "reasoning": "ราคา $90.26 อยู่เหนือค่าเฉลี่ย 20 วัน ($89.32) 1.1% · 5 วัน -0.4% · 1 เดือน -5.6%",
       "support": "$0.00",
       "resistance": "$95.90",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
@@ -1289,13 +1289,13 @@
     "symbol": "BZ=F",
     "name": "น้ำมันดิบเบรนท์",
     "group": "commodity",
-    "price": 90.25,
-    "change24h": 3.7,
-    "changeAmount": 3.22,
+    "price": 90.26,
+    "change24h": 3.71,
+    "changeAmount": 3.23,
     "high24h": 0,
     "low24h": 0,
-    "change5d": -0.44,
-    "change1m": -5.66,
+    "change5d": -0.43,
+    "change1m": -5.64,
     "sma5": 89.52,
     "sma20": 89.32,
     "low20": 0,
@@ -1307,16 +1307,16 @@
       90.15,
       89.37,
       87.03,
-      90.25
+      90.26
     ],
-    "marketTime": "2026-12-31T19:04:54.000Z",
-    "updatedAt": "2026-12-31T19:51:22.692Z",
+    "marketTime": "2026-12-31T21:59:50.000Z",
+    "updatedAt": "2027-01-01T03:14:23.699Z",
     "news": [],
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
       "confidence": 50,
-      "reasoning": "ราคา $90.25 อยู่เหนือค่าเฉลี่ย 20 วัน ($89.32) 1.0% · 5 วัน -0.4% · 1 เดือน -5.7%",
+      "reasoning": "ราคา $90.26 อยู่เหนือค่าเฉลี่ย 20 วัน ($89.32) 1.1% · 5 วัน -0.4% · 1 เดือน -5.6%",
       "support": "$0.00",
       "resistance": "$95.90",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
@@ -1342,7 +1342,7 @@
       1487.13
     ],
     "marketTime": "2026-12-30T09:48:35.000Z",
-    "updatedAt": "2026-12-31T19:51:22.915Z",
+    "updatedAt": "2027-01-01T03:14:23.913Z",
     "news": [],
     "forecast": {
       "direction": "neutral",
@@ -1374,7 +1374,7 @@
       1487.13
     ],
     "marketTime": "2026-12-30T09:48:35.000Z",
-    "updatedAt": "2026-12-31T19:51:22.915Z",
+    "updatedAt": "2027-01-01T03:14:23.913Z",
     "news": [],
     "forecast": {
       "direction": "neutral",
@@ -1412,7 +1412,7 @@
       195.5
     ],
     "marketTime": "2026-12-30T09:39:22.000Z",
-    "updatedAt": "2026-12-31T19:51:23.190Z",
+    "updatedAt": "2027-01-01T03:14:24.131Z",
     "news": [],
     "forecast": {
       "direction": "bullish",
@@ -1450,7 +1450,7 @@
       195.5
     ],
     "marketTime": "2026-12-30T09:39:22.000Z",
-    "updatedAt": "2026-12-31T19:51:23.190Z",
+    "updatedAt": "2027-01-01T03:14:24.131Z",
     "news": [],
     "forecast": {
       "direction": "bullish",
@@ -1488,7 +1488,7 @@
       38.7
     ],
     "marketTime": "2026-12-30T09:39:22.000Z",
-    "updatedAt": "2026-12-31T19:51:23.457Z",
+    "updatedAt": "2027-01-01T03:14:24.345Z",
     "news": [],
     "forecast": {
       "direction": "bullish",
@@ -1526,7 +1526,7 @@
       38.7
     ],
     "marketTime": "2026-12-30T09:39:22.000Z",
-    "updatedAt": "2026-12-31T19:51:23.457Z",
+    "updatedAt": "2027-01-01T03:14:24.345Z",
     "news": [],
     "forecast": {
       "direction": "bullish",
@@ -1564,7 +1564,7 @@
       51
     ],
     "marketTime": "2026-12-30T09:39:22.000Z",
-    "updatedAt": "2026-12-31T19:51:23.713Z",
+    "updatedAt": "2027-01-01T03:14:24.553Z",
     "news": [],
     "forecast": {
       "direction": "bullish",
@@ -1602,7 +1602,7 @@
       51
     ],
     "marketTime": "2026-12-30T09:39:22.000Z",
-    "updatedAt": "2026-12-31T19:51:23.713Z",
+    "updatedAt": "2027-01-01T03:14:24.553Z",
     "news": [],
     "forecast": {
       "direction": "bullish",
@@ -1640,7 +1640,7 @@
       343
     ],
     "marketTime": "2026-12-30T09:39:22.000Z",
-    "updatedAt": "2026-12-31T19:51:23.990Z",
+    "updatedAt": "2027-01-01T03:14:24.931Z",
     "news": [],
     "forecast": {
       "direction": "bullish",
@@ -1678,7 +1678,7 @@
       343
     ],
     "marketTime": "2026-12-30T09:39:22.000Z",
-    "updatedAt": "2026-12-31T19:51:23.990Z",
+    "updatedAt": "2027-01-01T03:14:24.931Z",
     "news": [],
     "forecast": {
       "direction": "bullish",
@@ -1716,7 +1716,7 @@
       255
     ],
     "marketTime": "2026-12-30T09:39:22.000Z",
-    "updatedAt": "2026-12-31T19:51:24.233Z",
+    "updatedAt": "2027-01-01T03:14:25.151Z",
     "news": [],
     "forecast": {
       "direction": "bullish",
@@ -1754,7 +1754,7 @@
       255
     ],
     "marketTime": "2026-12-30T09:39:22.000Z",
-    "updatedAt": "2026-12-31T19:51:24.233Z",
+    "updatedAt": "2027-01-01T03:14:25.151Z",
     "news": [],
     "forecast": {
       "direction": "bullish",
@@ -1792,7 +1792,7 @@
       157.5
     ],
     "marketTime": "2026-12-30T09:39:22.000Z",
-    "updatedAt": "2026-12-31T19:51:24.466Z",
+    "updatedAt": "2027-01-01T03:14:25.394Z",
     "news": [],
     "forecast": {
       "direction": "bullish",
@@ -1830,7 +1830,7 @@
       157.5
     ],
     "marketTime": "2026-12-30T09:39:22.000Z",
-    "updatedAt": "2026-12-31T19:51:24.466Z",
+    "updatedAt": "2027-01-01T03:14:25.394Z",
     "news": [],
     "forecast": {
       "direction": "bullish",
@@ -1868,7 +1868,7 @@
       53
     ],
     "marketTime": "2026-12-30T09:39:22.000Z",
-    "updatedAt": "2026-12-31T19:51:24.708Z",
+    "updatedAt": "2027-01-01T03:14:25.604Z",
     "news": [],
     "forecast": {
       "direction": "bearish",
@@ -1906,7 +1906,7 @@
       53
     ],
     "marketTime": "2026-12-30T09:39:22.000Z",
-    "updatedAt": "2026-12-31T19:51:24.708Z",
+    "updatedAt": "2027-01-01T03:14:25.604Z",
     "news": [],
     "forecast": {
       "direction": "bearish",
@@ -1944,7 +1944,7 @@
       20.55
     ],
     "marketTime": "2026-12-30T09:39:22.000Z",
-    "updatedAt": "2026-12-31T19:51:24.954Z",
+    "updatedAt": "2027-01-01T03:14:25.832Z",
     "news": [],
     "forecast": {
       "direction": "neutral",
@@ -1982,7 +1982,7 @@
       20.55
     ],
     "marketTime": "2026-12-30T09:39:22.000Z",
-    "updatedAt": "2026-12-31T19:51:24.954Z",
+    "updatedAt": "2027-01-01T03:14:25.832Z",
     "news": [],
     "forecast": {
       "direction": "neutral",
@@ -2020,7 +2020,7 @@
       59.75
     ],
     "marketTime": "2026-12-30T09:39:22.000Z",
-    "updatedAt": "2026-12-31T19:51:25.179Z",
+    "updatedAt": "2027-01-01T03:14:26.035Z",
     "news": [],
     "forecast": {
       "direction": "bullish",
@@ -2058,7 +2058,7 @@
       59.75
     ],
     "marketTime": "2026-12-30T09:39:22.000Z",
-    "updatedAt": "2026-12-31T19:51:25.179Z",
+    "updatedAt": "2027-01-01T03:14:26.035Z",
     "news": [],
     "forecast": {
       "direction": "bullish",
@@ -2096,7 +2096,7 @@
       193.5
     ],
     "marketTime": "2026-12-30T09:39:22.000Z",
-    "updatedAt": "2026-12-31T19:51:25.420Z",
+    "updatedAt": "2027-01-01T03:14:26.293Z",
     "news": [],
     "forecast": {
       "direction": "bullish",
@@ -2134,7 +2134,7 @@
       193.5
     ],
     "marketTime": "2026-12-30T09:39:22.000Z",
-    "updatedAt": "2026-12-31T19:51:25.420Z",
+    "updatedAt": "2027-01-01T03:14:26.293Z",
     "news": [],
     "forecast": {
       "direction": "bullish",
@@ -2172,7 +2172,7 @@
       12.35
     ],
     "marketTime": "2026-12-30T09:39:22.000Z",
-    "updatedAt": "2026-12-31T19:51:25.650Z",
+    "updatedAt": "2027-01-01T03:14:26.512Z",
     "news": [],
     "forecast": {
       "direction": "neutral",
@@ -2210,7 +2210,7 @@
       12.35
     ],
     "marketTime": "2026-12-30T09:39:22.000Z",
-    "updatedAt": "2026-12-31T19:51:25.650Z",
+    "updatedAt": "2027-01-01T03:14:26.512Z",
     "news": [],
     "forecast": {
       "direction": "neutral",
@@ -2227,15 +2227,15 @@
     "symbol": "^GSPC",
     "name": "S&P 500",
     "group": "index",
-    "price": 7244.17,
-    "change24h": -1.19,
-    "changeAmount": -87.27,
+    "price": 7265.61,
+    "change24h": -0.9,
+    "changeAmount": -65.83,
     "high24h": 7322.6,
     "low24h": 7217.92,
-    "change5d": -1.82,
-    "change1m": -1.37,
-    "sma5": 7363.78,
-    "sma20": 7238.41,
+    "change5d": -1.53,
+    "change1m": -1.87,
+    "sma5": 7368.07,
+    "sma20": 7239.48,
     "low20": 6885.91,
     "high20": 7436.59,
     "sparkline": [
@@ -2245,16 +2245,16 @@
       7418.97,
       7393.4,
       7331.44,
-      7244.17
+      7265.61
     ],
-    "marketTime": "2026-12-31T19:51:25.000Z",
-    "updatedAt": "2026-12-31T19:51:25.867Z",
+    "marketTime": "2026-12-31T21:30:26.000Z",
+    "updatedAt": "2027-01-01T03:14:26.747Z",
     "news": [],
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
-      "confidence": 48,
-      "reasoning": "ราคา 7,244.17 จุด อยู่เหนือค่าเฉลี่ย 20 วัน (7,238.41 จุด) 0.1% · 5 วัน -1.8% · 1 เดือน -1.4%",
+      "confidence": 49,
+      "reasoning": "ราคา 7,265.61 จุด อยู่เหนือค่าเฉลี่ย 20 วัน (7,239.48 จุด) 0.4% · 5 วัน -1.5% · 1 เดือน -1.9%",
       "support": "6,885.91 จุด",
       "resistance": "7,436.59 จุด",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
@@ -2265,15 +2265,15 @@
     "symbol": "^GSPC",
     "name": "S&P 500",
     "group": "index",
-    "price": 7244.17,
-    "change24h": -1.19,
-    "changeAmount": -87.27,
+    "price": 7265.61,
+    "change24h": -0.9,
+    "changeAmount": -65.83,
     "high24h": 7322.6,
     "low24h": 7217.92,
-    "change5d": -1.82,
-    "change1m": -1.37,
-    "sma5": 7363.78,
-    "sma20": 7238.41,
+    "change5d": -1.53,
+    "change1m": -1.87,
+    "sma5": 7368.07,
+    "sma20": 7239.48,
     "low20": 6885.91,
     "high20": 7436.59,
     "sparkline": [
@@ -2283,16 +2283,16 @@
       7418.97,
       7393.4,
       7331.44,
-      7244.17
+      7265.61
     ],
-    "marketTime": "2026-12-31T19:51:25.000Z",
-    "updatedAt": "2026-12-31T19:51:25.867Z",
+    "marketTime": "2026-12-31T21:30:26.000Z",
+    "updatedAt": "2027-01-01T03:14:26.747Z",
     "news": [],
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
-      "confidence": 48,
-      "reasoning": "ราคา 7,244.17 จุด อยู่เหนือค่าเฉลี่ย 20 วัน (7,238.41 จุด) 0.1% · 5 วัน -1.8% · 1 เดือน -1.4%",
+      "confidence": 49,
+      "reasoning": "ราคา 7,265.61 จุด อยู่เหนือค่าเฉลี่ย 20 วัน (7,239.48 จุด) 0.4% · 5 วัน -1.5% · 1 เดือน -1.9%",
       "support": "6,885.91 จุด",
       "resistance": "7,436.59 จุด",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
@@ -2303,15 +2303,15 @@
     "symbol": "^IXIC",
     "name": "Nasdaq",
     "group": "index",
-    "price": 24402.38,
-    "change24h": -1.32,
-    "changeAmount": -327.44,
+    "price": 24493.17,
+    "change24h": -0.96,
+    "changeAmount": -236.65,
     "high24h": 24704.32,
     "low24h": 24283.2,
-    "change5d": -2.5,
-    "change1m": -0.31,
-    "sma5": 24869.26,
-    "sma20": 24305.41,
+    "change5d": -2.14,
+    "change1m": -1.24,
+    "sma5": 24887.42,
+    "sma20": 24309.95,
     "low20": 23045.12,
     "high20": 25258.41,
     "sparkline": [
@@ -2321,16 +2321,16 @@
       25090.63,
       24936.33,
       24729.82,
-      24402.38
+      24493.17
     ],
-    "marketTime": "2026-12-31T19:51:24.000Z",
-    "updatedAt": "2026-12-31T19:51:26.107Z",
+    "marketTime": "2026-12-31T22:15:59.000Z",
+    "updatedAt": "2027-01-01T03:14:26.949Z",
     "news": [],
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
-      "confidence": 50,
-      "reasoning": "ราคา 24,402.38 จุด อยู่เหนือค่าเฉลี่ย 20 วัน (24,305.41 จุด) 0.4% · 5 วัน -2.5% · 1 เดือน -0.3%",
+      "confidence": 51,
+      "reasoning": "ราคา 24,493.17 จุด อยู่เหนือค่าเฉลี่ย 20 วัน (24,309.95 จุด) 0.8% · 5 วัน -2.1% · 1 เดือน -1.2%",
       "support": "23,045.12 จุด",
       "resistance": "25,258.41 จุด",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
@@ -2341,15 +2341,15 @@
     "symbol": "^IXIC",
     "name": "Nasdaq",
     "group": "index",
-    "price": 24402.38,
-    "change24h": -1.32,
-    "changeAmount": -327.44,
+    "price": 24493.17,
+    "change24h": -0.96,
+    "changeAmount": -236.65,
     "high24h": 24704.32,
     "low24h": 24283.2,
-    "change5d": -2.5,
-    "change1m": -0.31,
-    "sma5": 24869.26,
-    "sma20": 24305.41,
+    "change5d": -2.14,
+    "change1m": -1.24,
+    "sma5": 24887.42,
+    "sma20": 24309.95,
     "low20": 23045.12,
     "high20": 25258.41,
     "sparkline": [
@@ -2359,16 +2359,16 @@
       25090.63,
       24936.33,
       24729.82,
-      24402.38
+      24493.17
     ],
-    "marketTime": "2026-12-31T19:51:24.000Z",
-    "updatedAt": "2026-12-31T19:51:26.107Z",
+    "marketTime": "2026-12-31T22:15:59.000Z",
+    "updatedAt": "2027-01-01T03:14:26.949Z",
     "news": [],
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
-      "confidence": 50,
-      "reasoning": "ราคา 24,402.38 จุด อยู่เหนือค่าเฉลี่ย 20 วัน (24,305.41 จุด) 0.4% · 5 วัน -2.5% · 1 เดือน -0.3%",
+      "confidence": 51,
+      "reasoning": "ราคา 24,493.17 จุด อยู่เหนือค่าเฉลี่ย 20 วัน (24,309.95 จุด) 0.8% · 5 วัน -2.1% · 1 เดือน -1.2%",
       "support": "23,045.12 จุด",
       "resistance": "25,258.41 จุด",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
@@ -2379,15 +2379,15 @@
     "symbol": "^VIX",
     "name": "VIX",
     "group": "index",
-    "price": 18.49,
-    "change24h": 9.93,
-    "changeAmount": 1.67,
+    "price": 17.69,
+    "change24h": 5.17,
+    "changeAmount": 0.87,
     "high24h": 19.47,
     "low24h": 17.36,
-    "change5d": 17.92,
-    "change1m": -15.8,
-    "sma5": 16.22,
-    "sma20": 19.91,
+    "change5d": 12.82,
+    "change1m": -19.44,
+    "sma5": 16.06,
+    "sma20": 19.87,
     "low20": 14.69,
     "high20": 27.95,
     "sparkline": [
@@ -2397,16 +2397,16 @@
       15.43,
       15.55,
       16.82,
-      18.49
+      17.69
     ],
-    "marketTime": "2026-12-31T19:36:16.000Z",
-    "updatedAt": "2026-12-31T19:51:26.290Z",
+    "marketTime": "2026-12-31T21:15:01.000Z",
+    "updatedAt": "2027-01-01T03:14:27.146Z",
     "news": [],
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
       "confidence": 90,
-      "reasoning": "ราคา 18.49 จุด อยู่ใต้ค่าเฉลี่ย 20 วัน (19.91 จุด) 7.1% · 5 วัน +17.9% · 1 เดือน -15.8%",
+      "reasoning": "ราคา 17.69 จุด อยู่ใต้ค่าเฉลี่ย 20 วัน (19.87 จุด) 11.0% · 5 วัน +12.8% · 1 เดือน -19.4%",
       "support": "14.69 จุด",
       "resistance": "27.95 จุด",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
@@ -2417,15 +2417,15 @@
     "symbol": "^VIX",
     "name": "VIX",
     "group": "index",
-    "price": 18.49,
-    "change24h": 9.93,
-    "changeAmount": 1.67,
+    "price": 17.69,
+    "change24h": 5.17,
+    "changeAmount": 0.87,
     "high24h": 19.47,
     "low24h": 17.36,
-    "change5d": 17.92,
-    "change1m": -15.8,
-    "sma5": 16.22,
-    "sma20": 19.91,
+    "change5d": 12.82,
+    "change1m": -19.44,
+    "sma5": 16.06,
+    "sma20": 19.87,
     "low20": 14.69,
     "high20": 27.95,
     "sparkline": [
@@ -2435,16 +2435,16 @@
       15.43,
       15.55,
       16.82,
-      18.49
+      17.69
     ],
-    "marketTime": "2026-12-31T19:36:16.000Z",
-    "updatedAt": "2026-12-31T19:51:26.290Z",
+    "marketTime": "2026-12-31T21:15:01.000Z",
+    "updatedAt": "2027-01-01T03:14:27.146Z",
     "news": [],
     "forecast": {
       "direction": "neutral",
       "signalLabel": "แกว่งในกรอบ (Sideways)",
       "confidence": 90,
-      "reasoning": "ราคา 18.49 จุด อยู่ใต้ค่าเฉลี่ย 20 วัน (19.91 จุด) 7.1% · 5 วัน +17.9% · 1 เดือน -15.8%",
+      "reasoning": "ราคา 17.69 จุด อยู่ใต้ค่าเฉลี่ย 20 วัน (19.87 จุด) 11.0% · 5 วัน +12.8% · 1 เดือน -19.4%",
       "support": "14.69 จุด",
       "resistance": "27.95 จุด",
       "keyNews": "ยังไม่มีข่าวใหม่ใน 2 วันที่ผ่านมา",
