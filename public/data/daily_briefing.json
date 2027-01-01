@@ -1,15 +1,15 @@
 {
-  "generatedAt": "วันศุกร์ที่ 1 มกราคม 2570 • 10:14 น.",
-  "generatedAtISO": "2027-01-01T03:14:27.764Z",
-  "headline": "ตลาดเช้านี้: S&P 500 อ่อนตัว -0.90% | ARM -2.19% | Bitcoin $49,272 (-1.3%)",
+  "generatedAt": "วันเสาร์ที่ 2 มกราคม 2570 • 02:53 น.",
+  "generatedAtISO": "2027-01-01T19:53:09.055Z",
+  "headline": "ตลาดเช้านี้: S&P 500 อ่อนตัว -0.90% | ARM -2.19% | Bitcoin $49,052 (-0.6%)",
   "readingTimeSeconds": 45,
   "sentiment": "Bearish",
-  "fearGreedIndex": 54,
+  "fearGreedIndex": 56,
   "fearGreedBasis": "คำนวณจาก VIX 40% · สัดส่วนสินทรัพย์ที่ปรับขึ้น 30% · S&P 500 เทียบค่าเฉลี่ย 20 วัน 30%",
-  "marketStatusSummary": "Wall Street ปิดลบ S&P 500 -0.90% ที่ 7,265.61 จุด, Nasdaq -0.96% · ดัชนีความกลัว VIX อยู่ที่ 17.7 · SET +0.09% ที่ 1,487.13 จุด · Bitcoin 1 เดือน -17.4%",
+  "marketStatusSummary": "Wall Street ปิดลบ S&P 500 -0.90% ที่ 7,265.61 จุด, Nasdaq -0.96% · ดัชนีความกลัว VIX อยู่ที่ 17.7 · SET +0.09% ที่ 1,487.13 จุด · Bitcoin 1 เดือน -17.7%",
   "executiveSummary": [
     "หุ้นสหรัฐฯ: S&P 500 อ่อนตัว -0.90% · ตัวนำ COIN +1.24% · ตัวถ่วง ARM -2.19%",
-    "คริปโต: Bitcoin ปรับลง -1.33% ที่ $49,272 (7 วัน -0.1%, 1 เดือน -17.4%) · ETH $1,592 -0.16%",
+    "คริปโต: Bitcoin อ่อนตัว -0.55% ที่ $49,052 (7 วัน -0.4%, 1 เดือน -17.7%) · ETH $1,610 +0.76%",
     "หุ้นไทย: SET ทรงตัว +0.09% ที่ 1,487.13 จุด · บวกเด่น DELTA +1.82% · ลบเด่น AOT -1.85%",
     "ทองคำ ปรับขึ้น +1.56% ที่ $3,589/oz · น้ำมันเบรนท์ $90.26 +3.71%"
   ],
@@ -18,104 +18,87 @@
       "id": "art-1",
       "title": "ตลาดหุ้นสหรัฐฯ",
       "summary": "หุ้นสหรัฐฯ: S&P 500 อ่อนตัว -0.90% · ตัวนำ COIN +1.24% · ตัวถ่วง ARM -2.19%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 6,885.91 จุด – สูงสุด 7,436.59 จุด · 5 วัน -1.5% · 1 เดือน -1.9%\n\nข่าวล่าสุด:\n• “ดาวโจนส์” ปิดลบ 441 จุด ส่งท้ายปี 69 กังวลปมอิหร่าน-ความไม่แน่นอน AI (ข่าวหุ้นธุรกิจออนไลน์)\n• หุ้นสหรัฐปิดปี 2026 ลดลง 4 วันติด ฉุดผลตอบแทน S&P 500 ทั้งปีเหลือ 6% (bangkokbiznews)\n• คอมมูนิตี้และฟอรัมพูดคุยเกี่ยวกับหุ้น UAL 261231 117.00P (UAL261231P117000) (Moomoo)",
-      "sourceName": "ข่าวหุ้นธุรกิจออนไลน์",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QYTVjWW8wQUdvZlRUMXU1Nm9xMkhtMWh0bXIzYTdiN1ZYQmhoRW9aYVpVZm9hVU5UcHo0cjdJdU1YbXJ5cHNCVm1mTQ?oc=5"
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 6,885.91 จุด – สูงสุด 7,436.59 จุด · 5 วัน -1.5% · 1 เดือน -1.9%\n\nข่าวล่าสุด:\n• เปิดประวัติศาสตร์ 236 ปี “ตลาดหุ้นสหรัฐ” จากจุดเริ่มต้นของนายหน้า 24 คน สู่ตลาดหุ้นใหญ่ที่สุดในโลก (LINE TODAY)\n• วอลล์สตรีทกำลังเตือนเกี่ยวกับอะไรบ้างที่อาจส่งผลกระทบต่อเศรษฐกิจในปี 2027? (Vietnam.vn)\n• “ดาวโจนส์” ปิดลบ 441 จุด ส่งท้ายปี 69 กังวลปมอิหร่าน-ความไม่แน่นอน AI (ข่าวหุ้นธุรกิจออนไลน์)",
+      "sourceName": "LINE TODAY",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzUXlDSTh3SURxc2QzVTBQelY2MXRFSVhNdVdCb0dreVVfR1psb0ZrWTJPeDIycU1ieW5rSUdDc0NRSndZa3dGcnM2bGxMajluTG8tSnVR?oc=5"
     },
     {
       "id": "art-2",
       "title": "ตลาดคริปโต",
-      "summary": "คริปโต: Bitcoin ปรับลง -1.33% ที่ $49,272 (7 วัน -0.1%, 1 เดือน -17.4%) · ETH $1,592 -0.16%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $42,478 – สูงสุด $50,651 · 5 วัน -0.1% · 1 เดือน -17.4%\n\nข่าวล่าสุด:\n• สรุปข่าวคริปโต 1 ม.ค.70 BTC ย่อใต้ 50,000 เงิน VC ปี 2026 ลด 40% (efin.finance)\n• Bill Miller IV ชี้ยังอีกไกลกว่าคอมพิวเตอร์ควอนตัมจะแฮ็ก Bitcoin ได้ (Siam Blockchain)\n• Adam Back ต้องการให้ Bitcoin คุ้มครองยอดถือครองขนาดเล็ก ราวกับว่าอาจกลายเป็นทรัพย์สินมหาศาล (WEEX)",
-      "sourceName": "efin.finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYVN6N2NIRUdWOEh6YkRvZDBlY3lRMEpua2cxOXJCQnVxYk1COVNZbUFydFFpbHVEdHZoVC12aHQ3TUlyejRydmhKTTZYSDRRTXd2ODZTa0ViM0dhUWZiU1hKaHB4Z19aR0lqa0k3WU92eGhzRXZUUVVHQXhfLTlNaVBIaVJrS0wt?oc=5"
+      "summary": "คริปโต: Bitcoin อ่อนตัว -0.55% ที่ $49,052 (7 วัน -0.4%, 1 เดือน -17.7%) · ETH $1,610 +0.76%",
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $42,478 – สูงสุด $51,629 · 5 วัน -0.4% · 1 เดือน -17.7%\n\nข่าวล่าสุด:\n• โรเบิร์ต คิโยซากิแนะซื้อเมื่อราคาตก แต่ประกาศขายคริปโตทั้งหมดปี 2026 (Bitcoin News)\n• ไมเคิล ฟาน เดอ ป็อปเป: ไม่คาดว่าจะเกิดตลาดหมีในปีนี้ (Traders Union)\n• ความยากขุด Bitcoin ลดลงรายปีครั้งแรก เกือบ 15% หลังเหมืองแห่ย้ายไปรับงาน AI (Siam Blockchain)",
+      "sourceName": "Bitcoin News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWEM0ZDhJM2J2aG1kRjR3YkFZSVpYejN5YVBPUENFTFlWRkhxQlRhUjVSZWgwcGJ2QlFobGFhbDNvWHRadzVCQWhGSzNRRHA4czhGZ1JvcndPUVgtWkZvS2IzSmgtZWFhWHVITXZFZzlpZVVJaHhfN25vejdDTGlDN09kb21DUnVYSzVNYkFkOFJCVW9XRzA4T1ZyYmotX04tOGtQS0NiNnVxQ2ZsazA3YlRLMWdYR3At?oc=5"
     },
     {
       "id": "art-3",
       "title": "ตลาดหุ้นไทย",
       "summary": "หุ้นไทย: SET ทรงตัว +0.09% ที่ 1,487.13 จุด · บวกเด่น DELTA +1.82% · ลบเด่น AOT -1.85%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 1,481.59 จุด – สูงสุด 1,488.00 จุด · 5 วัน +0.0% · 1 เดือน +0.0%\n\nข่าวล่าสุด:\n• ตลาด IPO ปี 70 ยังไม่ฟื้น หลังปี 69 เหลือ 5 ราย ต่ำสุดรอบ 6 ปี (thansettakij)\n• “หยวนต้า” มอง SET ไซด์เวย์ส่งท้าย Santa Rally ชู CBG-SINGER-IVL สะสมรับปี 70 | ข่าวหุ้นธุรกิจ (LINE TODAY)\n• Pi เคาะเป้า SET ปี 70 แตะ 1,630 จุด คัด 9 หุ้นเด่นน่าลงทุน | ข่าวหุ้นธุรกิจ (LINE TODAY)",
-      "sourceName": "thansettakij",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xbWMwM3hrRGFlZHY5eFNEZWNjbThIRHU4T3VlekpVaURqMDNJbVpPZG1Ea2kwN0JyTVBobk5PWkMybWd1eENZYjJZZ2tuTl9nQkdxZ1ZpSmNBdGFwOTR1bG5MTGt1UQ?oc=5"
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 1,481.59 จุด – สูงสุด 1,488.00 จุด · 5 วัน +0.0% · 1 เดือน +0.0%\n\nข่าวล่าสุด:\n• สถิติหุ้นไทย 10 ปี จากยุค 1,700 จุด สู่ปี 69 ปิดฟื้นกลับมา 1,487 จุด (เดลินิวส์)\n• ปีทอง \"หุ้นไทย\" บวกแรงสุดรอบ 10 ปี มาร์เก็ตแคปพุ่ง ชูปันผล-กำไรบจ.เด่น (TNN Thailand)\n• แนวโน้ม SET ไซด์เวย์ส่งท้ายปี ชะลอลงทุนก่อนหยุดยาว บอนด์ยีลด์พุ่งกดดัน | ข่าวหุ้นธุรกิจ (LINE TODAY)",
+      "sourceName": "เดลินิวส์",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1keEJ6WDM2Mk5nZVB4Ni16YWJWMkxqTy05eGI3dk9obnlTU0tzeUtIOFhYNUlySXBkaWllWE1UTjVCVXc3V011bnQwaVd1cnpLVXBZ?oc=5"
     },
     {
       "id": "art-4",
       "title": "ทองคำ & น้ำมัน",
       "summary": "ทองคำ ปรับขึ้น +1.56% ที่ $3,589/oz · น้ำมันเบรนท์ $90.26 +3.71%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $0.00 – สูงสุด $3,881 · 5 วัน -0.8% · 1 เดือน -2.1%\n\nข่าวล่าสุด:\n• ทองปีใหม่พุ่ง! เปิดราคาทองวันนี้ 1 มกราคม 2570 (LINE TODAY)\n• วันแรกของปีเปิดตลาดราคาทองวันนี้ 1 มกราคม 2570 ปรับขึ้น 300 บาท ขายออกบาทละ 58,600 บาท | สวพ.FM91 (LINE TODAY)\n• สลดรับปีใหม่! พลุระเบิดชายหาดกะรน หนุ่มวัย 20 ดับสยอง (มุมข่าว)",
-      "sourceName": "LINE TODAY",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TZ3Z6eUJRWjF0VTFoYWpWSEJDZHlDajB4UkhyZWVvSGVJRy1sSGU5aVdiNkZfTER1T01HQkFYcWxwSlRPeVEtNm1VZ25INkhxbmtHM1N3?oc=5"
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $3,519 – สูงสุด $3,881 · 5 วัน -0.8% · 1 เดือน -1.1%\n\nข่าวล่าสุด:\n• ทำกันได้ลง!! วัยรุ่นปาวัตถุปริศนาใส่รถพยาบาล ขณะกำลังช่วยชีวิตผู้ป่วย (มุมข่าว)\n• เพจดังเตือน หนาวเช้า ร้อนบ่าย เปิดพิกัดพื้นที่อุณหภูมิพุ่ง 35-36 องศา (มุมข่าว)\n• ประกาศแล้ว!! ราคาน้ำมันพรุ่งนี้ 2 มกราคม 2570 (มุมข่าว)",
+      "sourceName": "มุมข่าว",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zeEIxMEEwVUdpLVVCV0hEN0llQm5fdEdVZmpuY1pSQWE3ZEYyRnJOOWJrdmM4QmxPb2otSF9TU0dQNzJEYWJDT1E0ejgyS0c2YkRKSQ?oc=5"
     }
   ],
   "keyCatalysts": [
     {
       "id": "cat-1",
-      "title": "ทองปีใหม่พุ่ง! เปิดราคาทองวันนี้ 1 มกราคม 2570",
+      "title": "ทำกันได้ลง!! วัยรุ่นปาวัตถุปริศนาใส่รถพยาบาล ขณะกำลังช่วยชีวิตผู้ป่วย",
       "impact": "High",
-      "sentiment": "positive",
-      "description": "LINE TODAY · ตลาดที่เกี่ยวข้องเคลื่อนไหว +1.56% ใน 24 ชม.",
+      "sentiment": "neutral",
+      "description": "มุมข่าว · ตลาดที่เกี่ยวข้องเคลื่อนไหว +1.56% ใน 24 ชม.",
       "category": "ทองคำ & น้ำมัน",
       "fullDetail": {
-        "overview": "ทองปีใหม่พุ่ง! เปิดราคาทองวันนี้ 1 มกราคม 2570\n\nที่มา: LINE TODAY · 1 ม.ค. 2570 10:02 น.",
+        "overview": "ทำกันได้ลง!! วัยรุ่นปาวัตถุปริศนาใส่รถพยาบาล ขณะกำลังช่วยชีวิตผู้ป่วย\n\nที่มา: มุมข่าว · 1 ม.ค. 2570 19:37 น.",
         "marketImpact": "ทองคำ & น้ำมัน เคลื่อนไหว +1.56% ใน 24 ชม.",
         "outlook": "อ่านข่าวต้นฉบับเพื่อดูรายละเอียดก่อนตัดสินใจ",
-        "sourceName": "LINE TODAY",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TZ3Z6eUJRWjF0VTFoYWpWSEJDZHlDajB4UkhyZWVvSGVJRy1sSGU5aVdiNkZfTER1T01HQkFYcWxwSlRPeVEtNm1VZ25INkhxbmtHM1N3?oc=5"
+        "sourceName": "มุมข่าว",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zeEIxMEEwVUdpLVVCV0hEN0llQm5fdEdVZmpuY1pSQWE3ZEYyRnJOOWJrdmM4QmxPb2otSF9TU0dQNzJEYWJDT1E0ejgyS0c2YkRKSQ?oc=5"
       }
     },
     {
       "id": "cat-2",
-      "title": "สรุปข่าวคริปโต 1 ม.ค.70 BTC ย่อใต้ 50,000 เงิน VC ปี 2026 ลด 40%",
+      "title": "เปิดประวัติศาสตร์ 236 ปี “ตลาดหุ้นสหรัฐ” จากจุดเริ่มต้นของนายหน้า 24 คน สู่ตลาดหุ้นใหญ่ที่สุดในโลก",
       "impact": "Medium",
       "sentiment": "neutral",
-      "description": "efin.finance · ตลาดที่เกี่ยวข้องเคลื่อนไหว -1.33% ใน 24 ชม.",
-      "category": "คริปโต",
+      "description": "LINE TODAY · ตลาดที่เกี่ยวข้องเคลื่อนไหว -0.90% ใน 24 ชม.",
+      "category": "หุ้นสหรัฐฯ",
       "fullDetail": {
-        "overview": "สรุปข่าวคริปโต 1 ม.ค.70 BTC ย่อใต้ 50,000 เงิน VC ปี 2026 ลด 40%\n\nที่มา: efin.finance · 1 ม.ค. 2570 08:35 น.",
-        "marketImpact": "คริปโต เคลื่อนไหว -1.33% ใน 24 ชม.",
+        "overview": "เปิดประวัติศาสตร์ 236 ปี “ตลาดหุ้นสหรัฐ” จากจุดเริ่มต้นของนายหน้า 24 คน สู่ตลาดหุ้นใหญ่ที่สุดในโลก\n\nที่มา: LINE TODAY · 1 ม.ค. 2570 23:03 น.",
+        "marketImpact": "หุ้นสหรัฐฯ เคลื่อนไหว -0.90% ใน 24 ชม.",
         "outlook": "อ่านข่าวต้นฉบับเพื่อดูรายละเอียดก่อนตัดสินใจ",
-        "sourceName": "efin.finance",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYVN6N2NIRUdWOEh6YkRvZDBlY3lRMEpua2cxOXJCQnVxYk1COVNZbUFydFFpbHVEdHZoVC12aHQ3TUlyejRydmhKTTZYSDRRTXd2ODZTa0ViM0dhUWZiU1hKaHB4Z19aR0lqa0k3WU92eGhzRXZUUVVHQXhfLTlNaVBIaVJrS0wt?oc=5"
+        "sourceName": "LINE TODAY",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzUXlDSTh3SURxc2QzVTBQelY2MXRFSVhNdVdCb0dreVVfR1psb0ZrWTJPeDIycU1ieW5rSUdDc0NRSndZa3dGcnM2bGxMajluTG8tSnVR?oc=5"
       }
     },
     {
       "id": "cat-3",
-      "title": "“ดาวโจนส์” ปิดลบ 441 จุด ส่งท้ายปี 69 กังวลปมอิหร่าน-ความไม่แน่นอน AI",
+      "title": "โรเบิร์ต คิโยซากิแนะซื้อเมื่อราคาตก แต่ประกาศขายคริปโตทั้งหมดปี 2026",
       "impact": "Medium",
-      "sentiment": "negative",
-      "description": "ข่าวหุ้นธุรกิจออนไลน์ · ตลาดที่เกี่ยวข้องเคลื่อนไหว -0.90% ใน 24 ชม.",
-      "category": "หุ้นสหรัฐฯ",
+      "sentiment": "neutral",
+      "description": "Bitcoin News · ตลาดที่เกี่ยวข้องเคลื่อนไหว -0.55% ใน 24 ชม.",
+      "category": "คริปโต",
       "fullDetail": {
-        "overview": "“ดาวโจนส์” ปิดลบ 441 จุด ส่งท้ายปี 69 กังวลปมอิหร่าน-ความไม่แน่นอน AI\n\nที่มา: ข่าวหุ้นธุรกิจออนไลน์ · 1 ม.ค. 2570 09:11 น.",
-        "marketImpact": "หุ้นสหรัฐฯ เคลื่อนไหว -0.90% ใน 24 ชม.",
+        "overview": "โรเบิร์ต คิโยซากิแนะซื้อเมื่อราคาตก แต่ประกาศขายคริปโตทั้งหมดปี 2026\n\nที่มา: Bitcoin News · 2 ม.ค. 2570 02:25 น.",
+        "marketImpact": "คริปโต เคลื่อนไหว -0.55% ใน 24 ชม.",
         "outlook": "อ่านข่าวต้นฉบับเพื่อดูรายละเอียดก่อนตัดสินใจ",
-        "sourceName": "ข่าวหุ้นธุรกิจออนไลน์",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QYTVjWW8wQUdvZlRUMXU1Nm9xMkhtMWh0bXIzYTdiN1ZYQmhoRW9aYVpVZm9hVU5UcHo0cjdJdU1YbXJ5cHNCVm1mTQ?oc=5"
+        "sourceName": "Bitcoin News",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWEM0ZDhJM2J2aG1kRjR3YkFZSVpYejN5YVBPUENFTFlWRkhxQlRhUjVSZWgwcGJ2QlFobGFhbDNvWHRadzVCQWhGSzNRRHA4czhGZ1JvcndPUVgtWkZvS2IzSmgtZWFhWHVITXZFZzlpZVVJaHhfN25vejdDTGlDN09kb21DUnVYSzVNYkFkOFJCVW9XRzA4T1ZyYmotX04tOGtQS0NiNnVxQ2ZsazA3YlRLMWdYR3At?oc=5"
       }
     }
   ],
   "watchItemsToday": [
     {
-      "time": "10:00 น.",
-      "event": "ตลาดหุ้นไทย (SET) เปิดภาคเช้า",
-      "impact": "Medium",
-      "forecast": "SET ปิดล่าสุด 1,487.13 จุด (+0.09%)"
-    },
-    {
-      "time": "16:30 น.",
-      "event": "ตลาดหุ้นไทยปิดภาคบ่าย",
+      "time": "ทั้งวัน",
+      "event": "ตลาดหุ้นไทยและสหรัฐฯ ปิดทำการวันหยุดสุดสัปดาห์ (คริปโตยังเปิด 24 ชม.)",
       "impact": "Low"
-    },
-    {
-      "time": "21:30 น.",
-      "event": "ตลาดหุ้นสหรัฐฯ เปิด",
-      "impact": "High",
-      "forecast": "S&P 500 ล่าสุด 7,265.61 (-0.90%) · VIX 17.7"
-    },
-    {
-      "time": "04:00 น.",
-      "event": "ตลาดหุ้นสหรัฐฯ ปิด (เช้าวันถัดไปตามเวลาไทย)",
-      "impact": "Medium"
     }
   ],
   "topGainers": [
@@ -128,8 +111,8 @@
       "change": 1.82
     },
     {
-      "symbol": "GC",
-      "change": 1.56
+      "symbol": "SOL",
+      "change": 1.69
     }
   ],
   "topLosers": [
