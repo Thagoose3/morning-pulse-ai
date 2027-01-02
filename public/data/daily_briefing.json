@@ -1,15 +1,15 @@
 {
-  "generatedAt": "วันเสาร์ที่ 2 มกราคม 2570 • 02:53 น.",
-  "generatedAtISO": "2027-01-01T19:53:09.055Z",
-  "headline": "ตลาดเช้านี้: S&P 500 อ่อนตัว -0.90% | ARM -2.19% | Bitcoin $49,052 (-0.6%)",
+  "generatedAt": "วันเสาร์ที่ 2 มกราคม 2570 • 09:55 น.",
+  "generatedAtISO": "2027-01-02T02:55:40.949Z",
+  "headline": "ตลาดเช้านี้: S&P 500 อ่อนตัว -0.90% | ARM -2.19% | Bitcoin $47,202 (-4.3%)",
   "readingTimeSeconds": 45,
   "sentiment": "Bearish",
-  "fearGreedIndex": 56,
+  "fearGreedIndex": 54,
   "fearGreedBasis": "คำนวณจาก VIX 40% · สัดส่วนสินทรัพย์ที่ปรับขึ้น 30% · S&P 500 เทียบค่าเฉลี่ย 20 วัน 30%",
-  "marketStatusSummary": "Wall Street ปิดลบ S&P 500 -0.90% ที่ 7,265.61 จุด, Nasdaq -0.96% · ดัชนีความกลัว VIX อยู่ที่ 17.7 · SET +0.09% ที่ 1,487.13 จุด · Bitcoin 1 เดือน -17.7%",
+  "marketStatusSummary": "Wall Street ปิดลบ S&P 500 -0.90% ที่ 7,265.61 จุด, Nasdaq -0.96% · ดัชนีความกลัว VIX อยู่ที่ 17.7 · SET +0.09% ที่ 1,487.13 จุด · Bitcoin 1 เดือน -19.8%",
   "executiveSummary": [
     "หุ้นสหรัฐฯ: S&P 500 อ่อนตัว -0.90% · ตัวนำ COIN +1.24% · ตัวถ่วง ARM -2.19%",
-    "คริปโต: Bitcoin อ่อนตัว -0.55% ที่ $49,052 (7 วัน -0.4%, 1 เดือน -17.7%) · ETH $1,610 +0.76%",
+    "คริปโต: Bitcoin ร่วงหนัก -4.30% ที่ $47,202 (7 วัน -4.1%, 1 เดือน -19.8%) · ETH $1,542 -3.47%",
     "หุ้นไทย: SET ทรงตัว +0.09% ที่ 1,487.13 จุด · บวกเด่น DELTA +1.82% · ลบเด่น AOT -1.85%",
     "ทองคำ ปรับขึ้น +1.56% ที่ $3,589/oz · น้ำมันเบรนท์ $90.26 +3.71%"
   ],
@@ -18,79 +18,79 @@
       "id": "art-1",
       "title": "ตลาดหุ้นสหรัฐฯ",
       "summary": "หุ้นสหรัฐฯ: S&P 500 อ่อนตัว -0.90% · ตัวนำ COIN +1.24% · ตัวถ่วง ARM -2.19%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 6,885.91 จุด – สูงสุด 7,436.59 จุด · 5 วัน -1.5% · 1 เดือน -1.9%\n\nข่าวล่าสุด:\n• เปิดประวัติศาสตร์ 236 ปี “ตลาดหุ้นสหรัฐ” จากจุดเริ่มต้นของนายหน้า 24 คน สู่ตลาดหุ้นใหญ่ที่สุดในโลก (LINE TODAY)\n• วอลล์สตรีทกำลังเตือนเกี่ยวกับอะไรบ้างที่อาจส่งผลกระทบต่อเศรษฐกิจในปี 2027? (Vietnam.vn)\n• “ดาวโจนส์” ปิดลบ 441 จุด ส่งท้ายปี 69 กังวลปมอิหร่าน-ความไม่แน่นอน AI (ข่าวหุ้นธุรกิจออนไลน์)",
-      "sourceName": "LINE TODAY",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzUXlDSTh3SURxc2QzVTBQelY2MXRFSVhNdVdCb0dreVVfR1psb0ZrWTJPeDIycU1ieW5rSUdDc0NRSndZa3dGcnM2bGxMajluTG8tSnVR?oc=5"
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 6,885.91 จุด – สูงสุด 7,436.59 จุด · 5 วัน -1.5% · 1 เดือน -1.9%\n\nข่าวล่าสุด:\n• วิเคราะห์ตลาดหุ้นนิวยอร์กก่อนเปิดตลาด 04/01/70 จับตาความตึงเครียดสหรัฐฯ-อิหร่าน กดดันหุ้นวอลล์สตรีท (สยามรัฐ)\n• เปิดประวัติศาสตร์ 236 ปี “ตลาดหุ้นสหรัฐ” จากจุดเริ่มต้นของนายหน้า 24 คน สู่ตลาดหุ้นใหญ่ที่สุดในโลก (LINE TODAY)\n• วอลล์สตรีทกำลังเตือนเกี่ยวกับอะไรบ้างที่อาจส่งผลกระทบต่อเศรษฐกิจในปี 2027? (Vietnam.vn)",
+      "sourceName": "สยามรัฐ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9JbnhVS19wUjVyc2xadThGa0JLdFpSUVRneUdCdDgxcGQtcVE4Wkl2T29tcDVJMERVWWNZT21Zbkk4dHVqcE5mMDFYVlBIdw?oc=5"
     },
     {
       "id": "art-2",
       "title": "ตลาดคริปโต",
-      "summary": "คริปโต: Bitcoin อ่อนตัว -0.55% ที่ $49,052 (7 วัน -0.4%, 1 เดือน -17.7%) · ETH $1,610 +0.76%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $42,478 – สูงสุด $51,629 · 5 วัน -0.4% · 1 เดือน -17.7%\n\nข่าวล่าสุด:\n• โรเบิร์ต คิโยซากิแนะซื้อเมื่อราคาตก แต่ประกาศขายคริปโตทั้งหมดปี 2026 (Bitcoin News)\n• ไมเคิล ฟาน เดอ ป็อปเป: ไม่คาดว่าจะเกิดตลาดหมีในปีนี้ (Traders Union)\n• ความยากขุด Bitcoin ลดลงรายปีครั้งแรก เกือบ 15% หลังเหมืองแห่ย้ายไปรับงาน AI (Siam Blockchain)",
-      "sourceName": "Bitcoin News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWEM0ZDhJM2J2aG1kRjR3YkFZSVpYejN5YVBPUENFTFlWRkhxQlRhUjVSZWgwcGJ2QlFobGFhbDNvWHRadzVCQWhGSzNRRHA4czhGZ1JvcndPUVgtWkZvS2IzSmgtZWFhWHVITXZFZzlpZVVJaHhfN25vejdDTGlDN09kb21DUnVYSzVNYkFkOFJCVW9XRzA4T1ZyYmotX04tOGtQS0NiNnVxQ2ZsazA3YlRLMWdYR3At?oc=5"
+      "summary": "คริปโต: Bitcoin ร่วงหนัก -4.30% ที่ $47,202 (7 วัน -4.1%, 1 เดือน -19.8%) · ETH $1,542 -3.47%",
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $42,478 – สูงสุด $51,629 · 5 วัน -4.1% · 1 เดือน -19.8%\n\nข่าวล่าสุด:\n• ราคาบิตคอยน์วันนี้ (2 ม.ค. 70) ปรับลง 4.32% อยู่ที่ 47,197 เหรียญสหรัฐ (ประชาชาติธุรกิจ)\n• Bitcoin ร่วงเกือบ 4% เหลือ $47,289 หลังฟื้นตัวชะงักแถว $50,000 ต่ำกว่าพีคต้นปีกว่าครึ่ง (Siam Blockchain)\n• หนุ่มเกาหลีเหนือวัย 25 ถูกคุมตัวในกัมพูชา! พบ Bitcoin ราว 4.1 หมื่นล้านบาท โยงคดีโกงออนไลน์ โดย Bitcoinaddict (Investing.com)",
+      "sourceName": "ประชาชาติธุรกิจ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96SjhlakU1M1lKNnluSzJyVEU2WVotdWEwWllDVzUwUTMyZnBDV1l5ZU1CbWVmSEhVR2dqUi1Ca1d5eUwwQW5JNElxeWtRSGRnUW5IQ1JnSDNDaWc?oc=5"
     },
     {
       "id": "art-3",
       "title": "ตลาดหุ้นไทย",
       "summary": "หุ้นไทย: SET ทรงตัว +0.09% ที่ 1,487.13 จุด · บวกเด่น DELTA +1.82% · ลบเด่น AOT -1.85%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 1,481.59 จุด – สูงสุด 1,488.00 จุด · 5 วัน +0.0% · 1 เดือน +0.0%\n\nข่าวล่าสุด:\n• สถิติหุ้นไทย 10 ปี จากยุค 1,700 จุด สู่ปี 69 ปิดฟื้นกลับมา 1,487 จุด (เดลินิวส์)\n• ปีทอง \"หุ้นไทย\" บวกแรงสุดรอบ 10 ปี มาร์เก็ตแคปพุ่ง ชูปันผล-กำไรบจ.เด่น (TNN Thailand)\n• แนวโน้ม SET ไซด์เวย์ส่งท้ายปี ชะลอลงทุนก่อนหยุดยาว บอนด์ยีลด์พุ่งกดดัน | ข่าวหุ้นธุรกิจ (LINE TODAY)",
-      "sourceName": "เดลินิวส์",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1keEJ6WDM2Mk5nZVB4Ni16YWJWMkxqTy05eGI3dk9obnlTU0tzeUtIOFhYNUlySXBkaWllWE1UTjVCVXc3V011bnQwaVd1cnpLVXBZ?oc=5"
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด 1,481.59 จุด – สูงสุด 1,488.00 จุด · 5 วัน +0.0% · 1 เดือน +0.0%\n\nข่าวล่าสุด:\n• สหรัฐฯ–อิหร่านปะทุรอบใหม่ เสี่ยงน้ำมันพุ่งแตะ 100 ดอลลาร์ จับตา Stagflation กดดันหุ้นไทย–เศรษฐกิจโลก (bangkokbiznews)\n• IPO ปี 69 เงียบเหงา! ระดมทุนเพียง 6 บจ. มูลค่า 1.81 พันล้านบาท ต่ำสุดรอบทศวรรษ | ข่าวหุ้นธุรกิจ (LINE TODAY)\n• สถิติหุ้นไทย 10 ปี จากยุค 1,700 จุด สู่ปี 69 ปิดฟื้นกลับมา 1,487 จุด (เดลินิวส์)",
+      "sourceName": "bangkokbiznews",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uRmQwdWw4QnZycEZQN1E3YjkyLUkxQ3BIZ1JLeFNQMUZpTDVwZWlhSjBfcEVwMlphWU1fb29DMzRURi1IN0F3eEZzQ3ZLdmdrVVBPTDdtR2JKb3BMZ1dGZ1pteHFrS0dQ?oc=5"
     },
     {
       "id": "art-4",
       "title": "ทองคำ & น้ำมัน",
       "summary": "ทองคำ ปรับขึ้น +1.56% ที่ $3,589/oz · น้ำมันเบรนท์ $90.26 +3.71%",
-      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $3,519 – สูงสุด $3,881 · 5 วัน -0.8% · 1 เดือน -1.1%\n\nข่าวล่าสุด:\n• ทำกันได้ลง!! วัยรุ่นปาวัตถุปริศนาใส่รถพยาบาล ขณะกำลังช่วยชีวิตผู้ป่วย (มุมข่าว)\n• เพจดังเตือน หนาวเช้า ร้อนบ่าย เปิดพิกัดพื้นที่อุณหภูมิพุ่ง 35-36 องศา (มุมข่าว)\n• ประกาศแล้ว!! ราคาน้ำมันพรุ่งนี้ 2 มกราคม 2570 (มุมข่าว)",
-      "sourceName": "มุมข่าว",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zeEIxMEEwVUdpLVVCV0hEN0llQm5fdEdVZmpuY1pSQWE3ZEYyRnJOOWJrdmM4QmxPb2otSF9TU0dQNzJEYWJDT1E0ejgyS0c2YkRKSQ?oc=5"
+      "fullText": "ช่วง 20 วันล่าสุด: ต่ำสุด $3,519 – สูงสุด $3,881 · 5 วัน -0.8% · 1 เดือน -1.1%\n\nข่าวล่าสุด:\n• ราคาน้ำมันเชื้อเพลิง ณ วันที่ 2 มกราคม: ราคาน้ำมันดีเซลยังคงทรงตัวอยู่ที่ระดับใหม่ สูงกว่า 23,000 ดง/ลิตร (Vietnam.vn)\n• ถึงกับตกใจ! ราคาทองวันนี้ 2 ม.ค.70 (มุมข่าว)\n• ประกาศแจ้ง! ราคาน้ำมันวันนี้ 2 ม.ค.70 (มุมข่าว)",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU3cwUFE3UW5hZzU5bVhrSGpYWm1kdmhhYUt2azU2MnZDR3FzLTlWS3Y3Um1sZXBITTJjQTA2dEp0TG5GQ0JnMjItREJidlNCUjZvN3YyeFRtb3ZHMEVyV1hBdWRCMm55RjBZWUpRVEFDaE1TX19UZ21qS1doY1FqcE52bVlxMzVFb0Q0UmpzSlBwbUpKTUxPQkVzUnp2ZERHZWFhUHN6Yw?oc=5"
     }
   ],
   "keyCatalysts": [
     {
       "id": "cat-1",
-      "title": "ทำกันได้ลง!! วัยรุ่นปาวัตถุปริศนาใส่รถพยาบาล ขณะกำลังช่วยชีวิตผู้ป่วย",
+      "title": "ราคาบิตคอยน์วันนี้ (2 ม.ค. 70) ปรับลง 4.32% อยู่ที่ 47,197 เหรียญสหรัฐ",
       "impact": "High",
-      "sentiment": "neutral",
-      "description": "มุมข่าว · ตลาดที่เกี่ยวข้องเคลื่อนไหว +1.56% ใน 24 ชม.",
-      "category": "ทองคำ & น้ำมัน",
+      "sentiment": "negative",
+      "description": "ประชาชาติธุรกิจ · ตลาดที่เกี่ยวข้องเคลื่อนไหว -4.30% ใน 24 ชม.",
+      "category": "คริปโต",
       "fullDetail": {
-        "overview": "ทำกันได้ลง!! วัยรุ่นปาวัตถุปริศนาใส่รถพยาบาล ขณะกำลังช่วยชีวิตผู้ป่วย\n\nที่มา: มุมข่าว · 1 ม.ค. 2570 19:37 น.",
-        "marketImpact": "ทองคำ & น้ำมัน เคลื่อนไหว +1.56% ใน 24 ชม.",
+        "overview": "ราคาบิตคอยน์วันนี้ (2 ม.ค. 70) ปรับลง 4.32% อยู่ที่ 47,197 เหรียญสหรัฐ\n\nที่มา: ประชาชาติธุรกิจ · 2 ม.ค. 2570 07:19 น.",
+        "marketImpact": "คริปโต เคลื่อนไหว -4.30% ใน 24 ชม.",
         "outlook": "อ่านข่าวต้นฉบับเพื่อดูรายละเอียดก่อนตัดสินใจ",
-        "sourceName": "มุมข่าว",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zeEIxMEEwVUdpLVVCV0hEN0llQm5fdEdVZmpuY1pSQWE3ZEYyRnJOOWJrdmM4QmxPb2otSF9TU0dQNzJEYWJDT1E0ejgyS0c2YkRKSQ?oc=5"
+        "sourceName": "ประชาชาติธุรกิจ",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96SjhlakU1M1lKNnluSzJyVEU2WVotdWEwWllDVzUwUTMyZnBDV1l5ZU1CbWVmSEhVR2dqUi1Ca1d5eUwwQW5JNElxeWtRSGRnUW5IQ1JnSDNDaWc?oc=5"
       }
     },
     {
       "id": "cat-2",
-      "title": "เปิดประวัติศาสตร์ 236 ปี “ตลาดหุ้นสหรัฐ” จากจุดเริ่มต้นของนายหน้า 24 คน สู่ตลาดหุ้นใหญ่ที่สุดในโลก",
-      "impact": "Medium",
+      "title": "ราคาน้ำมันเชื้อเพลิง ณ วันที่ 2 มกราคม: ราคาน้ำมันดีเซลยังคงทรงตัวอยู่ที่ระดับใหม่ สูงกว่า 23,000 ดง/ลิตร",
+      "impact": "High",
       "sentiment": "neutral",
-      "description": "LINE TODAY · ตลาดที่เกี่ยวข้องเคลื่อนไหว -0.90% ใน 24 ชม.",
-      "category": "หุ้นสหรัฐฯ",
+      "description": "Vietnam.vn · ตลาดที่เกี่ยวข้องเคลื่อนไหว +1.56% ใน 24 ชม.",
+      "category": "ทองคำ & น้ำมัน",
       "fullDetail": {
-        "overview": "เปิดประวัติศาสตร์ 236 ปี “ตลาดหุ้นสหรัฐ” จากจุดเริ่มต้นของนายหน้า 24 คน สู่ตลาดหุ้นใหญ่ที่สุดในโลก\n\nที่มา: LINE TODAY · 1 ม.ค. 2570 23:03 น.",
-        "marketImpact": "หุ้นสหรัฐฯ เคลื่อนไหว -0.90% ใน 24 ชม.",
+        "overview": "ราคาน้ำมันเชื้อเพลิง ณ วันที่ 2 มกราคม: ราคาน้ำมันดีเซลยังคงทรงตัวอยู่ที่ระดับใหม่ สูงกว่า 23,000 ดง/ลิตร\n\nที่มา: Vietnam.vn · 2 ม.ค. 2570 09:25 น.",
+        "marketImpact": "ทองคำ & น้ำมัน เคลื่อนไหว +1.56% ใน 24 ชม.",
         "outlook": "อ่านข่าวต้นฉบับเพื่อดูรายละเอียดก่อนตัดสินใจ",
-        "sourceName": "LINE TODAY",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzUXlDSTh3SURxc2QzVTBQelY2MXRFSVhNdVdCb0dreVVfR1psb0ZrWTJPeDIycU1ieW5rSUdDc0NRSndZa3dGcnM2bGxMajluTG8tSnVR?oc=5"
+        "sourceName": "Vietnam.vn",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU3cwUFE3UW5hZzU5bVhrSGpYWm1kdmhhYUt2azU2MnZDR3FzLTlWS3Y3Um1sZXBITTJjQTA2dEp0TG5GQ0JnMjItREJidlNCUjZvN3YyeFRtb3ZHMEVyV1hBdWRCMm55RjBZWUpRVEFDaE1TX19UZ21qS1doY1FqcE52bVlxMzVFb0Q0UmpzSlBwbUpKTUxPQkVzUnp2ZERHZWFhUHN6Yw?oc=5"
       }
     },
     {
       "id": "cat-3",
-      "title": "โรเบิร์ต คิโยซากิแนะซื้อเมื่อราคาตก แต่ประกาศขายคริปโตทั้งหมดปี 2026",
+      "title": "วิเคราะห์ตลาดหุ้นนิวยอร์กก่อนเปิดตลาด 04/01/70 จับตาความตึงเครียดสหรัฐฯ-อิหร่าน กดดันหุ้นวอลล์สตรีท",
       "impact": "Medium",
       "sentiment": "neutral",
-      "description": "Bitcoin News · ตลาดที่เกี่ยวข้องเคลื่อนไหว -0.55% ใน 24 ชม.",
-      "category": "คริปโต",
+      "description": "สยามรัฐ · ตลาดที่เกี่ยวข้องเคลื่อนไหว -0.90% ใน 24 ชม.",
+      "category": "หุ้นสหรัฐฯ",
       "fullDetail": {
-        "overview": "โรเบิร์ต คิโยซากิแนะซื้อเมื่อราคาตก แต่ประกาศขายคริปโตทั้งหมดปี 2026\n\nที่มา: Bitcoin News · 2 ม.ค. 2570 02:25 น.",
-        "marketImpact": "คริปโต เคลื่อนไหว -0.55% ใน 24 ชม.",
+        "overview": "วิเคราะห์ตลาดหุ้นนิวยอร์กก่อนเปิดตลาด 04/01/70 จับตาความตึงเครียดสหรัฐฯ-อิหร่าน กดดันหุ้นวอลล์สตรีท\n\nที่มา: สยามรัฐ · 2 ม.ค. 2570 07:24 น.",
+        "marketImpact": "หุ้นสหรัฐฯ เคลื่อนไหว -0.90% ใน 24 ชม.",
         "outlook": "อ่านข่าวต้นฉบับเพื่อดูรายละเอียดก่อนตัดสินใจ",
-        "sourceName": "Bitcoin News",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWEM0ZDhJM2J2aG1kRjR3YkFZSVpYejN5YVBPUENFTFlWRkhxQlRhUjVSZWgwcGJ2QlFobGFhbDNvWHRadzVCQWhGSzNRRHA4czhGZ1JvcndPUVgtWkZvS2IzSmgtZWFhWHVITXZFZzlpZVVJaHhfN25vejdDTGlDN09kb21DUnVYSzVNYkFkOFJCVW9XRzA4T1ZyYmotX04tOGtQS0NiNnVxQ2ZsazA3YlRLMWdYR3At?oc=5"
+        "sourceName": "สยามรัฐ",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9JbnhVS19wUjVyc2xadThGa0JLdFpSUVRneUdCdDgxcGQtcVE4Wkl2T29tcDVJMERVWWNZT21Zbkk4dHVqcE5mMDFYVlBIdw?oc=5"
       }
     }
   ],
@@ -111,22 +111,22 @@
       "change": 1.82
     },
     {
-      "symbol": "SOL",
-      "change": 1.69
+      "symbol": "GC",
+      "change": 1.56
     }
   ],
   "topLosers": [
     {
-      "symbol": "ARM",
-      "change": -2.19
+      "symbol": "BTC",
+      "change": -4.3
     },
     {
-      "symbol": "INTC",
-      "change": -1.86
+      "symbol": "ETH",
+      "change": -3.47
     },
     {
-      "symbol": "AOT",
-      "change": -1.85
+      "symbol": "SOL",
+      "change": -3.22
     }
   ],
   "dataStats": {
